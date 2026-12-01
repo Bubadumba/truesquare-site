@@ -18,7 +18,7 @@ Existing post seattle-bathroom-permit says "the agencies' pages we read do not g
 | Anyone can report; name optional; work without a permit is a reportable violation | SDCI Tip 612 (updated March 3, 2023) | https://www.seattle.gov/DPD/publications/CAM/cam612.pdf | 2026-12-01 | "Construction work conducted without a permit." | official |
 | Permit benefits: resale value, insurance coverage of repairs, avoiding complaints; $6,000 in 6 months rule | SDCI Do You Need a Permit? | https://www.seattle.gov/sdci/permits/do-you-need-a-permit | 2026-12-01 | "increasing the resale value, ensuring your insurance company will cover repairs" | official |
 | Seller disclosure statement asks whether there were conversions, additions or remodeling, and whether building permits and final inspections were obtained | RCW 64.06.020 | https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020 | 2026-12-01 | "all building permits were obtained" | official |
-| Plumbing "Already Built" fee $273 + $55/fixture vs $137 + $27 | Public Health fee schedule (already cited in seattle-bathroom-permit) | link in that post | 2026-11-12 | n/a | official; used only by link to the existing post |
+| Public Health charges more for a plumbing permit on work already built ($273 + $55/fixture vs $137 + $27) | Public Health plumbing and gas piping fees, effective 2026-01-01 | https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/fees/plumbing-gas-piping-service-fees-through-2026.pdf | 2026-12-01 | "Already Built Construction" fee line | official |
 
 Failed: WebFetch of seattle.gov returned 403; pages were read with curl instead (200). A search snippet about SDCI requiring proof of legal construction for STFI permits was NOT used (not fetched).
 
@@ -32,5 +32,7 @@ This article adds a verified official fact the existing post says is missing: SD
 ## Images
 | slot | id | source | candidates | tokens |
 |---|---|---|---|---|
-| hero | ai-unpermitted-bathroom-work-seattle-hero | generated | 3 | 4845 total_tokens (one call, n=3) |
+| hero | b06 | real photo, clientConsent true, heroOk true, unique hero | - | - |
 | body | b03 | real photo, clientConsent true | - | - |
+
+Two generated hero rounds (3 candidates each, 9,765 total_tokens) were rejected by the critic for impossible plumbing (drain joined to valve; finished trim buried in an open wall). The generated image was dropped in favor of a real photo; no generated image ships.
