@@ -13,7 +13,7 @@ sources:
   - { title: "Seattle SDCI Tip 612: When and How to Report a Code Violation", url: "https://www.seattle.gov/DPD/publications/CAM/cam612.pdf", accessed: 2026-12-01 }
   - { title: "Seattle SDCI: Do You Need a Permit?", url: "https://www.seattle.gov/sdci/permits/do-you-need-a-permit", accessed: 2026-12-01 }
   - { title: "RCW 64.06.020: Seller disclosure statement", url: "https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020", accessed: 2026-12-01 }
-ownerFactsUsed: ["Permits we have actually pulled (by city)", "Process"]
+ownerFactsUsed: ["Permits we have actually pulled (by city)"]
 draft: false
 noindex: false
 ---
@@ -24,9 +24,9 @@ This page covers what Seattle's Department of Construction and Inspections (SDCI
 
 ## What is the penalty for unpermitted work in Seattle?
 
-SDCI says that if you build without a permit, you may be fined up to $500 per day. It may also issue a stop work order when a remodel starts without a permit, and it may take other enforcement action if the work never gets a final inspection ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/common-code-questions/construction-without-a-permit)).
+SDCI puts the fine for building without a permit at up to $500 per day. It may also issue a stop work order when a remodel starts without a permit, and it may take other enforcement action if the work never gets a final inspection ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/common-code-questions/construction-without-a-permit)).
 
-Read that as a ceiling, not a price list. SDCI publishes no table of amounts for a bathroom.
+$500 a day is the most SDCI says it may charge, and it publishes no amounts for a bathroom. SDCI publishes no table of amounts for a bathroom.
 
 Violating a stop work order is different. SDCI says it may lead to criminal charges ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/make-a-property-or-building-complaint/how-we-respond)).
 
@@ -34,9 +34,9 @@ Violating a stop work order is different. SDCI says it may lead to criminal char
 
 ## How does Seattle find out about unpermitted work?
 
-Mostly through a complaint. SDCI lists work done without a permit as a reportable violation, and a caller does not have to give a name ([SDCI Tip 612, checked December 2026](https://www.seattle.gov/DPD/publications/CAM/cam612.pdf)). A dumpster, a crew and a few weeks of noise are easy for a neighbor to notice.
+Mostly through a complaint. SDCI lists work done without a permit as a reportable violation, and a caller does not have to give a name ([SDCI Tip 612, checked December 2026](https://www.seattle.gov/DPD/publications/CAM/cam612.pdf)).
 
-SDCI also says its inspector must see the violation before enforcement begins. So a complaint alone does not produce a fine. An inspection does.
+A complaint starts an inspection. SDCI says its inspector must see a violation before enforcement begins. You can report by phone at +1 206-615-0808 ([SDCI Tip 612, checked December 2026](https://www.seattle.gov/DPD/publications/CAM/cam612.pdf)).
 
 ## What happens after someone files a complaint?
 
@@ -54,21 +54,21 @@ SDCI re-inspects on or after the due date. If the problem is fixed, the case clo
 
 ## Can you remodel a bathroom without a permit in Seattle?
 
-Sometimes. SDCI says minor work costing $6,000 or less in any six-month period usually needs no building permit, and that figure counts labor and parts even if you do the work yourself. Surface finishes over existing walls and installing kitchen cabinets are on its no-permit list. Load-bearing changes, envelope changes, and anything that reduces egress, light or ventilation need a permit at any cost ([SDCI, checked December 2026](https://www.seattle.gov/sdci/permits/do-you-need-a-permit)).
-
-That is the building side. Plumbing and electrical have their own permits from other desks. Our guide to [which Seattle bathroom permits you need](/blog/seattle-bathroom-permit/) sorts them by type of work.
+Sometimes. SDCI has a no-permit list for minor work, and it names a dollar limit in any six-month period. Anything load-bearing or that changes light, ventilation or egress needs a permit at any cost ([SDCI, checked December 2026](https://www.seattle.gov/sdci/permits/do-you-need-a-permit)). Plumbing and electrical are separate permits. Our guide to [which Seattle bathroom permits you need](/blog/seattle-bathroom-permit/) sorts them by type of work and gives the limit.
 
 ## Does an unpermitted bathroom affect selling a house in Washington?
 
-It can come up on the seller's form. Washington's seller disclosure statement asks whether there have been conversions, additions or remodeling, and then whether all building permits and final inspections were obtained for them ([RCW 64.06.020, checked December 2026](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020)). A seller who knows the answer is no has to say so.
+It can come up on the seller's form. Washington's seller disclosure statement asks whether there have been conversions, additions or remodeling, and then whether all building permits and final inspections were obtained for them ([RCW 64.06.020, checked December 2026](https://app.leg.wa.gov/RCW/default.aspx?cite=64.06.020)). A seller who knows the answer is no has to say so, unless the buyer waived the form or the sale is exempt under RCW 64.06.010.
 
 We found no rule on how a buyer or lender must price that answer, so we make no claim about it. SDCI's own advice is shorter: a permit can raise resale value, help your insurance cover repairs, and avoid complaints about unpermitted work ([SDCI, checked December 2026](https://www.seattle.gov/sdci/permits/do-you-need-a-permit)).
 
 ## What if the work is already done without a permit?
 
-Ask before you do anything. SDCI offers free 20-minute coaching with a permit specialist. Bring the address, a sketch with dimensions and a description of what was done ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/common-code-questions/construction-without-a-permit)).
+Ask before you do anything. SDCI offers free 20-minute coaching with a permit specialist to help decide whether a project needs a permit. Bring the address, a sketch with dimensions and a description of the project ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/common-code-questions/construction-without-a-permit)).
 
-The plumbing side has a published price. Public Health charges more for a permit on work already built, and we list both fees in our [permit guide](/blog/seattle-bathroom-permit/). Asbestos is a separate trap on older houses, covered in [our asbestos rules page](/blog/asbestos-bathroom-remodel-seattle/).
+For finished work, SDCI lists its options as requiring the non-permitted work to be torn down, adding permit fees, or referring the case for legal action. It also says that owners who promptly get the needed permits or make the corrections after being told of a violation usually face no legal action ([SDCI Tip 612, checked December 2026](https://www.seattle.gov/DPD/publications/CAM/cam612.pdf)).
+
+Public Health charges more for a plumbing permit on work already built ([fee schedule, checked November 2026](https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/fees/plumbing-gas-piping-service-fees-through-2026.pdf)). Both fees are in our [permit guide](/blog/seattle-bathroom-permit/). Asbestos is a separate trap on older houses, covered in [our asbestos rules page](/blog/asbestos-bathroom-remodel-seattle/).
 
 :::callout owner
 On our jobs we pull the permits, including plumbing and electrical, and that includes layout changes. You do not have to pull them yourself.
@@ -78,7 +78,7 @@ Ask any contractor the same question before you sign: who pulls the permits, and
 
 :::faq
 - q: Is a remodel without a permit illegal in Seattle?
-  a: SDCI says you need a permit for most alterations and remodeling. If you build without one, it may issue a stop work order and fine you up to $500 per day. Minor work of $6,000 or less in six months usually needs no building permit.
+  a: SDCI says you need a permit for most alterations and remodeling. If you build without one, it may issue a stop work order and fine you up to $500 per day.
 - q: Can a neighbor report an unpermitted bathroom remodel?
   a: Yes. SDCI accepts reports of work without a permit and does not require the caller to give a name. An inspector then visits. Enforcement starts only if the inspector sees a violation.
 - q: How long do I have to fix a violation in Seattle?
