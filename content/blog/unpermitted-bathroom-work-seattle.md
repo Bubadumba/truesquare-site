@@ -27,7 +27,7 @@ This page covers what Seattle's Department of Construction and Inspections (SDCI
 
 SDCI puts the fine for building without a permit at up to $500 per day. It may also issue a stop work order when a remodel starts without a permit, and it may take other enforcement action if the work never gets a final inspection ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/common-code-questions/construction-without-a-permit)).
 
-$500 a day is the ceiling on SDCI's permit page, and SDCI publishes no table of amounts for a bathroom. SDCI publishes no table of amounts for a bathroom.
+$500 a day is the ceiling on SDCI's permit page, and SDCI publishes no table of amounts for a bathroom.
 
 Violating a stop work order is different. SDCI says it may lead to criminal charges ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/make-a-property-or-building-complaint/how-we-respond)).
 
@@ -63,9 +63,9 @@ We found no rule on how a buyer or lender must price that answer, so we make no 
 
 Ask before you do anything. Not every small job needs a permit, and our guide to [which Seattle bathroom permits you need](/blog/seattle-bathroom-permit/) shows where SDCI draws the line. SDCI offers free 20-minute coaching with a permit specialist, booked through its SDCI Services page, to help decide whether a project needs a permit. Bring the address, a sketch with dimensions and a description of the project ([SDCI, checked December 2026](https://www.seattle.gov/sdci/codes/common-code-questions/construction-without-a-permit)).
 
-For finished work, SDCI lists its options as requiring the non-permitted work to be torn down, adding permit fees, or referring the case for legal action. It also says that owners who promptly get the needed permits or make the corrections after being told of a violation usually face no legal action ([SDCI Tip 612, checked December 2026](https://www.seattle.gov/DPD/publications/CAM/cam612.pdf)).
+For finished work, SDCI lists its options as requiring a non-permitted building to be torn down, adding permit fees, or referring the case for legal action. It also says that owners who promptly get the needed permits or make the corrections after being told of a violation usually face no legal action ([SDCI Tip 612, checked December 2026](https://www.seattle.gov/DPD/publications/CAM/cam612.pdf)).
 
-Public Health charges more for a plumbing permit on work already built ([fee schedule, checked November 2026](https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/fees/plumbing-gas-piping-service-fees-through-2026.pdf)). Both fees are in that guide. Asbestos is a separate trap on older houses, covered in [our asbestos rules page](/blog/asbestos-bathroom-remodel-seattle/).
+Public Health Seattle & King County charges more for a plumbing permit on work already built. An Already Built Construction permit is $273 plus $55 per fixture, against $137 plus $27 for a normal one ([fee schedule, checked December 2026](https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/fees/plumbing-gas-piping-service-fees-through-2026.pdf)). Our [permit guide](/blog/seattle-bathroom-permit/) lists the other fees. Asbestos is a separate trap on older houses, covered in [our asbestos rules page](/blog/asbestos-bathroom-remodel-seattle/).
 
 :::callout owner
 On our jobs we pull the permits, including plumbing and electrical, and that includes layout changes. You do not have to pull them yourself.
