@@ -234,7 +234,9 @@
   owner_inputs: []
   page_type: blog
   priority: 3
-  status: proposed
+  status: drafted
+  slug: unpermitted-bathroom-work-seattle
+  drafted_on: 2026-12-01
   requires_project_city: null
   notes: "SDCI page exists; plain-language gap. Long-tail."
 

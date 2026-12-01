@@ -101,7 +101,7 @@ For the full scope of a remodel, see our [bathroom remodeling](/bathroom-remodel
 
 Public Health has a separate price for it. An Already Built Construction permit is $273 plus $55 per fixture, against $137 plus $27 per fixture for a normal one ([Public Health fee schedule, checked November 2026](https://cdn.kingcounty.gov/-/media/king-county/depts/dph/documents/health-safety/environmental-health/fees/plumbing-gas-piping-service-fees-through-2026.pdf)). Fees you already paid are subtracted.
 
-That is the published fee difference, and it is only the plumbing side. The agencies' pages we read do not give a fine or a resale rule, so we make no claim about them.
+That is the published fee difference, and it is only the plumbing side. For SDCI's fine and the seller disclosure form, see [unpermitted bathroom work in Seattle](/blog/unpermitted-bathroom-work-seattle/).
 
 {{photo id="b17" caption="Walk-in shower with marble-look tile and a lit niche." alt="Walk-in shower with marble-look tile and a lit niche" size="half"}}
 

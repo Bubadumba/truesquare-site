@@ -231,7 +231,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Large-format marble-look tile with a lit niche",
-    "usedIn": []
+    "usedIn": [
+      "unpermitted-bathroom-work-seattle"
+    ]
   },
   {
     "id": "k02",
@@ -691,6 +693,31 @@
     "iptcWritten": false,
     "usedIn": [
       "asbestos-bathroom-remodel-seattle"
+    ]
+  },
+  {
+    "id": "ai-unpermitted-bathroom-work-seattle-hero",
+    "file": "/img/blog/ai/unpermitted-bathroom-work-seattle-hero.webp",
+    "shows": "Bathroom wall with a rectangular section of drywall cut out, showing two copper supply pipes, a chrome shower valve body on 2x4 blocking and a white PVC drain",
+    "room": "bath",
+    "city": null,
+    "materials": [],
+    "stage": "detail",
+    "pairWith": null,
+    "orientation": "landscape",
+    "width": 1536,
+    "height": 1024,
+    "date": "2026-12-01",
+    "clientConsent": true,
+    "heroOk": true,
+    "source": "ai",
+    "altDefault": "Opened bathroom wall showing copper supply pipes, a shower valve body and a PVC drain between two studs",
+    "prompt": "Scene: a bathroom wall in an older Seattle house where a rectangular section of white drywall, about 16 by 24 inches, has been cut out to open the wall. Subject: through the opening, two 1/2 inch copper supply pipes with brass fittings run to a chrome shower valve body mounted on horizontal 2x4 blocking, with a white 2 inch PVC drain line below. Details: the drywall edges are rough and show gray paper, a few drywall screws, fine white dust on the plywood floor, a utility knife blade-up on the floor is not shown, painted pale gray walls around the opening, a corner of a white bathtub visible at the left edge. Capture: real photograph, shot on an iPhone, flat overcast daylight from a window, eye level, candid, no retouching, slight natural lens distortion. Composition: landscape 3:2, the opening and the valve in the center third, straight verticals. Constraints: no people, no hands, no tools, no text, no letters, no numbers, no logos, no labels or tags, no wiring, no electrical boxes, no window in frame, no exterior view.",
+    "model": "gpt-image-2.5-flare",
+    "generatedOn": "2026-12-01",
+    "iptcWritten": true,
+    "usedIn": [
+      "unpermitted-bathroom-work-seattle"
     ]
   }
 ]
