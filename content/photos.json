@@ -97,7 +97,8 @@
     "source": "photo",
     "altDefault": "Wood vanity, round mirror and marble-look floor",
     "usedIn": [
-      "bathroom-remodel-roi-seattle"
+      "bathroom-remodel-roi-seattle",
+      "unpermitted-bathroom-work-seattle"
     ]
   },
   {
@@ -233,7 +234,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Large-format marble-look tile with a lit niche",
-    "usedIn": []
+    "usedIn": [
+      "unpermitted-bathroom-work-seattle"
+    ]
   },
   {
     "id": "k02",
