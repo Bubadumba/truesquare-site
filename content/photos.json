@@ -278,7 +278,7 @@
   {
     "id": "b20",
     "file": "/img/p/b20.jpg",
-    "shows": "Corner glass shower with pebble floor",
+    "shows": "Corner glass shower with a hexagon mosaic floor",
     "room": "shower",
     "city": null,
     "materials": [],
@@ -291,7 +291,7 @@
     "clientConsent": true,
     "heroOk": true,
     "source": "photo",
-    "altDefault": "Corner glass shower with pebble floor",
+    "altDefault": "Corner glass shower with a hexagon mosaic floor",
     "usedIn": [
       "basement-bathroom-permit-seattle"
     ]
@@ -719,7 +719,7 @@
     "prompt": "Scene: the bare concrete slab floor of an unfinished basement room in a 1950s Seattle house, seen from eye level near a framed stud wall that marks where a small bathroom will go. Subject: a short length of white PVC drain pipe stub, about 3 inches in diameter, capped with a flat cap, sticking up out of a rectangular saw-cut patch of newer concrete in the slab, in the center third. Details: bare 2x4 wood studs behind it, painted gray concrete foundation wall at the side, one bare light bulb on a ceiling cord out of focus, flat gray daylight from a small basement window with rain streaks on the glass out of focus. Capture: real photograph, shot on an iPhone, flat overcast daylight from a window, eye level, candid, no retouching, slight natural lens distortion. Composition: landscape 3:2, straight verticals, one subject. Constraints: no people, no hands, no tools, no text, no letters, no numbers, no logos, no labels, no marker writing on the concrete or studs, no outside view of a house, no mirror.",
     "model": "gpt-image-2.5-flare",
     "generatedOn": "2026-12-04",
-    "iptcWritten": false,
+    "iptcWritten": true,
     "usedIn": [
       "basement-bathroom-permit-seattle"
     ]
