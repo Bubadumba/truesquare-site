@@ -18,7 +18,7 @@ draft: false
 noindex: false
 ---
 
-Yes. A basement bathroom permit in Seattle normally means a plumbing permit from Public Health Seattle & King County, plus a construction permit from the Seattle Department of Construction and Inspections (SDCI) when you frame walls or finish the space. Wiring adds an electrical permit.
+Yes. A basement bathroom permit in Seattle normally means a plumbing permit from Public Health Seattle & King County, plus a construction permit from the Seattle Department of Construction and Inspections (SDCI) when the basement is converted to living space. Wiring adds an electrical permit.
 
 Adding a kitchen, a bedroom and a separate entrance changes the question. At that point the basement can count as an accessory dwelling unit (ADU), and SDCI has a longer list.
 
@@ -31,7 +31,7 @@ SDCI names "converting a basement to living space" as an example of work that ne
 | Work in the basement | Permit | Who issues it |
 | :- | :- | :- |
 | New toilet, sink, shower or drain | Plumbing permit | Public Health Seattle & King County |
-| Framing, finishing or converting the space | Construction permit | SDCI |
+| Converting the space to living space | Construction permit | SDCI |
 | New or altered wiring (lights, fan, outlets) | Electrical permit | SDCI |
 | Tying a new drain into the existing side sewer | Side sewer permit | City of Seattle (SDCI Tip 116a lists a side sewer line) |
 

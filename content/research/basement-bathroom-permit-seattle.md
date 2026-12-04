@@ -19,9 +19,10 @@ WebFetch of the SDCI and King County pages returned 403/503; the same pages were
 Permits we have actually pulled: "TrueSquare covers all permits for its jobs, including electrical and plumbing permits, and also pulls the permits for layout changes."
 
 ## Information gain
-This article adds a jurisdiction-specific procedure: where a basement bathroom stops being a plumbing-plus-construction permit job and becomes an ADU under SDCI Tip 116a (updated November 19, 2026), with the egress numbers and the King County capacity-charge schedule, which competitor pages written under the old ADU rules omit.
+This article adds a jurisdiction-specific procedure: where a basement bathroom stops being a plumbing-plus-construction permit job and becomes an ADU under SDCI Tip 116a (updated November 19, 2026), with the egress numbers and the King County capacity-charge schedule. No competitor pages were reviewed.
 
 ## Images
 | slot | id | type | candidates | tokens |
 |---|---|---|---|---|
 | hero | ai-basement-bathroom-permit-seattle-hero | generated | 3 | 4827 |
+| Capacity charge billing page | King County | https://kingcounty.gov/en/dept/dnrp/waste-services/wastewater-treatment/sewer-system-services/capacity-charge | 2026-12-04 | linked only, no figure used | official |
