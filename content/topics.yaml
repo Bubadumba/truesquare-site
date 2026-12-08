@@ -348,7 +348,9 @@
   owner_inputs: []
   page_type: blog
   priority: 4
-  status: proposed
+  status: drafted
+  slug: basement-bathroom-permit-seattle
+  drafted_on: 2026-12-04
   requires_project_city: null
   notes: "Marketplace pages rank; SDCI buried. Watch scope creep beyond bathrooms."
 
