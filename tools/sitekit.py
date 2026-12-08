@@ -236,8 +236,8 @@ def footer():
 </div></footer>
 
 <div class="sticky" id="sticky" aria-hidden="true">
-  <a class="s2" href="tel:{PHONE_T}" data-cta="sticky-call"><svg aria-hidden="true"><use href="#ph"/></svg>Call</a>
-  <a class="s1" href="#book" data-cta="sticky">Free estimate</a>
+  <a class="s2" href="tel:{PHONE_T}" data-cta="sticky-call" tabindex="-1"><svg aria-hidden="true"><use href="#ph"/></svg>Call</a>
+  <a class="s1" href="#book" data-cta="sticky" tabindex="-1">Free estimate</a>
 </div>
 
 <div class="lb" id="lb" hidden role="dialog" aria-label="Photo"><img id="lbImg" alt=""><button type="button" id="lbClose" aria-label="Close">×</button></div>"""
@@ -509,11 +509,11 @@ def phero(trail, kicker, h1, sub, img=None, img_alt="", cta_label="Get my free e
   <div class="wrap phgrid"{grid}>
     <div class="phtext">
       {crumbs_html(trail)}
-      <p class="kicker rise">{kicker}</p>
-      <h1 class="rise d1">{h1}</h1>
-      <p class="sub rise d2">{sub}</p>
-      <div class="rise d3">{cta_pair(cta_label)}</div>
-      <div class="rise d4">{rating_chips()}</div>{extra}
+      <p class="kicker">{kicker}</p>
+      <h1>{h1}</h1>
+      <p class="sub">{sub}</p>
+      <div>{cta_pair(cta_label)}</div>
+      <div>{rating_chips()}</div>{extra}
     </div>
     {pic}
   </div>
@@ -570,7 +570,7 @@ def gallery(items, cls="pgal", grid_id=None):
         src, alt, cap = it[0], it[1], it[2]
         cat = f' data-cat="{it[3]}"' if len(it) > 3 else ""
         full = "/img/p/" + src
-        out.append(f'<button class="ph" type="button" data-full="{full}"{cat} aria-label="Open photo: {esc(alt)}">'
+        out.append(f'<button class="ph" type="button" data-full="{full}"{cat}>'
                    f'{picture(full, alt, "(min-width: 760px) 30vw, 46vw")}<span class="cap"><i></i>{esc(cap)}</span></button>')
     return f'<div class="{cls}"{gid}>' + "\n".join(out) + "</div>"
 

@@ -10,13 +10,13 @@ def hero():
     return f"""<section class="hero">
   <div class="wrap hgrid">
     <div class="htext">
-      <p class="kicker rise">Bathroom remodeling contractor · Seattle &amp; Eastside</p>
-      <h1 class="rise d1">Seattle bathroom remodeling. <span class="grad-text">The owner writes your price.</span></h1>
-      <p class="sub rise d2" id="hSub">Serhii, the owner, comes out to measure. Within 5 hours after the free visit you get an itemized written price. It moves for two reasons only: an upgrade you choose, or hidden damage we photograph and price first.</p>
-      <div class="rise d3">{cta_pair()}</div>
-      <div class="rise d4">{rating_chips()}</div>
+      <p class="kicker">Bathroom remodeling contractor · Seattle &amp; Eastside</p>
+      <h1>Seattle bathroom remodeling. <span class="grad-text">The owner writes your price.</span></h1>
+      <p class="sub" id="hSub">Serhii, the owner, comes out to measure. Within 5 hours after the free visit you get an itemized written price. It moves for two reasons only: an upgrade you choose, or hidden damage we photograph and price first.</p>
+      <div>{cta_pair()}</div>
+      <div>{rating_chips()}</div>
     </div>
-    <div class="hmedia rise d2">
+    <div class="hmedia">
       <figure class="hphoto" style="margin:0">{picture("/img/p/b10.jpg", "Remodeled bathroom with a blue double vanity, a large lit mirror and a glass shower", HOME_SIZES, eager=True)}<figcaption>Real TrueSquare project</figcaption></figure>
       <div class="estcard" aria-label="What your written price includes">
         <div class="eh"><b>Your written price</b><span>Within 5 hours</span></div>

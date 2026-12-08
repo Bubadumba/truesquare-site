@@ -3,7 +3,7 @@
    coral gradient #F69A72 > #F47A61 > #EC6463 on actions and one phrase per screen. Bricolage Grotesque + Inter. */
 :root{
   --ink:#121314;--ink-2:#1B1D1F;--ink-3:#26292C;--white:#FFFFFF;--grey:#F2F3F3;--grey-2:#F7F8F8;--line:#D9DCDD;--line-2:#E7E9EA;
-  --text:#44474A;--muted:#63676B;--coral-dk:#C64237;--coral:#F06E59;--peach:#F69A72;--on-ink:#C5C9CC;--on-ink-2:#9A9FA4;
+  --text:#44474A;--muted:#63676B;--coral-dk:#B23A30;--coral:#F06E59;--peach:#F69A72;--on-ink:#C5C9CC;--on-ink-2:#9A9FA4;
   --grad:linear-gradient(120deg,#F69A72 0%,#F47A61 50%,#EC6463 100%);
   --grad-soft:linear-gradient(120deg,rgba(246,154,114,.14),rgba(236,100,99,.14));
   --f-head:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif;
@@ -42,7 +42,7 @@ h3{font-size:clamp(19px,2vw,22px);line-height:1.22;font-weight:700;letter-spacin
 .lead{font-size:clamp(17px,1.5vw,19px);line-height:1.6;color:var(--text);max-width:62ch}
 .on-ink .lead,.ink .lead{color:var(--on-ink)}
 .small{font-size:14px;color:var(--muted)}
-.tlink{font-weight:700;color:var(--coral-dk);text-decoration:none;border-bottom:1.5px solid rgba(198,66,55,.25);transition:border-color .2s}
+.tlink{font-weight:700;color:var(--coral-dk);text-decoration:none;border-bottom:1.5px solid rgba(178,58,48,.3);transition:border-color .2s}
 .tlink:hover{border-color:var(--coral-dk)}
 .on-ink .tlink,.ink .tlink{color:var(--peach);border-color:rgba(246,154,114,.35)}
 
@@ -489,3 +489,5 @@ footer{background:var(--ink);color:var(--on-ink);padding-block:64px calc(96px + 
 .prose .cities{display:flex;padding-left:0;gap:8px}
 .prose .cities li{line-height:1.3}
 @media (min-width:960px){.fgrid{grid-template-columns:1fr 2.6fr}}
+
+.prose a.verify{color:var(--ink)}
