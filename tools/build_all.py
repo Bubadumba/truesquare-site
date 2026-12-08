@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build everything: the main pages (tools/build.py) and then the blog, sitemap and redirects (tools/build_blog.py).
+"""Build everything: the main pages (tools/build.py), then the blog, sitemap and redirects (tools/build_blog.py), then the
+content audit (tools/audit_site.py; exit 1 on any audit error).
 
     python3 tools/build_all.py
 """
@@ -17,4 +18,8 @@ if __name__ == "__main__":
         build_blog.main()
     except blogcore.ContentError as e:
         print("BUILD ERROR:", e, file=sys.stderr)
+        sys.exit(1)
+    import audit_site  # noqa: E402  content audit of the generated pages (tools/audit_site.py)
+    if audit_site.main():
+        print("BUILD ERROR: the content audit failed (see AUDIT ERROR lines above)", file=sys.stderr)
         sys.exit(1)

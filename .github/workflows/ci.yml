@@ -1,5 +1,5 @@
 # Checks every pull request and every push to main.
-# validate: the articles follow the rules.  rebuild: the committed HTML equals a fresh build.
+# validate: the articles follow the rules.  rebuild: the committed HTML equals a fresh build, then the site content audit.
 # scope: an agent branch (claude/*) touched only the folders it owns.  linkcheck: broken links (advisory).
 name: CI
 
@@ -37,6 +37,8 @@ jobs:
           python3 tools/build_blog.py
           git diff --exit-code -- public/ tools/lastmod.json \
             || { echo "::error::public/ or tools/lastmod.json differs from a fresh build. Run python3 tools/build_all.py and commit the result."; exit 1; }
+      - name: Content audit (placeholders, banned wording, titles, schema)
+        run: python3 tools/audit_site.py
 
   scope:
     # Only for the content agent's branches: it may change content/, generated blog output and generated images.
@@ -51,7 +53,7 @@ jobs:
           git fetch origin "${{ github.base_ref }}" --depth=1
           CHANGED="$(git diff --name-only "origin/${{ github.base_ref }}...HEAD")"
           echo "$CHANGED"
-          BAD="$(echo "$CHANGED" | grep -v -E '^(content/|public/blog/|public/img/blog/ai/|public/sitemap\.xml$|public/_redirects$)' || true)"
+          BAD="$(echo "$CHANGED" | grep -v -E '^(content/|public/blog/|public/img/blog/ai/|public/sitemap\.xml$|public/_redirects$|public/llms\.txt$|public/llms-full\.txt$)' || true)"
           if [ -n "$BAD" ]; then
             echo "::error::An agent branch changed files outside its scope:"; echo "$BAD"; exit 1
           fi

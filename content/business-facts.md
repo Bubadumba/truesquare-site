@@ -1,7 +1,7 @@
 # TrueSquare Remodel LLC: owner facts for the content agent
 # The content agent may use ONLY facts written here. Lines marked ⬜ FILL are unknown and must not be used.
 # This repository is public: no client names, no subcontractor cost prices, nothing the owner would not publish.
-# ⬜ CONFIRM = already published on the site; the owner confirms the agent may repeat it in articles.
+# ⬜ CONFIRM = published on the site but not yet confirmed for articles. Lines without a marker are confirmed facts (brief 2026-12-08, 05_STRATEGY).
 # Every price line must carry "approved on YYYY-MM-DD" and must come from a written subcontractor quote.
 
 ## Company
@@ -9,14 +9,14 @@
 - Owner: Serhii Tomilov (title: Owner)
 - Based in: Seattle, WA
 - Washington L&I contractor registration: TRUESRL759QK (general contractor); verify link: https://secure.lni.wa.gov/verify/Detail.aspx?UBI=606001506&LIC=TRUESRL759QK&SAW=
-- Registration status: active (⬜ FILL date confirmed)
+- Registration status: active, general contractor, through 2027-11-12 (L&I verify page, checked 2026-12-08)
 - Years in business: ⬜ FILL
 - How work is done: Serhii is the general contractor and the client's single point of contact; he measures every project himself and writes every price; the work is performed by licensed subcontractor crews. Approved wording: "our crew" or "the licensed subcontractors we work with". Never "in-house".
 - What we do: bathroom remodeling (full bathroom remodels, tub to walk-in shower conversions, shower remodels), kitchen remodeling, tile installation (floors, showers, backsplashes). Service pages: /bathroom-remodeling, /tub-to-walk-in-shower, /shower-remodeling, /kitchen-renovations, /tile-flooring.
 - What we do not do: ⬜ FILL (for example additions, structural work, roofing)
 
 ## License, bond, insurance (verified facts only)
-- Published wording on the site: "Licensed, bonded & insured · WA L&I TRUESRL759QK" (⬜ CONFIRM the agent may repeat it)
+- Trust line (owner decision 2026-11-03, brief 2026-12-08): "Licensed & Bonded · WA L&I TRUESRL759QK". Never write "bonded and insured", "licensed, bonded and insured" or "insured" (RCW 18.27.100(4)). Registration active, general contractor, valid through 2027-11-12 (L&I verify page, checked 2026-12-08).
 - Bond: ⬜ FILL amount and surety (write our actual bond here only if confirmed by the bond document)
 - Liability insurance: ⬜ FILL carrier and limits (write only what the certificate says)
 - Disclosure statement: we provide the Washington contractor disclosure statement (RCW 18.27.114) before work on residential projects of $1,000 or more.
@@ -38,20 +38,22 @@
 
 ## Published price ranges (only ranges approved for publication; final price after an in-home visit)
 - Format of every line: "<scope>: $<low>–$<high>, excludes Washington sales tax, approved on YYYY-MM-DD, basis: written subcontractor quote dated YYYY-MM-DD"
-- Full bathroom remodel: $17,000–$28,500 ⬜ CONFIRM (this range is published on the ad landing page /bathroom-remodel-cost; approved for blog use? on what date? what scope does it cover?)
+- Full bathroom remodel: $16,000–$28,500, excludes Washington sales tax, approved on 2026-10-23 (owner decision, 05_STRATEGY §7; was $17,000–$28,500). Scope: a full remodel inside the existing walls. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range; final price after the free in-home visit. Partial updates are priced separately and have no published range.
 - ⬜ FILL (no further line here = no other price in any article; the article then cites only public benchmarks with their source)
 - Sales tax rule (always stated): Washington retail sales tax is added as a separate line at the rate of the project address; the agent cites dor.wa.gov and the quarter for every rate it prints.
 
 ## Process
-- Estimate (published on the site): free on-site visit; Serhii measures himself; the price in writing within 5 hours after the visit; written scope of work; no obligation. ⬜ CONFIRM
-- Price rule (published on the site): the price only changes if the client chooses an upgrade or hidden damage is found; the client sees the change in writing and approves it before additional work begins. ⬜ CONFIRM
-- Payment schedule (published on the site): a deposit when the contract is signed, the next payment after the rough-in inspection passes, the final payment after the walkthrough together. ⬜ CONFIRM; deposit amount: ⬜ FILL
-- Change orders (hidden conditions, material upgrades), published on the site: we stop, send photos and a written price for the fix; nothing moves forward without the client's OK; the rest of the price stays the same. ⬜ CONFIRM
-- Permits (published on the site): when a project includes plumbing or electrical work, we do it with a permit and handle the paperwork. ⬜ CONFIRM
-- Typical construction duration (published on the site): "Most bathrooms are completed in 1–3 weeks once work starts." The exact start date is in the written agreement. ⬜ CONFIRM
-- Progress photos (published on the site): daily progress photos on request. ⬜ CONFIRM
-- Who is on site and who the client talks to (published on the site): Serhii stays the one contact from the first visit to the final walk-through; our crew does the work. "One contract, one price, one warranty." ⬜ CONFIRM
-- Warranty: ⬜ FILL (write the exact written warranty terms here or the agent never describes them; the agent never writes "guarantee")
+- Estimate (brief 2026-12-08): free in-home visit; Serhii measures every project himself and writes every price; an itemized written price within 5 hours after the visit; written scope of work; no decision needed at the visit; no obligation.
+- Price rule (05_STRATEGY §4): the price only changes if the client chooses an upgrade or hidden damage is found; the client sees the change in writing and approves it before additional work begins. The rest of the price stays the same.
+- Payment schedule (published on the site): a deposit when the contract is signed, the next payment after the rough-in inspection passes, the final payment after the walk-through together. Percentages are not published.
+- Change orders (hidden conditions, material upgrades): we stop, send photos and a written price for the fix; nothing moves forward without the client's written OK; the rest of the price stays the same.
+- Permits: when a project includes plumbing or electrical work, it is done with permits and we handle the paperwork.
+- Typical construction duration (05_STRATEGY §5, owner decision 2026-11-17): "Typically 2–4 weeks of construction, depending on scope." The exact start date is in the written agreement. (Older wording "1–3 weeks" is retired.)
+- Progress photos: daily progress photos on request.
+- Who is on site and who the client talks to: Serhii stays the one point of contact by phone and text from the first visit to the final walk-through; our crew of licensed subcontractors does the work. Serhii does not do the construction work himself.
+- Warranty (05_STRATEGY §5, owner decision 2026-11-17; published on the ad landing pages): 1-year written workmanship warranty on our work and installation, plus the manufacturer warranties on fixtures and materials. Not covered: normal wear, misuse, materials supplied by the client, work by others. Never write "guarantee".
+- Hours (Google Business Profile, read 2026-12-08): Monday to Saturday, 7:00 AM to 7:00 PM.
+- Languages (Google Business Profile attribute): English, Russian, Ukrainian.
 
 ## Permits we have actually pulled (by city)
 - Owner statement (Serhii Tomilov, in chat, 2026-11-12): TrueSquare covers all permits for its jobs, including electrical and plumbing permits, and also pulls the permits for layout changes (перепланировка). The client does not have to pull them.

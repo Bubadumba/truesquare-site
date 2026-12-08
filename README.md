@@ -4,10 +4,16 @@ Static site. Cloudflare Pages deploys every push to `main` automatically (output
 so the generated HTML is committed. `main` is protected by the ruleset `protect-main`: every change goes through a
 branch and a Pull Request.
 
-## Main pages
-- Edit `tools/build.py` and `tools/content/`, then run `python3 tools/build_all.py`, commit, push a branch, open a PR.
-- Shared styles: `public/css/site.css`. Shared script and SETTINGS (webhook, Pixel, GTM): `public/js/site.js`.
-- Ad landing pages are built separately by `tools/build_lp.py`.
+## Main pages (redesign 2026-12)
+- Page content: `tools/pages/*.py` (home, services, cost guide, company pages, legal). Shared shell and components
+  (header, footer, booking form, schema, responsive images): `tools/sitekit.py`. Entry point: `tools/build.py`.
+- Styles: `public/css/main.css` (inlined on every main page and the blog). Fonts: `public/fonts/bricolage-v2.woff2`,
+  `public/fonts/inter-v2.woff2` (subset). Responsive images are written once to `public/img/r/` and committed.
+- Shared script and SETTINGS (webhook, Pixel, GTM): `public/js/site.js` (unchanged; the form keeps the same ids and fields).
+- `python3 tools/build_all.py` also writes `robots.txt`, `llms.txt`, `llms-full.txt` and runs the content audit
+  `tools/audit_site.py` (placeholders, banned wording, titles, descriptions, schema). CI runs the audit too.
+- Ad landing pages are built separately by `tools/build_lp.py` / `tools/build_lp_v3.py`, keep `public/css/site.css` and the
+  old font files, and are frozen (owner rule 27.11).
 
 ## Blog
 - Articles: `content/blog/<slug>.md` (Markdown + YAML frontmatter + five blocks, see `CLAUDE.md`).
