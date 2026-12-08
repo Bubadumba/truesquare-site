@@ -30,6 +30,8 @@ def _blog_css():
 
 
 BLOG_CSS_TAG = "<style>" + _blog_css() + "</style>"
+# 2026-12: the hero uses the responsive AVIF/WebP variants written once to public/img/r/ (build.picture), with a preload.
+BLOG_HERO_SIZES = "(min-width: 860px) 760px, 92vw"
 PER_PAGE = 10
 PUBLISHED_BY = "TrueSquare Remodel LLC, WA L&amp;I # TRUESRL759QK"
 HOW_WE_WRITE = (
@@ -108,7 +110,7 @@ def render_post(post, published, photos):
     body = hero_section(trail, "Blog", m["title"], meta_line) + f"""
 <section><div class="wrap">
 <article class="prose blogpost">
-<figure class="bhero"{src_attr}><img src="{bc.esc(hero["file"])}" width="{hero["width"]}" height="{hero["height"]}" alt="{bc.esc(hero_alt)}" fetchpriority="high" decoding="async"></figure>
+<figure class="bhero"{src_attr}>{build.picture(hero["file"], hero_alt, BLOG_HERO_SIZES, eager=True)}</figure>
 {body_html}
 <div class="box reviewed"><p><b>{PUBLISHED_BY}</b></p><p><a href="/about">About TrueSquare Remodel</a></p></div>
 </article>
@@ -116,7 +118,7 @@ def render_post(post, published, photos):
 {related_posts(post, published, photos)}
 {build.book()}"""
     noindex = bool(m.get("noindex") or m.get("draft"))
-    head_extra = (BLOG_CSS_TAG + '\n' +
+    head_extra = (build.preload_img(hero["file"], BLOG_HERO_SIZES) + '\n' + BLOG_CSS_TAG + '\n' +
                   f'<meta property="article:published_time" content="{bc.seattle_iso(pub)}">\n'
                   f'<meta property="article:modified_time" content="{bc.seattle_iso(upd or pub)}">\n'
                   '<link rel="alternate" type="application/rss+xml" title="TrueSquare Remodel blog" href="/blog/rss.xml">')

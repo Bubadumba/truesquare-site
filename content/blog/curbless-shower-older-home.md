@@ -39,7 +39,7 @@ The sheet is old. It dates from September 2016 and follows the 2015 Uniform Plum
 
 At 1/4 inch per foot, the drop grows with the distance from the farthest edge to the drain. Here is the arithmetic for four layouts:
 
-| Shower floor | Drain | Longest run to the drain | Minimum drop at 1/4 inch per foot |
+| Shower floor | Drain | Run from the wall to the drain | Minimum drop at 1/4 inch per foot |
 | :- | :- | :- | :- |
 | 36 x 36 inches | Center | 18 inches | 3/8 inch |
 | 60 x 36 inches | Center | 30 inches | 5/8 inch |
@@ -48,7 +48,7 @@ At 1/4 inch per foot, the drop grows with the distance from the farthest edge to
 
 That is the slope alone. The tray or mortar bed, the membrane and the drain body need room too, and their thickness depends on the product. So the real question is how deep your floor can go.
 
-{{photo id="b05" caption="Black hexagon mosaic on a shower floor with a round center drain. Small tiles follow a floor that slopes to the drain from every side." alt="Black hexagon mosaic shower floor with a round center drain and white subway tile walls" size="half"}}
+{{photo id="b05" caption="Black hexagon mosaic on a curbed shower floor with a round center drain. Small tiles like these can follow a floor sloped to a center drain." alt="Black hexagon mosaic shower floor with a round center drain and white subway tile walls" size="half"}}
 
 ## Step 1. Is the bathroom floor on wood joists or a concrete slab?
 
@@ -78,7 +78,7 @@ The existing floor stays put. A prefabricated tray sits on top, and a short ramp
 
 ### Raise the bathroom floor
 
-The rest of the floor is built up to the shower's height, so the room reads as one level. Watch the doorway. Now the bathroom sits higher than the hall, and the door and threshold need a plan.
+The rest of the floor is built up to the shower's height, so the whole room is one level. Watch the doorway. Now the bathroom sits higher than the hall, and the door and threshold need a plan.
 
 ## Step 3. Center drain or linear drain?
 
@@ -97,13 +97,13 @@ Our recommendation: a linear drain when the floor depth allows it, a center drai
 
 Past the glass. Without a curb, nothing separates the wet zone from the dry floor. Schluter's answer for a curbless shower is to waterproof the whole bathroom floor if you can ([Schluter FAQ, checked December 2026](https://www.schluter.com/schluter-us/en_US/faq-how-far-should-waterproofing-extend-beyond-shower-threshold-curbless-shower)). Seams, floor-to-wall joints and the shower edge all get sealed.
 
-In a 5 x 8 foot hall bath we would cover the whole floor. There is little dry floor left to save, and a membrane is cheap next to a rotted subfloor at the door.
+In a 5 x 8 foot hall bath, cover the whole floor. There is little dry floor left to save, and a membrane is cheap next to a rotted subfloor at the door.
 
 Then there is the test. Sammamish's guideline describes an inspection with at least 2 inches of standing water in the shower pan ([City of Sammamish, checked December 2026](https://www.sammamish.us/media/eladgwff/residential-shower-subpan-guideline.pdf)). A pan with no curb can't hold that water by itself. Ask your installer how it will be flood-tested before tile.
 
 ## Step 5. Where does the splash go without a curb?
 
-The slope and the glass do the job a curb used to do. A fixed glass panel with one open end has no hardware to clean. It needs enough shower length to keep the spray inside, so aim the shower head away from the opening.
+The slope and the glass do the job a curb used to do. A fixed glass panel with one open end has no door hinges or track to clean; aim the shower head away from the opening so the spray stays inside.
 
 A door needs clear width. Sammamish's guideline asks for a threshold wide enough for a 22 inch clear opening ([City of Sammamish, checked December 2026](https://www.sammamish.us/media/eladgwff/residential-shower-subpan-guideline.pdf)). A hinged door also needs open floor in front of it; in a narrow alcove, a sliding door avoids that. Order the glass last, once the tile is set.
 
@@ -127,9 +127,9 @@ Each of these is easy to catch before tile and hard to fix after it:
 
 ## When should you call a contractor about a curbless shower?
 
-Before you buy tile, a drain or glass. The floor decides everything else, and the floor is the part you can't see.
+Before you buy tile, a drain or glass. The joists or the slab decide which of the methods in Step 2 fits.
 
-At the free in-home visit, Serhii measures the bathroom himself. He checks whether a curbless build is practical in your house: what the floor sits on, and where a drain could go. Within 5 hours after the visit you get the written scope of work and an itemized written price. No decision is needed at the visit.
+At the free in-home visit, Serhii measures the bathroom himself. Ask him what the floor sits on and where a drain could go. Within 5 hours after the visit you get the written scope of work and an itemized written price. No decision is needed at the visit.
 
 Moving a shower drain is plumbing work, done with permits, and we handle the paperwork. Our crew of licensed subcontractors does the work, and Serhii stays your one point of contact. For curb heights and glass choices, see our [walk-in shower options](/walk-in-shower). To talk it through, call +1 206-222-2328.
 
@@ -139,9 +139,9 @@ Moving a shower drain is plumbing work, done with permits, and we handle the pap
 - q: Can you build a curbless shower on a second floor?
   a: Often, when the floor is wood-framed and the joists have room. The shower area of the subfloor is recessed between the joists. Schluter's bracket system, for example, needs joists no more than 19.2 inches apart on center and a floor cavity deep enough for the plumbing after the recess.
 - q: Does a curbless shower remodel need a permit?
-  a: Moving or replacing the shower drain is plumbing work, and on our projects plumbing and electrical work is done with permits that we handle. Cutting or reframing joists is structural work that starts with an engineer. Which Seattle agency issues which permit is covered in our permit guide.
+  a: Moving or replacing the shower drain is plumbing work, and on our projects plumbing and electrical work is done with permits that we handle. If joists have to be cut or reframed, have a structural engineer size the change first. Which Seattle agency issues which permit is covered in our permit guide.
 - q: Can a curbless shower go in a basement bathroom?
-  a: Yes, but on a concrete slab the recess means saw-cutting the slab, reshaping the drain line under it and pouring the shower area back lower. Bracket systems made for wood floors, such as Schluter's, cannot be used on masonry. The free visit shows what your floor allows.
+  a: Yes, but on a concrete slab the recess means saw-cutting the slab, reshaping the drain line under it and pouring the shower area back lower. Bracket systems made for wood floors, such as Schluter's, cannot be used on masonry. Look at the floor from below first, as in Step 1.
 - q: Is a curbless shower more likely to leak?
-  a: Only when the slope, the drain or the waterproofing is wrong, because no curb backs them up. Schluter recommends waterproofing the whole bathroom floor for a curbless shower, with every seam and transition sealed. A flood test of the pan before tile finds a leak while it is still cheap to fix.
+  a: Only when the slope, the drain or the waterproofing is wrong. No curb backs them up. Schluter recommends waterproofing the whole bathroom floor for a curbless shower, with every seam and transition sealed. A flood test of the pan before tile finds a leak while it is still cheap to fix.
 :::

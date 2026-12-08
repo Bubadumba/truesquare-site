@@ -1,6 +1,6 @@
 ---
 title: "Walk-in shower vs tub: which is right for your home"
-description: "Walk-in shower vs tub: switch if nobody in the house takes baths. Keep a tub for small kids or if it is the home's only one. Resale, safety, permits."
+description: "Walk-in shower vs tub: switch if nobody in the house takes baths. Keep a tub for small kids or if it is the home's only one. Also covers resale and permits."
 pubDate: 2026-12-08
 heroPhoto: b19
 tags: [walk-in-shower, bathtub, tub-to-shower, resale, permits, seattle]
@@ -26,7 +26,7 @@ That is the short answer to walk-in shower vs tub. The longer one depends on eig
 
 ## How do a walk-in shower and a tub compare?
 
-A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. It is also the safer resale bet when it is the last tub in the house.
+A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. Most experts quoted by NAR's REALTOR Magazine in 2018 said a house should keep at least one tub.
 
 | Factor | Walk-in shower | Tub with a tile surround |
 | :- | :- | :- |
@@ -39,7 +39,7 @@ A walk-in shower is the better daily fit for adults who only shower, and the eas
 | Timeline | Typically 2 to 4 weeks of construction on our jobs | Same range, with no sloped shower floor to build |
 | Permit | Required in MyBuildingPermit cities; a plumbing permit in Seattle | Also required in MyBuildingPermit cities |
 
-The permit row comes from the [MyBuildingPermit tip sheet](https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf) and [Public Health Seattle & King County](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits). The resale row is from [NAR's REALTOR Magazine](https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale), the safety row from the [CDC](https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm). We checked all four in December 2026. The timeline comes from our own jobs.
+The permit row comes from the [MyBuildingPermit tip sheet](https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf) and [Public Health Seattle & King County](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits). The resale row is from [NAR's REALTOR Magazine](https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale), the safety row from the [CDC](https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm). We checked all four in December 2026. The timeline is our typical construction range, depending on scope.
 
 :::callout note
 In Bellevue, Kirkland, Sammamish, Issaquah, Mercer Island, Bothell and unincorporated King County, the permit is no reason to keep the tub. These places share one MyBuildingPermit tip sheet. It says tub and shower replacement does require a permit, so a new tub needs one just like a new shower ([Construction Tip Sheet 00, June 11, 2026, checked December 2026](https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf)).
@@ -81,7 +81,7 @@ The door is the real space question. A hinged glass door needs clear floor in fr
 
 If it is the only tub in the house and you may sell within a few years, keep it. If another tub stays down the hall, we would convert the bathroom you use every day.
 
-We found no survey that measures this. The best roundup we read is a 2018 piece in NAR's REALTOR Magazine that asked agents, designers and a housing-market firm ([NAR, checked December 2026](https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale)). Jonathan Miller of Miller Samuel called at least one tub a must. A Coldwell Banker agent in New Jersey said young families ask for one most, since many parents see a tub as safer for small kids.
+The best roundup we read is a 2018 piece in NAR's REALTOR Magazine that asked agents, designers and a housing-market firm ([NAR, checked December 2026](https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale)). Jonathan Miller of Miller Samuel considers at least one tub a must. A Coldwell Banker agent in New Jersey named young families with small children as one of the two groups that most need a tub, since many parents see a tub as safer than a shower.
 
 Not everyone agreed. A Chicago designer sold her own house with no tub and did not think it hurt the value. She put that down to the showers.
 
@@ -109,13 +109,13 @@ The same AAP page adds a plumbing tip: set the water heater so the hottest water
 
 For families, the middle path is simple. Convert the primary bath and keep the tub in the hall bath for the kids.
 
-## How long does each project take?
+## How long does the work take?
 
-On our jobs, construction typically takes 2 to 4 weeks, depending on scope, for either project. The exact start date is in the written agreement.
+Our typical construction range is 2 to 4 weeks, depending on scope. The exact start date is in the written agreement.
 
 A conversion has more steps inside that range. The tub comes out, the drain moves, and the crew builds a sloped shower floor and a waterproof membrane before any tile goes on. A new tub needs no sloped floor, so that step drops out.
 
-Our crew of licensed subcontractors does the work. Serhii stays your one point of contact by phone and text, from the first visit to the final walk-through. Here is what our [tub to shower conversion](/tub-to-walk-in-shower) includes, from tear-out to glass.
+Our crew of licensed subcontractors does the work. Serhii stays your one point of contact by phone and text, from the first visit to the final walk-through. Here is what our [tub to walk-in shower conversion](/tub-to-walk-in-shower) includes, from tear-out to glass.
 
 :::callout owner
 If the crew finds hidden damage when the old tub comes out, we stop and send you photos and a written price for the fix. Nothing moves forward without your written OK. The rest of the price stays the same.
@@ -158,9 +158,7 @@ If you are still torn, say so at the free visit. Serhii measures every project h
 - q: Is a tub to shower conversion worth it?
   a: It is worth it when nobody in the house takes baths and another tub stays elsewhere, or when you plan to stay for years. It is a harder call when it is the only tub and you may sell soon. Experts quoted by NAR's REALTOR Magazine in 2018 mostly advised keeping at least one tub in the house.
 - q: Should I keep a bathtub for resale if I have two bathrooms?
-  a: Our advice is to keep one. Convert the primary bath to a walk-in shower and leave the tub in the hall bath. A Coldwell Banker agent quoted by NAR's REALTOR Magazine said young families are the buyers who ask for a tub most. One tub covers them, and you still get the shower you use every day.
-- q: How long does it take to replace a tub with a walk-in shower?
-  a: On our jobs, construction typically takes 2 to 4 weeks, depending on scope. The exact start date is in the written agreement. If the crew finds hidden damage under the old tub, you get photos and a written price for the fix, and nothing extra is done without your written OK.
+  a: Our advice is to keep one. Convert the primary bath to a walk-in shower and leave the tub in the hall bath. A Coldwell Banker agent quoted by NAR's REALTOR Magazine named young families with small children as one of the two groups that most need a tub. One tub covers them, and you still get the shower you use every day.
 - q: Do I need a permit to replace a tub with a new tub?
   a: In Bellevue, Kirkland, Sammamish, Issaquah, Mercer Island, Bothell and unincorporated King County, yes. Their shared MyBuildingPermit tip sheet says tub and shower replacement requires a permit. In Seattle, Public Health requires a plumbing permit to install, relocate or change plumbing. If nothing moves, ask Public Health before you start.
 - q: Can I make a tub safer without removing it?

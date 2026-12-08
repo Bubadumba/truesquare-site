@@ -16,7 +16,7 @@ python3 tools/generate_image.py --help # illustrations via the OpenAI Images API
 ## Who edits what
 - The content agent (skill `.claude/skills/seo-article/SKILL.md`, critic `.claude/agents/article-critic.md`) edits ONLY
   `content/**`, `public/blog/**`, `public/img/blog/ai/**`, `public/sitemap.xml`, `public/_redirects`, `public/llms.txt`,
-  `public/llms-full.txt`; everything outside `content/` only through the build scripts. CI job `scope` fails an agent branch that touches anything else.
+  `public/llms-full.txt`, `public/img/r/**`; everything outside `content/` only through the build scripts. CI job `scope` fails an agent branch that touches anything else.
 - The owner edits everything else: `tools/`, `public/css`, `public/js`, main pages, workflows, `.claude/`, this file.
   Ad landing pages come from `tools/build_lp.py` / `tools/build_lp_v3.py` (not part of CI's rebuild check; frozen) and keep
   `public/css/site.css`. Main pages: content in `tools/pages/*.py`, shell in `tools/sitekit.py`, styles in `public/css/main.css`

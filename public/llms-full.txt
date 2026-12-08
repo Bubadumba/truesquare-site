@@ -2714,7 +2714,7 @@ That is the short answer to walk-in shower vs tub. The longer one depends on eig
 
 ## How do a walk-in shower and a tub compare?
 
-A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. It is also the safer resale bet when it is the last tub in the house.
+A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. Most experts quoted by NAR's REALTOR Magazine in 2018 said a house should keep at least one tub.
 
 | Factor | Walk-in shower | Tub with a tile surround |
 | :- | :- | :- |
@@ -2727,7 +2727,7 @@ A walk-in shower is the better daily fit for adults who only shower, and the eas
 | Timeline | Typically 2 to 4 weeks of construction on our jobs | Same range, with no sloped shower floor to build |
 | Permit | Required in MyBuildingPermit cities; a plumbing permit in Seattle | Also required in MyBuildingPermit cities |
 
-The permit row comes from the MyBuildingPermit tip sheet (https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf) and Public Health Seattle & King County (https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits). The resale row is from NAR's REALTOR Magazine (https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale), the safety row from the CDC (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm). We checked all four in December 2026. The timeline comes from our own jobs.
+The permit row comes from the MyBuildingPermit tip sheet (https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf) and Public Health Seattle & King County (https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits). The resale row is from NAR's REALTOR Magazine (https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale), the safety row from the CDC (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm). We checked all four in December 2026. The timeline is our typical construction range, depending on scope.
 
 ## Do you take baths, or only showers?
 
@@ -2761,7 +2761,7 @@ The door is the real space question. A hinged glass door needs clear floor in fr
 
 If it is the only tub in the house and you may sell within a few years, keep it. If another tub stays down the hall, we would convert the bathroom you use every day.
 
-We found no survey that measures this. The best roundup we read is a 2018 piece in NAR's REALTOR Magazine that asked agents, designers and a housing-market firm (NAR, checked December 2026 (https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale)). Jonathan Miller of Miller Samuel called at least one tub a must. A Coldwell Banker agent in New Jersey said young families ask for one most, since many parents see a tub as safer for small kids.
+The best roundup we read is a 2018 piece in NAR's REALTOR Magazine that asked agents, designers and a housing-market firm (NAR, checked December 2026 (https://www.nar.realtor/magazine/real-estate-news/home-and-design/just-how-important-is-a-bathtub-for-resale)). Jonathan Miller of Miller Samuel considers at least one tub a must. A Coldwell Banker agent in New Jersey named young families with small children as one of the two groups that most need a tub, since many parents see a tub as safer than a shower.
 
 Not everyone agreed. A Chicago designer sold her own house with no tub and did not think it hurt the value. She put that down to the showers.
 
@@ -2789,13 +2789,13 @@ The same AAP page adds a plumbing tip: set the water heater so the hottest water
 
 For families, the middle path is simple. Convert the primary bath and keep the tub in the hall bath for the kids.
 
-## How long does each project take?
+## How long does the work take?
 
-On our jobs, construction typically takes 2 to 4 weeks, depending on scope, for either project. The exact start date is in the written agreement.
+Our typical construction range is 2 to 4 weeks, depending on scope. The exact start date is in the written agreement.
 
 A conversion has more steps inside that range. The tub comes out, the drain moves, and the crew builds a sloped shower floor and a waterproof membrane before any tile goes on. A new tub needs no sloped floor, so that step drops out.
 
-Our crew of licensed subcontractors does the work. Serhii stays your one point of contact by phone and text, from the first visit to the final walk-through. Here is what our tub to shower conversion (/tub-to-walk-in-shower) includes, from tear-out to glass.
+Our crew of licensed subcontractors does the work. Serhii stays your one point of contact by phone and text, from the first visit to the final walk-through. Here is what our tub to walk-in shower conversion (/tub-to-walk-in-shower) includes, from tear-out to glass.
 
 ## Do you need a permit to replace a tub with a walk-in shower?
 
@@ -2836,7 +2836,7 @@ URL: https://truesquareremodel.com/blog/tile-shower-vs-acrylic-liner/
 Title: Tile shower vs acrylic liner: what a one-day remodel gets you
 Published: 2026-12-08
 
-Tile shower vs acrylic shower is really a question about the wall behind the shower. A one-day acrylic system usually fits a cover right over the existing tub or shower (Fixr, checked December 2026 (https://www.fixr.com/articles/one-day-bathroom-remodel)). A tile shower starts by taking the old surround off, down to the framing.
+Tile shower vs acrylic shower is really a question about the wall behind the shower. A one-day acrylic system usually fits a cover right over the existing tub or shower (Fixr, checked December 2026 (https://www.fixr.com/articles/one-day-bathroom-remodel)), while a tile shower starts by taking the old surround off, down to the framing.
 
 Our verdict: a liner is a fair choice when the tub and the wall behind it are sound and speed matters most. If you suspect water behind the old wall or want a different layout, build a tile shower over a waterproof membrane.
 
@@ -2855,7 +2855,7 @@ The liner wins on speed and daily cleaning. Tile wins on what you can inspect an
 | Lifespan claims | Fixr: acrylic surrounds "may only last" 5 to 10 years; sellers advertise long product warranties | InterNACHI: ceramic wall tile 70+ years, with regular maintenance |
 | Repairs | A crack or a leaking seam goes back to the installer | One cracked tile can be cut out and replaced |
 | Timeline | About a day on site | Typically 2 to 4 weeks of construction with our crew |
-| Permits | Ask in writing; depends on the city and the plumbing | A plumbing permit when the valve or drain changes; we handle it |
+| Permits | Ask in writing; depends on the city and the plumbing | A permit in many cities, always when the valve or drain changes; we handle it |
 
 Sources for the lifespan row: Fixr (https://www.fixr.com/articles/one-day-bathroom-remodel) and the InterNACHI life expectancy chart (https://www.nachi.org/life-expectancy.htm), both checked December 2026. The tile timeline is our own.
 
@@ -2889,7 +2889,7 @@ A liner comes in the colors and patterns the installer offers. Its shape follows
 
 Tile has almost no catalog limit. You pick the tile and the layout, down to the grout color, and you can add a recessed niche between the studs. Large wall tile such as 12x24 inch porcelain means fewer grout lines. Small floor tile gives grip.
 
-The price of that freedom is decisions. A tile shower asks you to pick the tile, the trim, the valve and the glass before work starts. A late pick can stall the job.
+The catch is that you make more decisions. A tile shower asks you to pick the tile, the trim, the valve and the glass before work starts. A late pick can stall the job.
 
 ## Which is easier to clean: acrylic or tile and grout?
 
@@ -2901,7 +2901,7 @@ Both need caulk where the shower meets the tub, the floor or the glass. InterNAC
 
 ## How long does a tile shower vs acrylic shower last?
 
-Nobody publishes a neutral side-by-side test. The numbers online measure different things, and they disagree. This is what each source says.
+We found no neutral side-by-side test. The numbers online measure different things and disagree, so here is what each source says.
 
 | Source | Item | Years | What it measures |
 | :- | :- | :- | :- |
@@ -2916,7 +2916,7 @@ Sources: the InterNACHI chart (https://www.nachi.org/life-expectancy.htm) and Fi
 
 Read the tile row with care. Tile that lasts 70 years says little about the shower around it. A tile shower lives or dies by the waterproofing behind the tile.
 
-Liner sellers answer the lifespan question with a warranty. Many one-day systems advertise product warranties described as lifetime, and the terms differ by company. Some cover only the original buyer. Some leave installation labor out. The FTC's advice fits here: read the warranty before you buy, and assume anything not listed is not covered (FTC, checked December 2026 (https://consumer.ftc.gov/articles/warranties)).
+Liner sellers answer the lifespan question with a warranty. Many one-day systems advertise product warranties described as lifetime, and the terms differ by company. The FTC's advice fits here: read the warranty before you buy, and assume anything not listed is not covered (FTC, checked December 2026 (https://consumer.ftc.gov/articles/warranties)).
 
 Our written warranty is shorter, and we say so: 1 year on our workmanship and installation, plus the manufacturer warranties on fixtures and materials.
 
@@ -2938,7 +2938,7 @@ Those weeks are not idle. When the job has a plumbing permit, the new valve and 
 
 ## Does a liner or a tile shower need a permit?
 
-It depends on the city and on whether the plumbing changes. In Seattle, Public Health Seattle & King County issues plumbing permits. A permit is required to install, relocate or change a plumbing system (Public Health, checked December 2026 (https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits)). A new valve or a moved drain in a tile shower falls under that rule.
+It depends on the city and on whether the plumbing changes. In Seattle, Public Health Seattle & King County issues plumbing permits, and a permit is required to install, relocate or change a plumbing system (Public Health, checked December 2026 (https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits)). A new valve or a moved drain in a tile shower falls under that rule.
 
 Bellevue is blunter. Its permit page says showers and bathtubs require permits (City of Bellevue, checked December 2026 (https://bellevuewa.gov/city-government/departments/development/permits/faqs/work-requiring-permits)). The regional tip sheet used by Bellevue, Kirkland, Issaquah, King County and other member jurisdictions says tub and shower replacement requires a permit. Interior finish work typically does not (MyBuildingPermit, June 2026 edition, checked December 2026 (https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf)).
 
@@ -2948,7 +2948,7 @@ On our jobs, plumbing and electrical work is done with permits, and we handle th
 
 ## Is a one-day bath remodel worth it for you?
 
-Yes, in the right bathroom. Go through both lists. If most of your answers land in one of them, that is your choice.
+Yes, when the tub and the wall are sound and you need the shower back within a day. If most lines in one list below fit your bathroom, that is your choice.
 
 ### Choose a liner if
 
@@ -3001,7 +3001,7 @@ The sheet is old. It dates from September 2016 and follows the 2015 Uniform Plum
 
 At 1/4 inch per foot, the drop grows with the distance from the farthest edge to the drain. Here is the arithmetic for four layouts:
 
-| Shower floor | Drain | Longest run to the drain | Minimum drop at 1/4 inch per foot |
+| Shower floor | Drain | Run from the wall to the drain | Minimum drop at 1/4 inch per foot |
 | :- | :- | :- | :- |
 | 36 x 36 inches | Center | 18 inches | 3/8 inch |
 | 60 x 36 inches | Center | 30 inches | 5/8 inch |
@@ -3038,7 +3038,7 @@ The existing floor stays put. A prefabricated tray sits on top, and a short ramp
 
 ### Raise the bathroom floor
 
-The rest of the floor is built up to the shower's height, so the room reads as one level. Watch the doorway. Now the bathroom sits higher than the hall, and the door and threshold need a plan.
+The rest of the floor is built up to the shower's height, so the whole room is one level. Watch the doorway. Now the bathroom sits higher than the hall, and the door and threshold need a plan.
 
 ## Step 3. Center drain or linear drain?
 
@@ -3057,13 +3057,13 @@ Our recommendation: a linear drain when the floor depth allows it, a center drai
 
 Past the glass. Without a curb, nothing separates the wet zone from the dry floor. Schluter's answer for a curbless shower is to waterproof the whole bathroom floor if you can (Schluter FAQ, checked December 2026 (https://www.schluter.com/schluter-us/en_US/faq-how-far-should-waterproofing-extend-beyond-shower-threshold-curbless-shower)). Seams, floor-to-wall joints and the shower edge all get sealed.
 
-In a 5 x 8 foot hall bath we would cover the whole floor. There is little dry floor left to save, and a membrane is cheap next to a rotted subfloor at the door.
+In a 5 x 8 foot hall bath, cover the whole floor. There is little dry floor left to save, and a membrane is cheap next to a rotted subfloor at the door.
 
 Then there is the test. Sammamish's guideline describes an inspection with at least 2 inches of standing water in the shower pan (City of Sammamish, checked December 2026 (https://www.sammamish.us/media/eladgwff/residential-shower-subpan-guideline.pdf)). A pan with no curb can't hold that water by itself. Ask your installer how it will be flood-tested before tile.
 
 ## Step 5. Where does the splash go without a curb?
 
-The slope and the glass do the job a curb used to do. A fixed glass panel with one open end has no hardware to clean. It needs enough shower length to keep the spray inside, so aim the shower head away from the opening.
+The slope and the glass do the job a curb used to do. A fixed glass panel with one open end has no door hinges or track to clean; aim the shower head away from the opening so the spray stays inside.
 
 A door needs clear width. Sammamish's guideline asks for a threshold wide enough for a 22 inch clear opening (City of Sammamish, checked December 2026 (https://www.sammamish.us/media/eladgwff/residential-shower-subpan-guideline.pdf)). A hinged door also needs open floor in front of it; in a narrow alcove, a sliding door avoids that. Order the glass last, once the tile is set.
 
@@ -3087,9 +3087,9 @@ Each of these is easy to catch before tile and hard to fix after it:
 
 ## When should you call a contractor about a curbless shower?
 
-Before you buy tile, a drain or glass. The floor decides everything else, and the floor is the part you can't see.
+Before you buy tile, a drain or glass. The joists or the slab decide which of the methods in Step 2 fits.
 
-At the free in-home visit, Serhii measures the bathroom himself. He checks whether a curbless build is practical in your house: what the floor sits on, and where a drain could go. Within 5 hours after the visit you get the written scope of work and an itemized written price. No decision is needed at the visit.
+At the free in-home visit, Serhii measures the bathroom himself. Ask him what the floor sits on and where a drain could go. Within 5 hours after the visit you get the written scope of work and an itemized written price. No decision is needed at the visit.
 
 Moving a shower drain is plumbing work, done with permits, and we handle the paperwork. Our crew of licensed subcontractors does the work, and Serhii stays your one point of contact. For curb heights and glass choices, see our walk-in shower options (/walk-in-shower). To talk it through, call +1 206-222-2328.
 

@@ -22,7 +22,7 @@ draft: false
 noindex: false
 ---
 
-Tile shower vs acrylic shower is really a question about the wall behind the shower. A one-day acrylic system usually fits a cover right over the existing tub or shower ([Fixr, checked December 2026](https://www.fixr.com/articles/one-day-bathroom-remodel)). A tile shower starts by taking the old surround off, down to the framing.
+Tile shower vs acrylic shower is really a question about the wall behind the shower. A one-day acrylic system usually fits a cover right over the existing tub or shower ([Fixr, checked December 2026](https://www.fixr.com/articles/one-day-bathroom-remodel)), while a tile shower starts by taking the old surround off, down to the framing.
 
 Our verdict: a liner is a fair choice when the tub and the wall behind it are sound and speed matters most. If you suspect water behind the old wall or want a different layout, build a tile shower over a waterproof membrane.
 
@@ -41,7 +41,7 @@ The liner wins on speed and daily cleaning. Tile wins on what you can inspect an
 | Lifespan claims | Fixr: acrylic surrounds "may only last" 5 to 10 years; sellers advertise long product warranties | InterNACHI: ceramic wall tile 70+ years, with regular maintenance |
 | Repairs | A crack or a leaking seam goes back to the installer | One cracked tile can be cut out and replaced |
 | Timeline | About a day on site | Typically 2 to 4 weeks of construction with our crew |
-| Permits | Ask in writing; depends on the city and the plumbing | A plumbing permit when the valve or drain changes; we handle it |
+| Permits | Ask in writing; depends on the city and the plumbing | A permit in many cities, always when the valve or drain changes; we handle it |
 
 Sources for the lifespan row: [Fixr](https://www.fixr.com/articles/one-day-bathroom-remodel) and the [InterNACHI life expectancy chart](https://www.nachi.org/life-expectancy.htm), both checked December 2026. The tile timeline is our own.
 
@@ -89,7 +89,7 @@ Tile has almost no catalog limit. You pick the tile and the layout, down to the 
 
 {{photo id="b04" caption="Recessed shower niche with a shelf, lined with black hexagon mosaic and framed by large white wall tile." alt="Recessed tile shower niche with a black hexagon mosaic back and a white shelf" size="half"}}
 
-The price of that freedom is decisions. A tile shower asks you to pick the tile, the trim, the valve and the glass before work starts. A late pick can stall the job.
+The catch is that you make more decisions. A tile shower asks you to pick the tile, the trim, the valve and the glass before work starts. A late pick can stall the job.
 
 ## Which is easier to clean: acrylic or tile and grout?
 
@@ -101,7 +101,7 @@ Both need caulk where the shower meets the tub, the floor or the glass. InterNAC
 
 ## How long does a tile shower vs acrylic shower last?
 
-Nobody publishes a neutral side-by-side test. The numbers online measure different things, and they disagree. This is what each source says.
+We found no neutral side-by-side test. The numbers online measure different things and disagree, so here is what each source says.
 
 | Source | Item | Years | What it measures |
 | :- | :- | :- | :- |
@@ -116,7 +116,7 @@ Sources: the [InterNACHI chart](https://www.nachi.org/life-expectancy.htm) and [
 
 Read the tile row with care. Tile that lasts 70 years says little about the shower around it. A tile shower lives or dies by the waterproofing behind the tile.
 
-Liner sellers answer the lifespan question with a warranty. Many one-day systems advertise product warranties described as lifetime, and the terms differ by company. Some cover only the original buyer. Some leave installation labor out. The FTC's advice fits here: read the warranty before you buy, and assume anything not listed is not covered ([FTC, checked December 2026](https://consumer.ftc.gov/articles/warranties)).
+Liner sellers answer the lifespan question with a warranty. Many one-day systems advertise product warranties described as lifetime, and the terms differ by company. The FTC's advice fits here: read the warranty before you buy, and assume anything not listed is not covered ([FTC, checked December 2026](https://consumer.ftc.gov/articles/warranties)).
 
 Our written warranty is shorter, and we say so: 1 year on our workmanship and installation, plus the manufacturer warranties on fixtures and materials.
 
@@ -138,7 +138,7 @@ Those weeks are not idle. When the job has a plumbing permit, the new valve and 
 
 ## Does a liner or a tile shower need a permit?
 
-It depends on the city and on whether the plumbing changes. In Seattle, Public Health Seattle & King County issues plumbing permits. A permit is required to install, relocate or change a plumbing system ([Public Health, checked December 2026](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits)). A new valve or a moved drain in a tile shower falls under that rule.
+It depends on the city and on whether the plumbing changes. In Seattle, Public Health Seattle & King County issues plumbing permits, and a permit is required to install, relocate or change a plumbing system ([Public Health, checked December 2026](https://kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits)). A new valve or a moved drain in a tile shower falls under that rule.
 
 Bellevue is blunter. Its permit page says showers and bathtubs require permits ([City of Bellevue, checked December 2026](https://bellevuewa.gov/city-government/departments/development/permits/faqs/work-requiring-permits)). The regional tip sheet used by Bellevue, Kirkland, Issaquah, King County and other member jurisdictions says tub and shower replacement requires a permit. Interior finish work typically does not ([MyBuildingPermit, June 2026 edition, checked December 2026](https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf)).
 
@@ -148,7 +148,7 @@ On our jobs, plumbing and electrical work is done with permits, and we handle th
 
 ## Is a one-day bath remodel worth it for you?
 
-Yes, in the right bathroom. Go through both lists. If most of your answers land in one of them, that is your choice.
+Yes, when the tub and the wall are sound and you need the shower back within a day. If most lines in one list below fit your bathroom, that is your choice.
 
 ### Choose a liner if
 
