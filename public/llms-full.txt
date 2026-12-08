@@ -2714,14 +2714,14 @@ That is the short answer to walk-in shower vs tub. The longer one depends on eig
 
 ## How do a walk-in shower and a tub compare?
 
-A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. Most experts quoted by NAR's REALTOR Magazine in 2018 said a house should keep at least one tub.
+A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. Three of the experts NAR's REALTOR Magazine quoted in 2018 said a house should keep at least one tub; two disagreed.
 
 | Factor | Walk-in shower | Tub with a tile surround |
 | :- | :- | :- |
 | Daily use | Step in and shower; no tub wall to climb over | Baths and showers; a tub wall to step over every time |
 | Cleaning | Glass to squeegee; small floor tile means more grout | One smooth tub floor; a curtain or door to wash |
 | Space | Takes the old tub alcove; clear glass keeps the room open | Set by the size of the tub |
-| Resale | Fine when another tub stays in the house | Experts quoted by NAR mostly say keep one |
+| Resale | Fine when another tub stays in the house | Three experts quoted by NAR say keep one; two disagree |
 | Safety and aging | Low curb or curbless entry, room for a bench and grab bars | The tub wall stays; add grab bars and non-slip strips |
 | Kids | Hard to bathe a toddler | The easy way to bathe small kids |
 | Timeline | Typically 2 to 4 weeks of construction on our jobs | Same range, with no sloped shower floor to build |
@@ -3105,26 +3105,27 @@ Washington adds two rules of its own: one for the tax line and one for a contrac
 
 ## How to compare bathroom remodel quotes: the line-by-line checklist
 
-Washington's Department of Labor & Industries (L&I) publishes a minimum list for a remodel contract. Price with tax and the specific work come first, then permit fees, payment terms, completion date, warranties and change orders (L&I Hire Smart (https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026).
+Washington's Department of Labor & Industries (L&I) lists what every contract should include at a minimum: the price including sales tax, payment terms and the completion date, permit fees if any, the specific work, a list of materials, major suppliers and subcontractors, and warranties and the change order process (L&I Hire Smart (https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026).
 
-Below is that list as a bathroom remodel quote breakdown, row by row.
+Below is that list as a bathroom remodel quote breakdown, with two rows of our own added.
 
 | Line | What it should say | Red flag |
 | :- | :- | :- |
 | Contractor | Legal name, address, L&I registration number | No registration number on the bid |
 | Scope of work | Demolition and haul-away, repairs, plumbing, electrical, waterproofing, tile, fixtures, glass, cleanup | One line such as "Remodel bathroom, complete" |
-| Materials | Tile, vanity, valve and toilet by model, or an allowance | "Mid-range finishes" with no names |
+| Materials | Tile, vanity, valve and toilet by model, or an allowance; the major suppliers and subcontractors | "Mid-range finishes" with no names |
 | Allowances | A dollar amount for each item and what it covers | A number below the tile you already chose |
 | Waterproofing | The method for the shower walls and floor | Not mentioned |
+| Schedule | Start and completion dates | No dates |
 | Permits and inspections | Which permits, who applies, whether fees are included | Silence on who applies |
 | Sales tax | Its own line, with the rate and the job address | "Tax included" |
 | Payments | A deposit, then payments tied to finished phases | Cash only, or the whole price up front |
 | Change orders | A written price you approve before the work | "Extra work billed as needed" |
 | Warranty | Length and coverage, in writing | A spoken promise |
 
-The registration and payment rows follow L&I, and the tax row follows the Department of Revenue (DOR) guide (both checked December 2026). The rest is our own checklist. If a contractor won't put a missing line in writing, drop that quote.
+The scope, materials, permit, payment, schedule, change order and warranty rows follow L&I's list, the registration row follows its bid advice, and the tax row follows the Department of Revenue (DOR) guide (all checked December 2026). The allowance and waterproofing rows are our own. If a contractor won't put a missing line in writing, drop that quote.
 
-For our own estimate, Serhii Tomilov, the owner, measures the bathroom at a free visit and writes every price himself. Within 5 hours after the visit, you get the scope of work and an itemized written price, with sales tax on its own line. Nobody asks you to decide at the visit.
+For our own estimate, Serhii Tomilov, the owner, measures the bathroom at a free visit and writes every price himself. You get an itemized written price within 5 hours after the visit, with sales tax on its own line, plus a written scope of work. Nobody asks you to decide at the visit.
 
 ## Allowances or fixed lines: why the cheaper estimate can cost more
 
@@ -3142,13 +3143,13 @@ It should sit on its own line, with the rate for the job address. The DOR taxes 
 
 The rate also moves with the calendar. Seattle's combined rate is 10.55% from October 1 to December 31, 2026 (DOR Q4 2026 rate flyer (https://dor.wa.gov/sites/default/files/2026-08/Q426_LSU-flyer-by-county.pdf), checked December 2026). On January 1, 2027, it goes to 10.66% after a King County increase (DOR change notice (https://dor.wa.gov/sites/default/files/2026-11/Q127_King_County_CFS_TBD.pdf), checked December 2026).
 
-On $20,000 of work, that is a tax line of $2,110 at the December rate and $2,132 at the January rate. A December quote and a January quote can both be honest. Compare the price before tax first. If the job runs past December 31, ask each contractor in writing which rate the bills will use. Our guide to the sales tax line (/blog/sales-tax-remodeling-washington/) has the rules and the rates for 12 cities.
+On $20,000 of work, the tax line is $2,110 in December and $2,132 in January. A December quote and a January quote can both be honest. Compare the price before tax first. If the job runs past December 31, ask each contractor in writing which rate the bills will use. Our guide to the sales tax line (/blog/sales-tax-remodeling-washington/) has the rules and the rates for 12 cities.
 
 ## Who pulls the permits, and who pays for them?
 
 When a bathroom job moves plumbing or adds wiring, the quote should name the permits and who applies for them. It should also say whether the fees are in the price. L&I counts permit fees among the basics of a remodel contract (L&I Hire Smart (https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026).
 
-Which agency issues each permit depends on the address. For a Seattle house, see which Seattle permits apply (/blog/seattle-bathroom-permit/). In an older house, also ask whether an asbestos survey before demolition (/blog/asbestos-bathroom-remodel-seattle/) is in the price or listed as an exclusion.
+Which agency issues each permit depends on the address; for a Seattle house, see which Seattle permits apply (/blog/seattle-bathroom-permit/). In an older house, also ask whether an asbestos survey before demolition (/blog/asbestos-bathroom-remodel-seattle/) is in the price or listed as an exclusion.
 
 On our jobs, plumbing and electrical work is done with permits, and we handle the paperwork.
 
@@ -3162,11 +3163,11 @@ Our schedule follows the work. We take a deposit when you sign the contract. The
 
 A change order is a written change to the scope and the price, approved before the extra work starts. L&I lists that process among contract basics (L&I Hire Smart (https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026). If a quote is silent on changes, ask how extra work is priced and who signs off.
 
-Our price changes for two reasons only: an upgrade you choose, or hidden damage we find. For damage, we stop and send photos with a written price for the fix. Nothing moves forward without your written OK. The rest of the price stays the same.
+Our price changes for two reasons only: an upgrade you choose, or hidden damage we find. If we find damage, we stop and send photos. You also get a written price for the fix, and nothing moves forward without your written OK. The rest of the price stays the same.
 
 ## How do you check the contractor before you sign?
 
-Look up the registration number in the L&I verify tool. L&I says it shows the contractor's bond and liability insurance, plus any outstanding infractions (L&I Hire Smart (https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026).
+Look up the registration number in the L&I verify tool (https://secure.lni.wa.gov/verify/). L&I says it shows the contractor's bond and liability insurance, plus any outstanding infractions (L&I Hire Smart (https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026).
 
 Then read the disclosure statement. For a residential job of $1,000 or more, the contractor must hand it to you before work starts (RCW 18.27.114 (https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2018%20%20TITLE/RCW%20%2018%20.%2027%20%20CHAPTER/RCW%20%2018%20.%2027%20.114.htm), checked December 2026). The form warns that the contractor's bond might not cover your claim, and that your property can be liened if subcontractors or suppliers go unpaid. It also tells you that you may withhold part of the price as retainage. Under the same law, a contractor who can't prove you got the statement can't bring a lien claim on that contract.
 

@@ -26,14 +26,14 @@ That is the short answer to walk-in shower vs tub. The longer one depends on eig
 
 ## How do a walk-in shower and a tub compare?
 
-A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. Most experts quoted by NAR's REALTOR Magazine in 2018 said a house should keep at least one tub.
+A walk-in shower is the better daily fit for adults who only shower, and the easier one to use as you get older. A tub is better for bathing small kids. Three of the experts NAR's REALTOR Magazine quoted in 2018 said a house should keep at least one tub; two disagreed.
 
 | Factor | Walk-in shower | Tub with a tile surround |
 | :- | :- | :- |
 | Daily use | Step in and shower; no tub wall to climb over | Baths and showers; a tub wall to step over every time |
 | Cleaning | Glass to squeegee; small floor tile means more grout | One smooth tub floor; a curtain or door to wash |
 | Space | Takes the old tub alcove; clear glass keeps the room open | Set by the size of the tub |
-| Resale | Fine when another tub stays in the house | Experts quoted by NAR mostly say keep one |
+| Resale | Fine when another tub stays in the house | Three experts quoted by NAR say keep one; two disagree |
 | Safety and aging | Low curb or curbless entry, room for a bench and grab bars | The tub wall stays; add grab bars and non-slip strips |
 | Kids | Hard to bathe a toddler | The easy way to bathe small kids |
 | Timeline | Typically 2 to 4 weeks of construction on our jobs | Same range, with no sloped shower floor to build |
@@ -156,7 +156,7 @@ If you are still torn, say so at the free visit. Serhii measures every project h
 
 :::faq
 - q: Is a tub to shower conversion worth it?
-  a: It is worth it when nobody in the house takes baths and another tub stays elsewhere, or when you plan to stay for years. It is a harder call when it is the only tub and you may sell soon. Experts quoted by NAR's REALTOR Magazine in 2018 mostly advised keeping at least one tub in the house.
+  a: It is worth it when nobody in the house takes baths and another tub stays elsewhere, or when you plan to stay for years. It is a harder call when it is the only tub and you may sell soon. Three of the experts NAR's REALTOR Magazine quoted in 2018 said a house should keep at least one tub; two disagreed.
 - q: Should I keep a bathtub for resale if I have two bathrooms?
   a: Our advice is to keep one. Convert the primary bath to a walk-in shower and leave the tub in the hall bath. A Coldwell Banker agent quoted by NAR's REALTOR Magazine named young families with small children as one of the two groups that most need a tub. One tub covers them, and you still get the shower you use every day.
 - q: Do I need a permit to replace a tub with a new tub?

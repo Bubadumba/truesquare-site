@@ -72,3 +72,6 @@ Note on b09: the photo shows a bathtub with black-framed sliding glass doors, la
 
 ## Orchestrator change (2026-12-08)
 Hero changed from b09 to b20: b09 shows a tub with sliding glass doors, not a walk-in shower. b20 is a corner walk-in shower with frameless glass and a hexagon mosaic floor (it has a curb; the alt from photos.json describes only what is visible).
+
+## Critic verdicts (2026-12-08)
+Pass 1 FAIL → required edits applied by the orchestrator. Pass 2: PASS.

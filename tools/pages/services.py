@@ -282,7 +282,7 @@ def walkin():
   <div class="prose">
     {head("Real work", "Walk-in showers by our crew.")}
     {gallery([("b17.jpg", "Walk-in shower with marble-look tile and a lit niche", "Walk-in shower"), ("b23.jpg", "Walk-in shower with a sliding glass door", "Sliding door"),
-              ("b02.jpg", "Walk-in shower with large gray tile and a half wall", "Half wall"), ("b03.jpg", "Lit niche in marble-look tile", "Lit niche")], cls="pgal")}
+              ("b02.jpg", "Walk-in shower with large gray tile and a half wall", "Half wall")], cls="pgal")}
   </div>
 </div>""") + reasons_section() + steps_section("alt") + \
         related(["/tub-to-walk-in-shower", "/shower-remodeling", "/aging-in-place-bathroom"], "Related projects.") + \

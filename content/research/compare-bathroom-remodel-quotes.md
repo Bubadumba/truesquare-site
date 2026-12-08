@@ -85,3 +85,11 @@ Not used: "No allowances to fill in later" appears on the generated site pages b
 | body (allowances section) | tile and a vanity, the two items most often written as allowances | the paragraph explains how a tile or vanity choice changes the price | 4:3 slot (photo is portrait, used size="half") | b16 | real, clientConsent true | 0 | 0 |
 
 Hero alt comes from photos.json altDefault ("Vanity with vessel sink and large-format tile"); this run may not edit photos.json, so the hero alt does not carry the target query.
+
+## Correction after the critic (2026-12-08)
+L&I Hire Smart lists, for all contracts at a minimum: price including sales tax, payment terms and completion date; permit fees if applicable; the specific work; a list of materials, major suppliers and subcontractors; warranties and the change order process. The first draft dropped the materials/suppliers/subcontractors item and the completion date row and implied an order; both fixed in the article (Schedule row added, Materials row extended, FAQ 1 extended).
+
+Note (orchestrator, 2026-12-08): photos.json `usedIn` for b14 and b16 was updated by the orchestrator after drafting (allowed: content/** is in scope).
+
+## Critic verdicts (2026-12-08)
+Pass 1 FAIL → required edits applied by the orchestrator. Pass 2: PASS.

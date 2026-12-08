@@ -69,3 +69,6 @@ Verdict in two sentences; disclosure; H2 compare with the 8-row table (old tub a
 | body (design choices) | a tile detail a liner cannot match | supports the design paragraph (niche, mosaic, large-format wall tile) | 1:1 or 4:3 wanted; photo is portrait 676x1200, placed at size half | b04 (recessed niche with shelf, black hexagon mosaic back, large white wall tile) | real, clientConsent true | 0 | 0 |
 
 Both photos are assigned by the brief. photos.json is not edited here (the orchestrator adds `usedIn`). The hero alt comes from photos.json `altDefault` ("Bathroom with skylight and glass shower"); suggested richer alt for the orchestrator: "Walk-in tile shower with a frameless glass door, white textured wall tile and a patterned niche under a skylight".
+
+## Critic verdicts (2026-12-08)
+Pass 1 FAIL → required edits applied by the orchestrator. Pass 2: PASS.

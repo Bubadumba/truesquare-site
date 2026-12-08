@@ -494,3 +494,4 @@ footer{background:var(--ink);color:var(--on-ink);padding-block:64px calc(96px + 
 .hero .kicker,.phero .kicker,.band .kicker{color:var(--peach)}
 .hphoto img{object-position:50% 70%}
 @media (min-width:960px){.hphoto img{object-position:50% 50%}}
+@media (min-width:760px){.prose .pgal{grid-template-columns:repeat(3,1fr)}}
