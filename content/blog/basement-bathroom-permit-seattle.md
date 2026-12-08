@@ -92,7 +92,7 @@ For the daily fine and the seller side, see [unpermitted bathroom work in Seattl
 We cover every permit on our jobs, including the electrical and plumbing permits, and we pull the permits for a layout change. You do not have to pull any of them.
 :::
 
-For the scope of work itself, see our [bathroom remodeling](/bathroom-remodeling) page. This page covers permits only, not ADU scopes or prices.
+For the scope of work itself, see our [bathroom remodeling](/bathroom-remodeling) page. This page covers permits only, not ADU scopes or prices; for a shower with no step on a basement slab, read [what a curbless shower takes](/blog/curbless-shower-older-home/).
 
 :::faq
 - q: Do I need a permit to add a bathroom to my basement in Seattle?

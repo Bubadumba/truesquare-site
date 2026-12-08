@@ -65,7 +65,7 @@ Some cities also have a "Non-RTA" area with a lower rate. Bellevue, Redmond, Ren
 
 Multiply the contract price by the rate. This is just math, not a quote: every $10,000 of contract price at a Seattle address adds $1,055 of tax (10,000 x 10.55%). At a Bellevue address it adds $1,030.
 
-Seattle versus Bellevue is $25 per $10,000. Two estimates for the same bathroom can differ by thousands. So compare them on the price before tax first, then on the total.
+Seattle versus Bellevue is $25 per $10,000. Two estimates for the same bathroom can differ by thousands. So compare them on the price before tax first, then on the total, and read the rest of each [bathroom remodel quote line by line](/blog/compare-bathroom-remodel-quotes/).
 
 :::callout tip
 Ask every contractor for the tax line in writing, with the rate and the address it was figured for. If one estimate says "tax included" and another lists it separately, you are not comparing the same numbers.

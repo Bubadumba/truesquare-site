@@ -4,7 +4,7 @@
 .blogpost h2{margin-top:18px}
 .blogpost a{color:var(--coral-dk)}
 .blogpost ul,.blogpost ol{margin:0;padding-left:22px;display:grid;gap:6px}
-.blogpost table{border-collapse:collapse;width:100%;font-size:15.5px}
+.blogpost table{border-collapse:collapse;width:100%;font-size:15.5px;display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
 .blogpost th,.blogpost td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
 .blogpost th{background:var(--grey);color:var(--ink);font-weight:700}
 .blogpost figure{margin:6px 0}

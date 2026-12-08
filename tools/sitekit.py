@@ -66,7 +66,7 @@ SITE_CSS = MAIN_CSS  # name kept for older imports
 TRUST = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "partials", "trust.html"), encoding="utf-8").read().strip()
 
 FONT_FACES = ('@font-face{font-family:"Bricolage Grotesque";font-style:normal;font-weight:700 800;font-display:swap;'
-              'src:url(/fonts/bricolage-v2.woff2) format("woff2")}'
+              'src:url(/fonts/bricolage-800.woff2) format("woff2")}'
               '@font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;'
               'src:url(/fonts/inter-v2.woff2) format("woff2")}')
 
@@ -107,7 +107,7 @@ def _variants(src):
     os.makedirs(IMG_OUT, exist_ok=True)
     rgb = None
     for x in widths:
-        for ext, kw in (("avif", {"quality": 52}), ("webp", {"quality": 74, "method": 6})):
+        for ext, kw in (("avif", {"quality": 45}), ("webp", {"quality": 74, "method": 6})):
             out = os.path.join(IMG_OUT, f"{name}-{x}.{ext}")
             if os.path.exists(out):
                 continue
@@ -364,7 +364,7 @@ def biz_node(full=False):
          "telephone": "+1-206-222-2328", "sameAs": profiles.SAME_AS}
     if full:
         n.update({
-            "email": EMAIL, "logo": SITE + "/img/logo-512.png", "image": [SITE + "/img/p/b10.jpg", SITE + "/img/p/b19.jpg", SITE + "/img/p/ba01.jpg"],
+            "email": EMAIL, "logo": SITE + "/img/logo-512.png", "image": [SITE + "/img/p/b13.jpg", SITE + "/img/p/b19.jpg", SITE + "/img/p/ba01.jpg"],
             "description": "Bathroom remodeling in Seattle and on the Eastside: full bathroom remodels, tub to walk-in shower conversions and shower remodels. "
                            "The owner measures every project and writes every price; licensed subcontractor crews do the work. WA L&I contractor registration TRUESRL759QK.",
             "priceRange": "$16,000–$28,500 plus WA sales tax for a full bathroom remodel",
@@ -407,7 +407,7 @@ def svc_ld(name, path, desc, stype):
 
 # ---------------------------------------------------------------- page shell
 def page(path, title, desc, body, ld_extra=(), crumbs=None, page_id="home", robots="index,follow",
-         og_image="/img/p/b10.jpg", full_biz=False, og_type="website", head_extra="", body_class="", biz_extra=None,
+         og_image="/img/p/b13.jpg", full_biz=False, og_type="website", head_extra="", body_class="", biz_extra=None,
          preload=""):
     """Wrap a body in the shared head/header/footer. Signature kept for tools/build_blog.py."""
     url = SITE + ("" if path == "/" else path) if path != "/" else SITE + "/"
@@ -440,7 +440,7 @@ def page(path, title, desc, body, ld_extra=(), crumbs=None, page_id="home", robo
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="{robots}">
 <link rel="canonical" href="{url}">
-<link rel="preload" href="/fonts/bricolage-v2.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/bricolage-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter-v2.woff2" as="font" type="font/woff2" crossorigin>{pre}
 <style>{FONT_FACES}</style>
 <style>{MAIN_CSS}</style>
@@ -583,7 +583,7 @@ CARD = {
     "/walk-in-shower": ("/img/p/b17.jpg", "Walk-in shower with large marble-look tile and a lit niche", "Walk-in showers", "Low curb or curbless where the floor allows, glass panel, niche, bench."),
     "/small-bathroom-remodel": ("/img/p/b01.jpg", "Small bathroom with a floating white vanity and black-framed mirror", "Small bathroom remodel", "Hall baths, guest baths and 5x8 rooms that work harder."),
     "/bathtub-replacement": ("/img/p/b12.jpg", "New tub with marble-look tile surround and a mosaic niche", "Bathtub replacement", "A new tub with a tiled surround, valve and fresh waterproofing."),
-    "/aging-in-place-bathroom": ("/img/p/b23.jpg", "Walk-in shower with a sliding glass door and a grab bar", "Safer bathroom for aging in place", "Easier entry, grab bar backing in the walls, better light."),
+    "/aging-in-place-bathroom": ("/img/p/b23.jpg", "Walk-in shower with a low curb and a sliding glass door", "Safer bathroom for aging in place", "Easier entry, grab bar backing in the walls, better light."),
     "/kitchen-renovations": ("/img/p/k06.jpg", "White kitchen with quartz counters and a marble-look backsplash", "Kitchen remodeling", "Cabinets, counters, backsplash and fixtures."),
     "/tile-flooring": ("/img/p/b15.jpg", "Hexagon mosaic tile floor in a laundry room", "Tile installation", "Tile floors, shower walls and backsplashes."),
 }

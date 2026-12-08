@@ -78,7 +78,7 @@ The tip sheet says to check with the local jurisdiction if the property sits in 
 Three points show up on more than one page.
 
 - Moving plumbing needs a plumbing permit. Public Health says so for Seattle and unincorporated King County, Bellevue says so for relocated fixtures, and Renton requires a separate plumbing permit.
-- A tub or shower replacement is not treated like a toilet swap. Bellevue and the regional tip sheet both say it needs a permit.
+- A tub or shower replacement is not treated like a toilet swap. Bellevue and the regional tip sheet both say it needs a permit, and our [tile shower vs acrylic liner](/blog/tile-shower-vs-acrylic-liner/) guide lists what to ask a one-day installer.
 - Interior finish work is on the tip sheet's list of work that typically needs no permit, which covers Bellevue and King County (ask Bellevue about tile, flooring and fans first). Renton's page lists no exemptions. The tip sheet adds a warning: work still has to meet code even when no permit is needed.
 
 {{photo id="b22" caption="Tub with a marble-look tile surround." alt="Tub with a marble-look tile surround" size="half"}}

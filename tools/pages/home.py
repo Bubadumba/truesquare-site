@@ -17,7 +17,7 @@ def hero():
       <div>{rating_chips()}</div>
     </div>
     <div class="hmedia">
-      <figure class="hphoto" style="margin:0">{picture("/img/p/b10.jpg", "Remodeled bathroom with a blue double vanity, a large lit mirror and a glass shower", HOME_SIZES, eager=True)}<figcaption>Real TrueSquare project</figcaption></figure>
+      <figure class="hphoto" style="margin:0">{picture("/img/p/b13.jpg", "Remodeled bathroom with a dark wood double vanity, quartz top, brass faucets and a large lit mirror", HOME_SIZES, eager=True)}<figcaption>Real TrueSquare project</figcaption></figure>
       <div class="estcard" aria-label="What your written price includes">
         <div class="eh"><b>Your written price</b><span>Within 5 hours</span></div>
         <ul>
@@ -83,7 +83,7 @@ def pages():
   {price_card()}
 </div>""", "alt", "pricing-range") + \
         sec(f"""{head("Real work", "Bathrooms our crew has built.", "Photos from TrueSquare projects in the Seattle area. Tap a photo to see it larger.")}
-  {gallery([("ba01.jpg", "Before and after: tub replaced with a tiled walk-in shower", "Tub to shower"), ("b13.jpg", "Dark wood vanity with a quartz top and lit mirror", "Full remodel"),
+  {gallery([("ba01.jpg", "Before and after: tub replaced with a tiled walk-in shower", "Tub to shower"), ("b16.jpg", "Vanity with dark wood-look wall tile", "Full remodel"),
             ("b17.jpg", "Walk-in shower with marble-look tile and a lit niche", "Walk-in shower"), ("b19.jpg", "Green subway tile tub surround", "Tub and tile"),
             ("b14.jpg", "Vanity with a vessel sink and large-format tile", "Full remodel"), ("b20.jpg", "Corner glass shower with a mosaic floor", "Walk-in shower")])}
   <p style="margin-top:18px"><a class="tlink" href="/portfolio">See all project photos →</a></p>""") + \
@@ -91,6 +91,6 @@ def pages():
         guides(["compare-bathroom-remodel-quotes", "walk-in-shower-vs-tub", "seattle-bathroom-permit", "sales-tax-remodeling-washington"], cls="alt") + book()
     html = page("/", "Bathroom Remodeling Contractor in Seattle | TrueSquare",
                 "Seattle and Eastside bathroom remodeling contractor. Free in-home visit, itemized written price within 5 hours. Licensed & Bonded, WA L&I TRUESRL759QK.",
-                body, ld_extra=[faq_ld(f)], full_biz=True, page_id="home", og_image="/img/p/b10.jpg",
-                preload=preload_img("/img/p/b10.jpg", HOME_SIZES))
+                body, ld_extra=[faq_ld(f)], full_biz=True, page_id="home", og_image="/img/p/b13.jpg",
+                preload=preload_img("/img/p/b13.jpg", HOME_SIZES))
     return [("index.html", "/", html)]

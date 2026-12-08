@@ -48,7 +48,7 @@ def seattle():
   </div>
   {price_card()}
 </div>""") + sec(f"""{head("Real work", "Bathrooms our crew has remodeled.", "Photos from TrueSquare projects in the Seattle area. Tap a photo to see it larger.")}
-  {gallery([("b19.jpg", "Green subway tile tub surround with a niche", "Full remodel"), ("b10.jpg", "Double vanity with a large lit mirror and glass shower", "Full remodel"),
+  {gallery([("b19.jpg", "Green subway tile tub surround with a niche", "Full remodel"), ("b18.jpg", "Floating vanity with a vessel sink and black mirror", "Full remodel"),
             ("ba02.jpg", "Before and after: a shower rebuilt with blue tile and a niche", "Shower rebuilt"), ("b16.jpg", "Vanity with dark wood-look wall tile", "Full remodel"),
             ("b20.jpg", "Corner glass shower with a hexagon mosaic floor", "Walk-in shower"), ("b12.jpg", "Tub with marble-look tile and a mosaic niche", "Tub and tile")])}
   <p style="margin-top:18px"><a class="tlink" href="/portfolio">See all project photos →</a></p>""", "alt") + \
@@ -159,7 +159,7 @@ def tub():
 </div>""") + sec(f"""{head("Real work", "Tubs we have turned into showers.", "Before and after photos from TrueSquare projects.")}
   {gallery([("ba01.jpg", "Before and after: tub replaced with a tiled walk-in shower", "Tub to shower"), ("ba02.jpg", "Before and after: shower rebuilt with blue tile and a niche", "Before and after"),
             ("b23.jpg", "Walk-in shower with a sliding glass door and a niche", "Walk-in shower"), ("b20.jpg", "Corner glass shower with a hexagon mosaic floor", "Walk-in shower"),
-            ("b17.jpg", "Walk-in shower with marble-look tile and a lit niche", "Walk-in shower"), ("b09.jpg", "Glass shower under a skylight", "Walk-in shower")])}""", "alt") + \
+            ("b17.jpg", "Walk-in shower with marble-look tile and a lit niche", "Walk-in shower"), ("b02.jpg", "Walk-in shower with large gray tile and a half wall", "Walk-in shower")])}""", "alt") + \
         sec(f"""<div class="split">
   <div class="prose">
     {head("Your choices", "Decide these before the old tub comes out.")}
@@ -211,7 +211,7 @@ def shower():
 </div>""") + sec(f"""{head("Real work", "Showers our crew has rebuilt.")}
   {gallery([("b02.jpg", "Shower with large gray tile and a half wall", "Shower remodel"), ("b03.jpg", "Shower niche with marble-look tile and LED light", "Lit niche"),
             ("b04.jpg", "Shower niche with black hexagon mosaic", "Niche"), ("b05.jpg", "Shower floor with black mosaic tile", "Shower floor"),
-            ("b09.jpg", "Glass shower under a skylight", "Shower remodel"), ("ba02.jpg", "Before and after: shower rebuilt with blue tile", "Before and after")])}""", "alt") + \
+            ("b17.jpg", "Walk-in shower with marble-look tile and a lit niche", "Walk-in shower"), ("ba02.jpg", "Before and after: shower rebuilt with blue tile", "Before and after")])}""", "alt") + \
         sec(f"""<div class="split">
   <div class="prose">
     {head("Signs it is time", "When new grout is not enough.")}
@@ -282,7 +282,7 @@ def walkin():
   <div class="prose">
     {head("Real work", "Walk-in showers by our crew.")}
     {gallery([("b17.jpg", "Walk-in shower with marble-look tile and a lit niche", "Walk-in shower"), ("b23.jpg", "Walk-in shower with a sliding glass door", "Sliding door"),
-              ("b09.jpg", "Glass shower under a skylight", "Fixed glass"), ("b03.jpg", "Lit niche in marble-look tile", "Lit niche")], cls="pgal")}
+              ("b02.jpg", "Walk-in shower with large gray tile and a half wall", "Half wall"), ("b03.jpg", "Lit niche in marble-look tile", "Lit niche")], cls="pgal")}
   </div>
 </div>""") + reasons_section() + steps_section("alt") + \
         related(["/tub-to-walk-in-shower", "/shower-remodeling", "/aging-in-place-bathroom"], "Related projects.") + \
@@ -377,7 +377,7 @@ def bathtub():
 </div>""") + sec(f"""{head("Real work", "Tubs and surrounds by our crew.")}
   {gallery([("b12.jpg", "Tub with marble-look tile and a mosaic niche", "Tub and tile"), ("b22.jpg", "Tub with marble-look tile surround and chrome fixtures", "Tub surround"),
             ("b19.jpg", "Green subway tile tub surround", "Tub surround"), ("b05.jpg", "Shower floor with black mosaic tile", "Detail"),
-            ("b03.jpg", "Lit niche in marble-look tile", "Lit niche"), ("b13.jpg", "Dark wood vanity with a lit mirror", "Full remodel")])}""", "alt") + \
+            ("b03.jpg", "Lit niche in marble-look tile", "Lit niche"), ("b09.jpg", "Tub with black-framed sliding glass doors under a skylight", "Tub and glass")])}""", "alt") + \
         sec(f"""<div class="split">
   <div class="prose">
     {head("Tub or shower", "Keep a tub, or switch to a shower?")}
@@ -419,7 +419,7 @@ def aging():
     <p>We replace the tub with a low-curb or curbless walk-in shower where the floor allows, add a bench and a hand shower, and build solid backing for grab bars into the walls while they are open. The floor gets slip-resistant tile, and the lights get brighter.</p>
     <p>Serhii measures and walks through the daily routine with you. Many of these projects are planned by adult children for a parent. You get one itemized written price within 5 hours after the visit.</p>
   </div>
-  <div>{picture("/img/p/b23.jpg", "Walk-in shower with a sliding glass door and a grab bar on the wall", "(min-width: 960px) 460px, 92vw")}</div>
+  <div>{picture("/img/p/b23.jpg", "Walk-in shower with a low curb, a sliding glass door and a mosaic niche", "(min-width: 960px) 460px, 92vw")}</div>
 </div>""") + sec(f"""{head("What we change", "Small details, built in from the start.")}
   {incl([("Easy shower entry", "Low curb, or curbless where the floor structure allows."), ("Grab bar backing", "Solid blocking in the walls, then bars where they are needed."),
          ("Bench and hand shower", "Sit while showering; the hand shower on a slide bar."), ("Slip-resistant floor", "Smaller tile or a textured finish, sloped to the drain."),
@@ -445,7 +445,7 @@ def aging():
                     "Safer bathroom remodel for aging in place in Seattle: walk-in shower, bench, grab bar backing, slip-resistant floor. Free visit, written price in 5 hours.",
                     "Safer Bathroom for Aging in Place", "Aging in place bathroom", 'A safer bathroom <span class="grad-text">that does not look clinical.</span>',
                     "Easy shower entry, a bench, grab bars on solid backing and a slip-resistant floor, built into a bathroom that still looks like home. Serhii measures himself. Written price within 5 hours.",
-                    "/img/p/b23.jpg", "Walk-in shower with a sliding glass door and a grab bar", body, faqs, svc, "Tub to walk-in shower",
+                    "/img/p/b23.jpg", "Walk-in shower with a low curb, a sliding glass door and a mosaic niche", body, faqs, svc, "Tub to walk-in shower",
                     page_id="aging-in-place-bathroom")
 
 

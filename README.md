@@ -7,7 +7,7 @@ branch and a Pull Request.
 ## Main pages (redesign 2026-12)
 - Page content: `tools/pages/*.py` (home, services, cost guide, company pages, legal). Shared shell and components
   (header, footer, booking form, schema, responsive images): `tools/sitekit.py`. Entry point: `tools/build.py`.
-- Styles: `public/css/main.css` (inlined on every main page and the blog). Fonts: `public/fonts/bricolage-v2.woff2`,
+- Styles: `public/css/main.css` (inlined on every main page and the blog). Fonts: `public/fonts/bricolage-800.woff2`,
   `public/fonts/inter-v2.woff2` (subset). Responsive images are written once to `public/img/r/` and committed.
 - Shared script and SETTINGS (webhook, Pixel, GTM): `public/js/site.js` (unchanged; the form keeps the same ids and fields).
 - `python3 tools/build_all.py` also writes `robots.txt`, `llms.txt`, `llms-full.txt` and runs the content audit

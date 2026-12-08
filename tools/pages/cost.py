@@ -9,23 +9,26 @@ CVV = "https://www.jlconline.com/cost-vs-value/2025/pacific/seattle-wa/"
 BLUE = "https://bluelakewa.com/blogs/bathroom-remodel-cost-seattle-eastside-2026"
 CRD = "https://www.crddesignbuild.com/blog/cost-of-a-bathroom-remodel-2026/"
 # Q4 2026 combined sales tax rates, WA DOR flyer (checked 2026-12-08). Expire 2026-12-31: update every quarter.
-TAX = [("Seattle", "10.55%"), ("Bellevue", "10.30%"), ("Kirkland", "10.40%"), ("Redmond", "10.40%"), ("Sammamish", "10.30%"),
-       ("Issaquah", "10.50%"), ("Mercer Island", "10.30%"), ("Renton", "10.50%"), ("Bothell (King County part)", "10.30%"),
-       ("Bothell (Snohomish County part)", "10.50%"), ("Woodinville", "10.40%"), ("Newcastle", "10.30%"), ("Shoreline", "10.50%")]
+TAX_2027 = "https://dor.wa.gov/sites/default/files/2026-11/Q127_King_County_CFS_TBD.pdf"
+# (city, Q4 2026, from 2027-01-01). King County rates rise 0.11 points on 2027-01-01 (DOR notice, checked 2026-12-08).
+TAX = [("Seattle", "10.55%", "10.66%"), ("Bellevue", "10.30%", "10.41%"), ("Kirkland", "10.40%", "10.51%"), ("Redmond", "10.40%", "10.51%"),
+       ("Sammamish", "10.30%", "10.41%"), ("Issaquah", "10.50%", "10.61%"), ("Mercer Island", "10.30%", "10.41%"), ("Renton", "10.50%", "10.61%"),
+       ("Bothell (King County part)", "10.30%", "10.41%"), ("Bothell (Snohomish County part)", "10.50%", "check DOR"),
+       ("Woodinville", "10.40%", "10.51%"), ("Newcastle", "10.30%", "10.41%"), ("Shoreline", "10.50%", "10.61%")]
 
 
 def pages():
     trail = [("Home", "/"), ("Cost Guide", "/bathroom-remodel-cost-seattle")]
     faqs = [
         ("How much does a bathroom remodel cost in Seattle?", f"With us, a full bathroom remodel usually costs {PRICE_RANGE} plus WA sales tax. Published Seattle benchmarks run higher: Cost vs Value 2025 lists a midrange bath remodel at $36,146. Your exact price comes in writing after a free visit."),
-        ("Is sales tax included in your range?", "No. Washington sales tax applies to the full contract price, labor and materials, at the rate of your address. It is a separate line on your written price. In Seattle the Q4 2026 rate is 10.55%."),
+        ("Is sales tax included in your range?", "No. Washington sales tax applies to the full contract price, labor and materials, at the rate of your address. It is a separate line on your written price. In Seattle the rate is 10.55% through December 31, 2026 and 10.66% from January 1, 2027."),
         ("Why does a small bathroom still cost five figures?", "Demolition, plumbing, waterproofing, permits, inspections and cleanup cost about the same in a small room and a medium one. Tile and labor hours shrink with the room; the rest does not."),
         ("Do you charge for the estimate?", "No. The visit and the itemized written price are free, and there is no decision needed at the visit."),
         ("Can the price change after we sign?", "Only for two reasons: an upgrade you choose, or hidden damage we find. In both cases you get photos where relevant and a written price, and nothing moves forward without your written OK."),
         ("Do you offer partial updates?", "Yes. A new vanity and floor, or only the shower, are priced separately from a full remodel and cost less."),
         ("How do I pay?", "A deposit when you sign the contract, the next payment after the rough-in inspection passes, and the final payment after the walk-through together."),
     ]
-    tax_rows = "".join(f"<tr><td>{c}</td><td><b>{r}</b></td></tr>" for c, r in TAX)
+    tax_rows = "".join(f"<tr><td>{c}</td><td>{r}</td><td><b>{n}</b></td></tr>" for c, r, n in TAX)
     body = phero(trail, "Bathroom remodel cost · Seattle 2026", 'Bathroom remodel cost in Seattle: <span class="grad-text">our range and the market.</span>',
                  f"Short answer: a full bathroom remodel with TrueSquare usually costs {PRICE_RANGE} plus WA sales tax. Below is what that buys, what moves the number and how it compares with published Seattle figures.",
                  "/img/p/b16.jpg", "Remodeled bathroom with dark wood-look wall tile and a quartz vanity") + \
@@ -69,12 +72,12 @@ def pages():
   <div class="prose">
     {head("Sales tax", "Why your estimate has a tax line.")}
     <p id="tax">In Washington, a remodeling contractor collects retail sales tax on the full contract price, labor and materials together, and states it separately on the invoice (<a href="{DOR_CC}" target="_blank" rel="noopener">WA Department of Revenue, checked December 2026</a>). The rate is the one for the job address, not the contractor's office.</p>
-    <p>Example: on a $20,000 contract in Seattle at the Q4 2026 rate of 10.55%, the tax line is $2,110. Rates change every quarter; we use the rate in effect for your address when we write the price.</p>
+    <p>Example: on a $20,000 contract in Seattle at the Q4 2026 rate of 10.55%, the tax line is $2,110. From January 1, 2027 every King County rate goes up 0.11 points, so Seattle becomes 10.66% and the same contract carries $2,132 (<a href="{TAX_2027}" target="_blank" rel="noopener">WA DOR notice, checked December 2026</a>). Rates change by quarter; we use the rate in effect for your address when we write the price.</p>
     <p><a class="tlink" href="/blog/sales-tax-remodeling-washington/">Why your Seattle bathroom estimate has a sales tax line →</a></p>
   </div>
   <div>
-    <div class="tblwrap"><table class="tbl"><thead><tr><th>City</th><th>Q4 2026 combined rate</th></tr></thead><tbody>{tax_rows}</tbody></table></div>
-    <p class="src" style="margin-top:10px">Source: <a href="{TAX_URL}" target="_blank" rel="noopener">WA DOR, Quarter 4 2026 local sales and use tax rates</a>, checked December 2026. Valid through December 31, 2026.</p>
+    <div class="tblwrap"><table class="tbl"><thead><tr><th>City</th><th>Q4 2026</th><th>From Jan 1, 2027</th></tr></thead><tbody>{tax_rows}</tbody></table></div>
+    <p class="src" style="margin-top:10px">Sources: <a href="{TAX_URL}" target="_blank" rel="noopener">WA DOR, Quarter 4 2026 rates</a> and the <a href="{TAX_2027}" target="_blank" rel="noopener">King County change from January 1, 2027</a>, both checked December 2026. The Snohomish County part of Bothell was not part of that notice.</p>
   </div>
 </div>""", "alt") + \
         sec(f"""<div class="split" style="align-items:start">

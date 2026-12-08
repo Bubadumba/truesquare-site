@@ -62,17 +62,20 @@ PERMITS = {
     "Issaquah": "City of Issaquah (MyBuildingPermit)", "Mercer Island": "City of Mercer Island (MyBuildingPermit)",
     "Bothell": "City of Bothell (MyBuildingPermit)",
     "Renton": '<a href="https://rentonwa.gov/City-Services/Permit-Center/Residential-Interior-Remodels" target="_blank" rel="noopener">City of Renton</a>',
-    "Newcastle": '<a href="https://newcastlewa.gov/doing_business/for_developers/permits" target="_blank" rel="noopener">City of Newcastle</a>',
+    "Newcastle": "City of Newcastle",
     "Redmond": "City of Redmond", "Woodinville": "City of Woodinville", "Shoreline": "City of Shoreline",
 }
-TAX = {"Seattle": "10.55%", "Bellevue": "10.30%", "Kirkland": "10.40%", "Redmond": "10.40%", "Sammamish": "10.30%", "Issaquah": "10.50%",
-       "Mercer Island": "10.30%", "Renton": "10.50%", "Bothell": "10.30% / 10.50%", "Woodinville": "10.40%", "Newcastle": "10.30%", "Shoreline": "10.50%"}
+# combined sales tax: Q4 2026 and from 2027-01-01 (King County +0.11 points; DOR notices checked 2026-12-08)
+TAX = {"Seattle": ("10.55%", "10.66%"), "Bellevue": ("10.30%", "10.41%"), "Kirkland": ("10.40%", "10.51%"), "Redmond": ("10.40%", "10.51%"),
+       "Sammamish": ("10.30%", "10.41%"), "Issaquah": ("10.50%", "10.61%"), "Mercer Island": ("10.30%", "10.41%"), "Renton": ("10.50%", "10.61%"),
+       "Bothell": ("10.30% (King) / 10.50% (Snohomish)", "10.41% (King part)"), "Woodinville": ("10.40%", "10.51%"),
+       "Newcastle": ("10.30%", "10.41%"), "Shoreline": ("10.50%", "10.61%")}
 
 
 def area():
     trail = [("Home", "/"), ("Service Area", "/service-area")]
     poly = json.dumps(service_poly())
-    rows = "".join(f"<tr><td><b>{c}</b></td><td>{TAX[c]}</td><td>{PERMITS[c]}</td></tr>" for c in CITIES)
+    rows = "".join(f"<tr><td><b>{c}</b></td><td>{TAX[c][0]}</td><td>{TAX[c][1]}</td><td>{PERMITS[c]}</td></tr>" for c in CITIES)
     faqs = [
         ("Do you work outside these 12 cities?", f"Our service area is Seattle and the 11 cities listed here. If you are close to the edge, call or text {PHONE_FULL} with your address and Serhii will tell you."),
         ("Do you have an office in each city?", "No. TrueSquare Remodel LLC is based in Seattle and comes to your home. The visit is free."),
@@ -81,7 +84,7 @@ def area():
     ]
     body = phero(trail, "Service area", 'Seattle and 11 cities <span class="grad-text">on the Eastside and north.</span>',
                  f"We remodel bathrooms in {', '.join(CITIES[:-1])} and {CITIES[-1]}. Serhii comes to your home for a free visit and sends an itemized written price within 5 hours.",
-                 "/img/p/b09.jpg", "Glass walk-in shower under a skylight") + \
+                 "/img/p/b06.jpg", "Remodeled bathroom with a wood vanity, round mirror and marble-look floor tile") + \
         sec(f"""<div class="split" id="service-areas" style="align-items:start">
   <div class="prose">
     {head("Where we work", "Twelve cities, one point of contact.")}
@@ -91,14 +94,14 @@ def area():
   </div>
   <figure class="areamap"><div id="areaMap" data-poly='{poly}' role="img" aria-label="Map of the TrueSquare Remodel service area: Seattle and 11 nearby cities"></div><figcaption>Approximate service area. The map loads when you scroll to it.</figcaption></figure>
 </div>""") + \
-        sec(f"""{head("By city", "Sales tax and permit office for each city.", "Both change with your address, so we check them for every job. Tax rates are the WA DOR rates for Q4 2026 (valid through December 31, 2026).")}
-  <div class="tblwrap"><table class="tbl"><thead><tr><th>City</th><th>Sales tax, Q4 2026</th><th>Permits issued by</th></tr></thead><tbody>{rows}</tbody></table></div>
-  <p class="src" style="margin-top:12px">Sources: <a href="https://dor.wa.gov/sites/default/files/2026-08/Q426_LSU-flyer-by-county.pdf" target="_blank" rel="noopener">WA DOR Q4 2026 rates</a>; <a href="https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf" target="_blank" rel="noopener">MyBuildingPermit tip sheet (June 2026)</a>; city pages linked in the table. Checked December 2026. For Redmond, Woodinville and Shoreline we confirm the permit path with the city for each job.</p>""", "alt") + \
+        sec(f"""{head("By city", "Sales tax and permit office for each city.", "Both change with your address, so we check them for every job. Tax rates are WA DOR combined rates for Q4 2026 and from January 1, 2027.")}
+  <div class="tblwrap"><table class="tbl"><thead><tr><th>City</th><th>Sales tax, Q4 2026</th><th>From Jan 1, 2027</th><th>Permits issued by</th></tr></thead><tbody>{rows}</tbody></table></div>
+  <p class="src" style="margin-top:12px">Sources: <a href="https://dor.wa.gov/sites/default/files/2026-08/Q426_LSU-flyer-by-county.pdf" target="_blank" rel="noopener">WA DOR Q4 2026 rates</a>; <a href="https://dor.wa.gov/sites/default/files/2026-11/Q127_King_County_CFS_TBD.pdf" target="_blank" rel="noopener">King County change from January 1, 2027</a>; <a href="https://mybuildingpermit.com/sites/default/files/TS-00_Permits%20Required%20and%20Not%20Required_FINAL_6.11.26.pdf" target="_blank" rel="noopener">MyBuildingPermit tip sheet (June 2026)</a>; city pages linked in the table. Checked December 2026. For Redmond, Woodinville, Shoreline and Newcastle we confirm the permit path with the city for each job.</p>""", "alt") + \
         faq_html(faqs, "Service area questions.", cls="") + related(["/seattle-bathroom-remodeling", "/tub-to-walk-in-shower", "/shower-remodeling"], "What we do in these cities.", cls="alt") + book()
     html = page("/service-area", "Service Area: Seattle and Eastside | TrueSquare Remodel",
                 "TrueSquare Remodel serves Seattle, Bellevue, Kirkland, Redmond, Sammamish, Issaquah, Mercer Island, Renton, Bothell, Woodinville, Newcastle and Shoreline.",
-                body, ld_extra=[faq_ld(faqs)], crumbs=trail, page_id="service-area", og_image="/img/p/b09.jpg",
-                preload=preload_img("/img/p/b09.jpg", HERO_SIZES))
+                body, ld_extra=[faq_ld(faqs)], crumbs=trail, page_id="service-area", og_image="/img/p/b06.jpg",
+                preload=preload_img("/img/p/b06.jpg", HERO_SIZES))
     return ("service-area.html", "/service-area", html)
 
 
@@ -197,7 +200,7 @@ P = [
     ("b12.jpg", "Tub with marble-look tile and mosaic niche", "Tub and tile", "bath"),
     ("b04.jpg", "Shower niche with black hexagon mosaic", "Tile work", "tile"),
     ("b18.jpg", "Floating vanity with vessel sink", "Full bathroom remodel", "bath"),
-    ("b09.jpg", "Glass shower under a skylight", "Shower remodel", "shower"),
+    ("b09.jpg", "Tub with black-framed sliding glass doors under a skylight", "Tub and glass", "bath"),
     ("k07.jpg", "Galley kitchen with white cabinets", "Kitchen remodel", "kitchen"),
     ("b16.jpg", "Vanity with dark wood-look wall tile", "Full bathroom remodel", "bath"),
     ("o04.jpg", "White tile fireplace surround", "Tile work", "tile"),
@@ -222,7 +225,7 @@ def portfolio():
         for k, v in [("all", "All"), ("bath", "Bathrooms"), ("shower", "Showers"), ("tile", "Tile"), ("kitchen", "Kitchens")]) + "</div>"
     body = phero(trail, "Projects", 'Bathrooms completed <span class="grad-text">by our crew.</span>',
                  "Real photos of bathroom remodels, walk-in showers, tile work and kitchens by TrueSquare in the Seattle area. No stock photos. Tap a photo to see it larger.",
-                 "/img/p/b13.jpg", "Remodeled bathroom with a dark wood vanity and lit mirror", cta_label="Start your project") + \
+                 "/img/p/b22.jpg", "Remodeled tub alcove with marble-look tile and chrome fixtures", cta_label="Start your project") + \
         sec(head("Gallery", "Filter by project type.") + chips + gallery(P, cls="pgal four", grid_id="pgrid")) + \
         related(["/seattle-bathroom-remodeling", "/tub-to-walk-in-shower", "/shower-remodeling"], "Like what you see?", cls="alt") + \
         book(tiles=ALL_TILES, title='Like what you see? <span class="grad-text">Get your price.</span>')
@@ -230,7 +233,7 @@ def portfolio():
            "image": [{"@type": "ImageObject", "contentUrl": SITE + "/img/p/" + p[0], "caption": p[2] + ": " + p[1]} for p in P]}]
     html = page("/portfolio", "Bathroom Remodel Photos, Seattle Area | TrueSquare",
                 "Real photos of bathroom remodels, walk-in showers, tile work and kitchens completed by the TrueSquare Remodel crew in the Seattle area.",
-                body, ld_extra=ld, crumbs=trail, page_id="portfolio", og_image="/img/p/b13.jpg", preload=preload_img("/img/p/b13.jpg", HERO_SIZES))
+                body, ld_extra=ld, crumbs=trail, page_id="portfolio", og_image="/img/p/b22.jpg", preload=preload_img("/img/p/b22.jpg", HERO_SIZES))
     return ("portfolio.html", "/portfolio", html)
 
 

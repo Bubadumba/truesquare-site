@@ -109,7 +109,7 @@ clusters:
       volume_4_counties: 10–100
       competition: Medium
       intent: commercial
-      owner: topic:compare-bathroom-remodel-quotes
+      owner: blog/compare-bathroom-remodel-quotes
       secondary:
       - bathroom remodel estimate
       - what should a bathroom remodel quote include
@@ -156,7 +156,7 @@ clusters:
       volume_4_counties: 10–100
       competition: High
       intent: informational
-      owner: topic:walk-in-shower-vs-tub
+      owner: blog/walk-in-shower-vs-tub
       secondary:
       - replace tub with walk in shower
       - tub walk in shower
@@ -189,7 +189,7 @@ clusters:
       volume_4_counties: 10–100
       competition: High
       intent: informational
-      owner: topic:tile-shower-vs-acrylic-liner
+      owner: blog/tile-shower-vs-acrylic-liner
       secondary:
       - one day bathroom remodel
       - 1 day bath remodel
@@ -238,7 +238,7 @@ clusters:
       volume_4_counties: 10–100
       competition: Low
       intent: informational
-      owner: topic:curbless-shower-older-home
+      owner: blog/curbless-shower-older-home
       secondary:
       - curbless shower remodel
       - zero entry shower
