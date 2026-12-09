@@ -2,6 +2,14 @@
   Content-Type: text/vcard; charset=utf-8
   Content-Disposition: inline; filename="TrueSquare-Remodel.vcf"
 
+# Security headers for every response (redesign 2026-12). No Content-Security-Policy and no frame blocking on purpose:
+# GTM, Clarity, the Meta Pixel and the BRM Stats script load from other hosts, and preview tools may frame the site.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+
 # speed pass 03.11: long browser and edge cache for static files (before: 4 h + revalidate on every visit).
 # Fonts never change. Images that change get a new name or ?v=. JS is versioned in the HTML (?v=).
 /fonts/*
@@ -10,3 +18,7 @@
   Cache-Control: public, max-age=2592000
 /js/*
   Cache-Control: public, max-age=86400
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
