@@ -1,98 +1,98 @@
 {
   "/": {
-    "sha256": "5c2fec246966b4c1cd39d4a9525b8c25661001fbe302249c84d3a8cda1c7a1b9",
-    "lastmod": "2026-12-08"
+    "sha256": "d00fd333315e877a600f7b3b963ee2db8f83de22154f2b9171bd19b07e072599",
+    "lastmod": "2026-12-09"
   },
   "/about": {
-    "sha256": "30e905ca6f7ee7090f5d67d3fa576e40cf3bf9052112c548273cb921c6fb0688",
-    "lastmod": "2026-12-08"
+    "sha256": "3a513fea75013f8d51e3f5178c3c5c6bec15e0804a559a8f4fa54fb767d0c574",
+    "lastmod": "2026-12-09"
   },
   "/aging-in-place-bathroom": {
-    "sha256": "38e6651a93cdc55bf4e85d161cde02170f0bce802de41ac493e2a6e02345d2fd",
-    "lastmod": "2026-12-08"
+    "sha256": "afaba1c837c7c4121665753d05fefe5f4747c0c3eb95042dfd79d24ed875e46a",
+    "lastmod": "2026-12-09"
   },
   "/bathroom-remodel-cost-seattle": {
-    "sha256": "85563971c718e83493a11eac2fb23d0ef9833926f29d5828822486b5c5ef0d0e",
-    "lastmod": "2026-12-08"
+    "sha256": "9447532b3496933ffa779e61b2bab775284a83b366fd5db1e82d4e2332f76fb6",
+    "lastmod": "2026-12-09"
   },
   "/bathroom-remodeling": {
-    "sha256": "702b2806c2ee61dd6ddb1641e174dcb1c7deb3ac2360c149219dfe06125aaa7f",
-    "lastmod": "2026-12-08"
+    "sha256": "ddc6a7ef754a2bdfdf7498ef9d4060be6f65784bf48556deb97b242529787e63",
+    "lastmod": "2026-12-09"
   },
   "/bathtub-replacement": {
-    "sha256": "1dec037a29e9e94ff5df4475fb70ff6832a1dd7611f0b2c98b31936434d0b6fb",
-    "lastmod": "2026-12-08"
+    "sha256": "1301daaf59b348253e911a82c43c62bd512cc2b56a8cb6d42d2be905dab4f963",
+    "lastmod": "2026-12-09"
   },
   "/contact": {
-    "sha256": "3170753ad368dc9290459c096f4874d09ed36e79b2ba834425103fbf25abb93f",
-    "lastmod": "2026-12-08"
+    "sha256": "0725e3c474a32dafe47f468593a7d42a17aea3d2995a6f3aef9511c0dbcacf77",
+    "lastmod": "2026-12-09"
   },
   "/faq": {
-    "sha256": "ad1b69f8414772f277d65ff99fec0420edf4619b9d953663984ffc9dfca722fe",
-    "lastmod": "2026-12-08"
+    "sha256": "7e23a087915e0b0def9989ade27fc77da18870b05bf64abb62a31b19d629e72a",
+    "lastmod": "2026-12-09"
   },
   "/how-we-write/": {
-    "sha256": "bb4a1df54a5bce97569b0d0ca8c65daa8352b6c372cb0a05a20f2607815abcf0",
-    "lastmod": "2026-12-08"
+    "sha256": "eda07c174727a0eed09fec5354f0262fae42bdbbddbc619282da97592969d0be",
+    "lastmod": "2026-12-09"
   },
   "/kitchen-renovations": {
-    "sha256": "604077e9ea31616bce13629d34f80aa8f78f0fd5d8c9c15cd93a25c931237cf2",
-    "lastmod": "2026-12-08"
+    "sha256": "db01c9fe2d31a695b3b87bc6f4250b434dec94474f62d40c20bebf04856f3cc3",
+    "lastmod": "2026-12-09"
   },
   "/our-process": {
-    "sha256": "ea0bb29c320d32d2d0675ef20fc441a799c50500a440030c22599fdd7f8061fa",
-    "lastmod": "2026-12-08"
+    "sha256": "815f2c4bc5ffeb214e2a88cc7c0eba53e1c8a52fd579f887fbea8570ec9b25d2",
+    "lastmod": "2026-12-09"
   },
   "/portfolio": {
-    "sha256": "1bef23e1c5e274bc5ea351e889f7e6be27bdde56e9edbe3ac4f0fc80432c9424",
-    "lastmod": "2026-12-08"
+    "sha256": "08271641f864e4b27e8ddc018332c550927cf9adec7bfdbcb9556836c8bc93bd",
+    "lastmod": "2026-12-09"
   },
   "/privacy": {
-    "sha256": "8d67e51f26525a2e86386ebd4493746e9fc994b5e5eb6f0267e8c9c18034d013",
-    "lastmod": "2026-12-08"
+    "sha256": "951cf64a4cb76eaa5dc25a299d307f653f27f5924b8cd7269d6f45b39925df9e",
+    "lastmod": "2026-12-09"
   },
   "/reviews": {
-    "sha256": "6b000ff1f7ace2e3d8b8cf70ef1691bf0e8cc059aa9023b27f2d7f8bc4297e21",
-    "lastmod": "2026-12-08"
+    "sha256": "dcc7b813e5362291bd6ff3ffa14ca5261aad4250fb1f06a67c991886fcc1f6c6",
+    "lastmod": "2026-12-09"
   },
   "/seattle-bathroom-remodeling": {
-    "sha256": "671dc8b277898112c18cccbe21cff9af0272db45508e174422645ff401ddece5",
-    "lastmod": "2026-12-08"
+    "sha256": "c1ba06a24b19ed0674028a456793c0028a2db50ac30bd41d4583fafb0bc3229e",
+    "lastmod": "2026-12-09"
   },
   "/service-area": {
-    "sha256": "260269f26f468eba46d16b797d7817bc0f59df0e0029943213b616c452968679",
-    "lastmod": "2026-12-08"
+    "sha256": "cc08f01e5e9c32dfec996905be25addcc38e1cf236a44ab14bf41159af65db70",
+    "lastmod": "2026-12-09"
   },
   "/services": {
-    "sha256": "a8ff7137f13dc2383734541f33120e3e81cb93c4d2d5d8d4f1d4f423c23a0e3e",
-    "lastmod": "2026-12-08"
+    "sha256": "fa968a4c0bb91a9fbd36ea0348b406ed602e0da0aef1dbab1e1e37e543809b0d",
+    "lastmod": "2026-12-09"
   },
   "/shower-remodeling": {
-    "sha256": "090a44d4cb5654f7000cc8831c2433340a0ad9e80ebdc3d569e21237dc3bdba8",
-    "lastmod": "2026-12-08"
+    "sha256": "c8387d4906f10d98238346ccec7399c9956e33d02ca9bb2caa2bea1e16b6968b",
+    "lastmod": "2026-12-09"
   },
   "/small-bathroom-remodel": {
-    "sha256": "1154f29be87cdcc0198a390d35e72bb2c295e0befc5b5b47b29f06c5ed93d992",
-    "lastmod": "2026-12-08"
+    "sha256": "b82af634e2dbbb9b968e9374fa2d83d9a7b62eeb4eda41f541cd7c569396570a",
+    "lastmod": "2026-12-09"
   },
   "/terms": {
-    "sha256": "80616c1a0c791407fe2d8b45c1cc69870b7985d23afd3f8b0fc61e57cad3401e",
-    "lastmod": "2026-12-08"
+    "sha256": "76900c5466784e95731bb8819f832f3f08f990ad2c6502247ecda089c82d9f8e",
+    "lastmod": "2026-12-09"
   },
   "/thank-you": {
-    "sha256": "4d03768d23b7441e272b90a59f5d50b07e47876a132cd0f9caabacbd9ea77b32",
-    "lastmod": "2026-12-08"
+    "sha256": "c9886f52896dd2077c4ba41f7cd846d44a785072bd53a927674f3c3c671b7028",
+    "lastmod": "2026-12-09"
   },
   "/tile-flooring": {
-    "sha256": "bb49ccc2362ba4df57a977ab26d8c12088b60970b28860d8b52b8982232fce55",
-    "lastmod": "2026-12-08"
+    "sha256": "d5f4324507eb5db32bd40bcb0e12e56a4c968032090751f26009f402f49d5499",
+    "lastmod": "2026-12-09"
   },
   "/tub-to-walk-in-shower": {
-    "sha256": "24a5b0cd062385865af66b4d39c2895ab3dad1600a149df16a1590dbd988a9df",
-    "lastmod": "2026-12-08"
+    "sha256": "c256c04d94aedf022640b4c29adc618302ca6544cdd527194cbbf53669403450",
+    "lastmod": "2026-12-09"
   },
   "/walk-in-shower": {
-    "sha256": "220f830b03b1627f89f25c10746ee0c7b1fd14d2504ec5253f33bd9d6e222cb7",
-    "lastmod": "2026-12-08"
+    "sha256": "6c3230d671c329a933a27b947e235eed3b3466aee4f4709c1aedb836f856195e",
+    "lastmod": "2026-12-09"
   }
 }
