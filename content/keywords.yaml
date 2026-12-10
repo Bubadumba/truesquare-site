@@ -304,7 +304,7 @@ clusters:
       volume_4_counties: 10–100
       competition: Medium
       intent: commercial
-      owner: topic:small-bathroom-remodel-ideas-seattle
+      owner: blog/small-bathroom-remodel-ideas
       secondary:
       - 5x8 bathroom remodel
       - small bathroom ideas
