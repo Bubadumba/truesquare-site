@@ -39,5 +39,5 @@ This article adds a table that reconciles the widely quoted 91% Pacific midrange
 ## Images
 | slot | photo id | real or generated | candidates | tokens |
 |---|---|---|---|---|
-| hero | b19 (green subway tile tub surround, real, consent true, unique hero) | real | 0 | 0 |
+| hero | b10 (double vanity with a large mirror, real, consent true, unique hero; replaced b19 on 2026-12-10 because main now uses b19 as the hero of walk-in-shower-vs-tub) | real | 0 | 0 |
 | body | b06 (wood vanity, round mirror, marble-look floor, real, consent true) | real | 0 | 0 |

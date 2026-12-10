@@ -2,7 +2,7 @@
 title: "Does a bathroom remodel add value in Seattle in 2026?"
 description: "The newest Cost vs Value data (2025 edition) says a midrange Seattle bathroom remodel recoups 46.8% at resale, against 91% for the Pacific region."
 pubDate: 2026-11-24
-heroPhoto: b19
+heroPhoto: b10
 tags: [cost, resale, seattle, planning]
 hub: pricing
 intent: comparison

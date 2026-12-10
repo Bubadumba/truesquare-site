@@ -137,7 +137,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Double vanity with a large mirror",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-roi-seattle"
+    ]
   },
   {
     "id": "b15",
@@ -340,8 +342,7 @@
     "source": "photo",
     "altDefault": "Green subway tile tub surround",
     "usedIn": [
-      "walk-in-shower-vs-tub",
-      "bathroom-remodel-roi-seattle"
+      "walk-in-shower-vs-tub"
     ]
   },
   {
