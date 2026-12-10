@@ -112,6 +112,6 @@ This article adds a verified official fact competitors omit: the Washington mini
 | Slot | What must be visible | Why | Orientation | Photo | Real or generated | Candidates | Tokens |
 | :- | :- | :- | :- | :- | :- | :- | :- |
 | hero | A small bathroom with a floating vanity | Shows the first idea people act on, next to the toilet clearance the text explains | portrait (no landscape photo of a floating vanity exists) | b18 (floating vanity with vessel sink; consent true; 0 prior uses; not a hero elsewhere) | real | 0 | 0 |
-| storage | A niche in a tiled wall of a small bath | Shows recessed storage in a tub surround, the subject of Step 4 | landscape | b12 (tub with marble-look tile and mosaic niche; consent true; 0 prior uses) | real | 0 | 0 |
+| storage | A niche in a tiled wall of a small bath | Shows recessed storage in a tub surround, the subject of Step 5 | landscape | b12 (tub with marble-look tile and mosaic niche; consent true; 0 prior uses) | real | 0 | 0 |
 
 Two images, the default. No image was generated.

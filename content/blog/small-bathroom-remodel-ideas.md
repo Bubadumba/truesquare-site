@@ -121,7 +121,7 @@ A pocket door has tradeoffs. Houzz's guide notes that the hardware has to be stu
 
 The fan matters more in a small room. Steam has less air to spread into. Washington's residential code sets the rate for a bathroom exhaust fan in [WAC 51-51-1505](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-1505) (checked December 2026). A fan on a switch moves at least 50 cubic feet per minute. One that runs all the time moves at least 20.
 
-Where the fan is part of the whole-house ventilation system, the same section says it is ducted directly to the outside. A plain on/off switch meets the control rule, and a humidity sensor or a timer is allowed too. Whether your remodel has to meet the current rule is the inspector's call.
+Where the fan is part of the whole-house ventilation system, the same section says it is ducted directly to the outside. For an ordinary bathroom fan, a plain on/off switch meets the control rule, and a humidity sensor or a timer is allowed too. Whether your remodel has to meet the current rule is the inspector's call.
 
 ## Which small bathroom remodel ideas should you skip?
 
