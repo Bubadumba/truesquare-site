@@ -15,11 +15,13 @@ python3 tools/generate_image.py --help # illustrations via the OpenAI Images API
 
 ## Who edits what
 - The content agent (skill `.claude/skills/seo-article/SKILL.md`, critic `.claude/agents/article-critic.md`) edits ONLY
-  `content/**`, `public/blog/**`, `public/img/blog/ai/**`, `public/sitemap.xml`, `public/_redirects`; the last four only
-  through the build scripts. CI job `scope` fails an agent branch that touches anything else.
+  `content/**`, `public/blog/**`, `public/img/blog/ai/**`, `public/sitemap.xml`, `public/_redirects`, `public/llms.txt`,
+  `public/llms-full.txt`, `public/img/r/**`; everything outside `content/` only through the build scripts. CI job `scope` fails an agent branch that touches anything else.
 - The owner edits everything else: `tools/`, `public/css`, `public/js`, main pages, workflows, `.claude/`, this file.
-  Ad landing pages come from `tools/build_lp.py` / `tools/build_lp_v3.py` (not part of CI's rebuild check). Blog-only styles
-  live in `public/css/blog.css`, inlined on blog pages by `build_blog.py`; `site.css` is inlined on every page by `build.py`.
+  Ad landing pages come from `tools/build_lp.py` / `tools/build_lp_v3.py` (not part of CI's rebuild check; frozen) and keep
+  `public/css/site.css`. Main pages: content in `tools/pages/*.py`, shell in `tools/sitekit.py`, styles in `public/css/main.css`
+  (inlined on every main page and the blog). Blog-only styles live in `public/css/blog.css`, inlined on blog pages by `build_blog.py`.
+  `tools/build_all.py` ends with the content audit `tools/audit_site.py`.
 - Real photos: the owner adds them under `public/img/blog/` and registers them in `content/photos.json`
   (`content/photos.schema.md`). Generated illustrations go under `public/img/blog/ai/` via the script only.
 
@@ -46,7 +48,7 @@ No raw HTML, no `![image]`, no H1 in the body, no em or en dashes, nothing from 
 5. No visible AI label (owner decision 2026-10-24); `source: "ai"` in photos.json and the IPTC tag stay.
 
 ## Hard rules (verbatim from the setup spec)
-2. Hard-code only facts that are already in the repository: company "TrueSquare Remodel LLC"; owner "Serhii Tomilov"; WA L&I registration "TRUESRL759QK" and its verify link; phone +1 206-222-2328; email info@truesquareremodel.com; "Seattle, WA"; the services in `NAV_SERVICES`; the Google Business Profile and Thumbtack links; the 12 cities in `CITIES` (as service areas only, never as "cities with completed projects"). Every other fact (years in business, bond and insurance amounts, review counts, prices, projects, certifications) comes from `content/business-facts.md` or is written as `⬜ FILL`. Never invent any of it. Phone numbers only in full +1 XXX-XXX-XXXX form.
+2. Hard-code only facts that are already in the repository: company "TrueSquare Remodel LLC"; owner "Serhii Tomilov"; WA L&I registration "TRUESRL759QK" and its verify link; the trust line "Licensed & Bonded · WA L&I TRUESRL759QK" (never "bonded and insured"); phone +1 206-222-2328; email info@truesquareremodel.com; "Seattle, WA"; the services in `NAV_SERVICES` (tools/sitekit.py); the Google Business Profile and Thumbtack links; the 12 cities in `CITIES` (as service areas only, never as "cities with completed projects"). Every other fact (years in business, bond and insurance amounts, review counts, prices, projects, certifications) comes from `content/business-facts.md` or is written as `⬜ FILL`. Never invent any of it. Phone numbers only in full +1 XXX-XXX-XXXX form.
 3. Never write the words financing, "financing available", credit, loan, APR, "subject to credit approval". Never write "in-house" for trades: the approved wording is "our crew".
 4. Do not create city or neighborhood pages.
 5. Publishing an article, referencing a photo, generating an illustration or adding a 301 must never require touching `tools/`, `public/css`, `public/js`, workflows or other pages.

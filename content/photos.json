@@ -195,7 +195,8 @@
     "source": "photo",
     "altDefault": "Walk-in shower with sliding glass door",
     "usedIn": [
-      "bathroom-permits-seattle-renton-bellevue"
+      "bathroom-permits-seattle-renton-bellevue",
+      "walk-in-shower-vs-tub"
     ]
   },
   {
@@ -215,7 +216,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Vanity with vessel sink and large-format tile",
-    "usedIn": []
+    "usedIn": [
+      "compare-bathroom-remodel-quotes"
+    ]
   },
   {
     "id": "b03",
@@ -274,7 +277,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Bathroom with skylight and glass shower",
-    "usedIn": []
+    "usedIn": [
+      "tile-shower-vs-acrylic-liner"
+    ]
   },
   {
     "id": "b20",
@@ -294,7 +299,8 @@
     "source": "photo",
     "altDefault": "Corner glass shower with a hexagon mosaic floor",
     "usedIn": [
-      "basement-bathroom-permit-seattle"
+      "basement-bathroom-permit-seattle",
+      "curbless-shower-older-home"
     ]
   },
   {
@@ -334,6 +340,7 @@
     "source": "photo",
     "altDefault": "Green subway tile tub surround",
     "usedIn": [
+      "walk-in-shower-vs-tub",
       "bathroom-remodel-roi-seattle"
     ]
   },
@@ -354,7 +361,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Shower niche with black hexagon mosaic",
-    "usedIn": []
+    "usedIn": [
+      "tile-shower-vs-acrylic-liner"
+    ]
   },
   {
     "id": "b18",
@@ -378,7 +387,7 @@
   {
     "id": "b09",
     "file": "/img/p/b09.jpg",
-    "shows": "Glass shower under a skylight",
+    "shows": "Tub and shower combination with black-framed sliding glass doors, marble-look wall tile and a niche, under a skylight",
     "room": "shower",
     "city": null,
     "materials": [],
@@ -391,7 +400,7 @@
     "clientConsent": true,
     "heroOk": true,
     "source": "photo",
-    "altDefault": "Glass shower under a skylight",
+    "altDefault": "Tub with black-framed sliding glass doors and marble-look tile under a skylight",
     "usedIn": []
   },
   {
@@ -430,7 +439,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Vanity with dark wood-look wall tile",
-    "usedIn": []
+    "usedIn": [
+      "compare-bathroom-remodel-quotes"
+    ]
   },
   {
     "id": "o04",
@@ -550,7 +561,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Black mosaic shower floor",
-    "usedIn": []
+    "usedIn": [
+      "curbless-shower-older-home"
+    ]
   },
   {
     "id": "k14",

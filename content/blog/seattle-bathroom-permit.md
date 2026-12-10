@@ -50,7 +50,7 @@ The same page says installing kitchen cabinets and putting paneling or finishes 
 
 ## Does a plumbing change need a permit?
 
-Yes. Public Health requires a permit to "install, relocate, or change a plumbing or gas piping system" ([Public Health Seattle & King County, checked November 2026](https://cd10-prod.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits)). Moving a toilet, a drain or a shower valve counts.
+Yes. Public Health requires a permit to "install, relocate, or change a plumbing or gas piping system" ([Public Health Seattle & King County, checked November 2026](https://cd10-prod.kingcounty.gov/en/dept/dph/health-safety/environmental-health/plumbing-gas-piping/applications-and-permits)). Moving a toilet, a drain or a shower valve counts, and a tub-to-shower swap usually moves both: see [walk-in shower vs tub](/blog/walk-in-shower-vs-tub/).
 
 Public Health, not SDCI, issues plumbing permits in Seattle. The same office covers Clyde Hill and unincorporated King County. Other cities in the county have their own rules: see [who issues bathroom permits in Renton, Bellevue and King County](/blog/bathroom-permits-seattle-renton-bellevue/). Adding a bathroom to a basement has its own checklist: see [basement bathroom permits in Seattle](/blog/basement-bathroom-permit-seattle/).
 

@@ -1,0 +1,615 @@
+# content/keywords.yaml: the single source of search targets (built from research/KEYWORDS.md and research/STRATEGY.md, 2026-12-08).
+# owner: a money page path ("/shower-remodeling"), a published or drafted post ("blog/<slug>"), a planned topic ("topic:<id>"),
+#        "do-not-target", or null (unassigned, free for a new topic).
+# Rules for the content agent (.claude/skills/seo-article/SKILL.md, Steps 1, 2 and 6c):
+# - An article may target a keyword only if this file assigns it to that article (blog/<slug> or topic:<its id>) or leaves it null.
+# - Never target a keyword owned by a money page or by another post. One keyword, one owner.
+# - Every article links once to its cluster's money_page with a descriptive anchor (the money_page equals the hub in link-map.yaml).
+# - After drafting, set the owner of the article's keyword to blog/<slug>. Volumes are Keyword Planner ranges per month.
+source: Google Ads Keyword Planner, TrueSquare account 942-344-0849, English, Google, King/Pierce/Snohomish/Thurston, Oct 2025 to Sep 2026, pulled 2026-10-31 (ranges; the account has no spend). City-level
+  volumes unknown (fresh pull blocked 2026-12-08).
+updated: '2026-12-08'
+clusters:
+  bathroom-remodel:
+    money_page: /seattle-bathroom-remodeling
+    keywords:
+    - keyword: bathroom remodel seattle
+      volume_king: 1K–10K
+      volume_4_counties: 1K–10K
+      competition: Medium
+      intent: commercial
+      owner: /seattle-bathroom-remodeling
+      secondary:
+      - bathroom remodel
+      - bathroom remodeling seattle
+      - bathroom renovation
+      - bathroom renovation seattle
+      - bathroom remodeler seattle
+      volume_note: city or long variant; volume of 'bathroom remodel'
+    - keyword: bathroom remodeling contractor
+      volume_king: 1K–10K
+      volume_4_counties: 1K–10K
+      competition: Low
+      intent: commercial
+      owner: /
+      secondary:
+      - bathroom remodel near me
+      - bathroom remodel companies
+      - bathroom contractors near me
+      - bath remodel near me
+      - bathroom remodelers close to me
+    - keyword: full bathroom remodel
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: commercial
+      owner: /bathroom-remodeling
+      secondary:
+      - complete bathroom remodel
+      - gut bathroom remodel
+    - keyword: kitchen and bathroom remodeling
+      volume_king: 100–1K
+      volume_4_counties: 100–1K
+      competition: Low
+      intent: commercial
+      owner: /services
+      secondary:
+      - bath remodeling service
+    - keyword: master bathroom remodel
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: Medium
+      intent: commercial
+      owner: topic:primary-bathroom-remodel-seattle
+      secondary:
+      - primary bathroom remodel
+      - double vanity bathroom remodel
+    - keyword: bathroom remodel checklist
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:bathroom-remodel-checklist-seattle
+      secondary:
+      - bathroom remodel planning
+    - keyword: bathroom remodel mistakes
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:bathroom-remodel-mistakes
+      secondary:
+      - bathroom remodel regrets
+    - keyword: bathroom water damage repair
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:water-damage-bathroom-rebuild
+      secondary:
+      - leak under bathtub
+      - water stain on ceiling below bathroom
+  cost:
+    money_page: /bathroom-remodel-cost-seattle
+    keywords:
+    - keyword: bathroom remodel cost
+      volume_king: 100–1K
+      volume_4_counties: 100–1K
+      competition: Medium
+      intent: commercial
+      owner: /bathroom-remodel-cost-seattle
+      secondary:
+      - bathroom remodel cost seattle
+      - bathroom remodel price
+      - bathroom renovation cost
+      - average bathroom remodel cost
+      - full bathroom remodel cost
+    - keyword: how to compare bathroom remodel quotes
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: Medium
+      intent: commercial
+      owner: blog/compare-bathroom-remodel-quotes
+      secondary:
+      - bathroom remodel estimate
+      - what should a bathroom remodel quote include
+      volume_note: city or long variant; volume of 'bathroom remodel estimate'
+    - keyword: bathroom remodel roi seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:bathroom-remodel-roi-seattle
+      secondary:
+      - does a bathroom remodel add value
+    - keyword: sales tax on remodeling washington
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: blog/sales-tax-remodeling-washington
+      secondary: []
+    - keyword: cheap bathroom remodel
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: commercial
+      owner: do-not-target
+      secondary: []
+  tub-to-shower:
+    money_page: /tub-to-walk-in-shower
+    keywords:
+    - keyword: tub to shower conversion
+      volume_king: 100–1K
+      volume_4_counties: 100–1K
+      competition: High
+      intent: commercial
+      owner: /tub-to-walk-in-shower
+      secondary:
+      - bathtub to shower conversion
+      - convert tub into shower
+      - tub to shower conversion near me
+      - tub to shower remodel
+      - tub to walk in shower
+    - keyword: walk in shower vs tub
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: informational
+      owner: blog/walk-in-shower-vs-tub
+      secondary:
+      - replace tub with walk in shower
+      - tub walk in shower
+      volume_note: city or long variant; volume of 'replace tub with walk in shower'
+    - keyword: tub to shower conversion cost seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:tub-to-shower-conversion-seattle
+      secondary:
+      - convert tub to walk in shower cost
+      - cost to convert tub to walk in shower
+  shower:
+    money_page: /shower-remodeling
+    keywords:
+    - keyword: shower remodel
+      volume_king: 100–1K
+      volume_4_counties: 100–1K
+      competition: High
+      intent: commercial
+      owner: /shower-remodeling
+      secondary:
+      - shower remodel near me
+      - shower renovation
+      - tile shower remodel
+      - shower remodel companies
+    - keyword: tile shower vs acrylic shower
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: informational
+      owner: blog/tile-shower-vs-acrylic-liner
+      secondary:
+      - one day bathroom remodel
+      - 1 day bath remodel
+      - acrylic shower liner vs tile
+      volume_note: city or long variant; volume of 'one day bathroom remodel'
+    - keyword: shower remodel cost seattle
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: Medium
+      intent: commercial
+      owner: topic:shower-remodel-cost-seattle
+      secondary:
+      - cost to retile shower
+      - average cost to redo a shower
+      volume_note: city or long variant; volume of 'cost to retile shower'
+    - keyword: shower waterproofing
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:shower-waterproofing-explained
+      secondary:
+      - shower pan flood test
+    - keyword: shower niche size
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:shower-niche-size-placement
+      secondary:
+      - shower niche height
+  walk-in-shower:
+    money_page: /walk-in-shower
+    keywords:
+    - keyword: walk in shower remodel
+      volume_king: 100–1K
+      volume_4_counties: 100–1K
+      competition: Medium
+      intent: commercial
+      owner: /walk-in-shower
+      secondary:
+      - walk in shower
+      - walk in shower installation
+    - keyword: curbless shower
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: Low
+      intent: informational
+      owner: blog/curbless-shower-older-home
+      secondary:
+      - curbless shower remodel
+      - zero entry shower
+      - low threshold shower
+      - curbless walk in shower
+      volume_note: city or long variant; volume of 'curbless shower remodel'
+    - keyword: walk in shower cost
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: commercial
+      owner: topic:walk-in-shower-cost-seattle
+      secondary:
+      - average cost of walk in shower
+      - walk in shower remodel cost
+    - keyword: doorless walk in shower
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: informational
+      owner: topic:walk-in-shower-door-vs-doorless
+      secondary:
+      - walk in shower no door
+    - keyword: shower bench
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:shower-bench-guide
+      secondary:
+      - built in shower bench
+    - keyword: walk in shower ideas
+      volume_king: 10–100
+      volume_4_counties: 100–1K
+      competition: High
+      intent: informational
+      owner: null
+      secondary: []
+  small-bathroom:
+    money_page: /small-bathroom-remodel
+    keywords:
+    - keyword: small bathroom remodel
+      volume_king: 100–1K
+      volume_4_counties: 100–1K
+      competition: High
+      intent: commercial
+      owner: /small-bathroom-remodel
+      secondary:
+      - affordable bathroom remodel
+      - small bath remodel
+    - keyword: small bathroom remodel cost seattle
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: Medium
+      intent: commercial
+      owner: topic:small-5x7-bathroom-layouts-seattle
+      secondary:
+      - small bathroom remodel cost
+      - average cost to redo a small bathroom
+      volume_note: city or long variant; volume of 'small bathroom remodel cost'
+    - keyword: small bathroom remodel ideas
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: Medium
+      intent: commercial
+      owner: topic:small-bathroom-remodel-ideas-seattle
+      secondary:
+      - 5x8 bathroom remodel
+      - small bathroom ideas
+      volume_note: city or long variant; volume of '5x8 bathroom remodel'
+    - keyword: large tile in small bathroom
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:large-format-tile-small-bathroom
+      secondary:
+      - 12x24 tile small bathroom
+  tub:
+    money_page: /bathtub-replacement
+    keywords:
+    - keyword: bathtub replacement
+      volume_king: 10–100
+      volume_4_counties: 100–1K
+      competition: High
+      intent: commercial
+      owner: /bathtub-replacement
+      secondary:
+      - tub replacement
+      - tub surround replacement
+    - keyword: bathtub replacement cost
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: commercial
+      owner: topic:bathtub-replacement-cost-seattle
+      secondary:
+      - tub replacement cost
+    - keyword: types of bathtubs
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:bathtub-types-guide
+      secondary:
+      - alcove tub vs soaking tub
+  aging-in-place:
+    money_page: /aging-in-place-bathroom
+    keywords:
+    - keyword: aging in place bathroom remodel
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: commercial
+      owner: /aging-in-place-bathroom
+      secondary:
+      - bathroom remodel for seniors
+      - accessible bathroom remodel
+      - handicap bathroom remodel
+      - walk in showers for seniors
+      volume_note: city or long variant; volume of 'bathroom remodel for seniors'
+    - keyword: grab bar placement in walk in shower
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: informational
+      owner: topic:grab-bar-placement-shower
+      secondary:
+      - install grab bars in shower
+      - grab bar height for walk in shower
+    - keyword: walk in shower for elderly
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: informational
+      owner: topic:tub-to-shower-for-aging-parents
+      secondary:
+      - bathroom remodel for elderly parents
+    - keyword: wa cares bathroom remodel
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:wa-cares-bathroom-modifications
+      secondary:
+      - wa cares environmental modifications
+    - keyword: accessible bathroom dimensions
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:accessible-bathroom-dimensions
+      secondary:
+      - ada bathroom dimensions
+  process:
+    money_page: /our-process
+    keywords:
+    - keyword: bathroom remodel process
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: /our-process
+      secondary:
+      - bathroom remodel timeline
+    - keyword: how long does a bathroom remodel take seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:bathroom-remodel-timeline-seattle
+      secondary: []
+    - keyword: bathroom remodel steps
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:bathroom-remodel-steps
+      secondary:
+      - bathroom renovation order of work
+    - keyword: best time to remodel bathroom
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:best-time-to-remodel-bathroom-seattle
+      secondary:
+      - remodel bathroom in winter
+    - keyword: questions to ask a bathroom contractor
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:questions-to-ask-bathroom-contractor
+      secondary: []
+    - keyword: how to verify a contractor washington
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:verify-contractor-washington
+      secondary: []
+    - keyword: bathroom remodel unexpected costs
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:hidden-problems-change-orders
+      secondary: []
+    - keyword: bathroom remodel deposit washington
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:how-payment-works
+      secondary: []
+  permits:
+    money_page: /seattle-bathroom-remodeling
+    keywords:
+    - keyword: do I need a permit to remodel a bathroom in Seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: blog/seattle-bathroom-permit
+      secondary:
+      - bathroom remodel permit seattle
+    - keyword: plumbing permit seattle king county
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: blog/bathroom-permits-seattle-renton-bellevue
+      secondary: []
+    - keyword: unpermitted bathroom remodel seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: blog/unpermitted-bathroom-work-seattle
+      secondary: []
+    - keyword: basement bathroom permit seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: blog/basement-bathroom-permit-seattle
+      secondary: []
+    - keyword: asbestos bathroom remodel seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: blog/asbestos-bathroom-remodel-seattle
+      secondary: []
+    - keyword: lead paint remodel seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:lead-paint-rrp-pre-1978-seattle
+      secondary: []
+  design:
+    money_page: /bathroom-remodeling
+    keywords:
+    - keyword: bathroom vanity size
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:vanity-size-guide
+      secondary:
+      - standard vanity height
+    - keyword: bathroom lighting ideas
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:bathroom-lighting-guide
+      secondary:
+      - vanity light height
+    - keyword: bathroom exhaust fan code washington
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:bathroom-fan-code-washington
+      secondary: []
+    - keyword: heated bathroom floor cost seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:heated-bathroom-floor-seattle
+      secondary: []
+    - keyword: bathroom mold seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:bathroom-mold-moisture-seattle
+      secondary: []
+    - keyword: bathroom trends seattle 2026
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:seattle-bathroom-trends-2026-data
+      secondary: []
+  tile:
+    money_page: /tile-flooring
+    keywords:
+    - keyword: bathroom tile installation seattle
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: commercial
+      owner: /tile-flooring
+      secondary:
+      - bathroom tile contractors near me
+      volume_note: city or long variant; volume of 'bathroom tile contractors near me'
+    - keyword: best grout color for bathroom floor
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:grout-color-guide
+      secondary:
+      - white grout vs gray grout
+    - keyword: bathroom floor tile vs vinyl
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: informational
+      owner: topic:bathroom-floor-tile-vs-vinyl
+      secondary:
+      - lvp in bathroom
+    - keyword: shower tile installation cost seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:shower-tile-installation-cost-seattle
+      secondary: []
+  condo:
+    money_page: /seattle-bathroom-remodeling
+    keywords:
+    - keyword: condo bathroom remodel seattle
+      volume_king: 10–100
+      volume_4_counties: 10–100
+      competition: High
+      intent: commercial
+      owner: topic:condo-bathroom-remodel-seattle
+      secondary:
+      - condo bathroom remodel
+      - hoa approval for bathroom remodel
+      volume_note: city or long variant; volume of 'condo bathroom remodel'
+  kitchen:
+    money_page: /kitchen-renovations
+    keywords:
+    - keyword: kitchen remodeling seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: /kitchen-renovations
+      secondary: []
+    - keyword: kitchen remodel cost seattle
+      volume_king: null
+      volume_4_counties: null
+      competition: null
+      intent: commercial
+      owner: topic:kitchen-remodel-cost-seattle
+      secondary: []

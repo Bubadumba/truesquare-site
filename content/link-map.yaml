@@ -1,19 +1,26 @@
 # Hub pages the articles link to. `hub` in a post's frontmatter must be one of these keys.
 # Every article links exactly once to its hub (the money page) with a descriptive anchor.
-bathroom: /bathroom-remodeling
+# Updated 2026-12-08 for the redesign: new money pages added; the cluster -> money page map lives in content/keywords.yaml.
+bathroom: /seattle-bathroom-remodeling
 bathroom_remodeling: /bathroom-remodeling
 tub_to_shower: /tub-to-walk-in-shower
 shower_remodeling: /shower-remodeling
+walk_in_shower: /walk-in-shower
+small_bathroom: /small-bathroom-remodel
+bathtub: /bathtub-replacement
+aging: /aging-in-place-bathroom
 kitchen: /kitchen-renovations
 tile: /tile-flooring
 services: /services
 projects: /portfolio
 about: /about
 reviews: /reviews
-faq: /#faq
-process: /#process
-pricing: /#pricing
-permits: /bathroom-remodeling      # no permit page exists yet; permit articles send readers to the bathroom service page
+faq: /faq
+process: /our-process
+pricing: /bathroom-remodel-cost-seattle
+permits: /seattle-bathroom-remodeling   # no permit page; permit articles send readers to the main bathroom money page
+service_area: /service-area
+contact: /contact
 trust: /about
 estimate_url: /#book
 cta_phone: "+1 206-222-2328"

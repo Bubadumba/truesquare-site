@@ -4,6 +4,7 @@
     python3 tools/validate_content.py          exit 1 on any error; warnings are printed but do not fail
 
 Checks the frontmatter schema, the five allowed blocks, raw HTML, links, dashes, banned terms, structure,
+content/topics.yaml and content/keywords.yaml (structure, owners, no approved topic on a keyword another page owns),
 phone formats, numbers without sources, duplicate titles, and the image rules (counts, reuse, unique hero,
 generated-image placement). The same rules are described for the agent in .claude/skills/seo-article/SKILL.md.
 """
@@ -90,6 +91,79 @@ def paragraph_around(body, needle):
                 around.append(paras[i + 1])
             return " ".join(around)
     return ""
+
+
+STATUSES = {"proposed", "approved", "blocked", "drafted", "published", "rejected"}
+
+
+def check_queue(slugs, linkmap, errors, warnings):
+    """content/topics.yaml and content/keywords.yaml (2026-12): structure, unique ids and keywords, valid owners,
+    and no approved topic that targets a keyword owned by a money page or by another post."""
+    topics = bc.load_yaml(os.path.join(bc.CONTENT, "topics.yaml"), []) or []
+    kw = bc.load_yaml(os.path.join(bc.CONTENT, "keywords.yaml"), None)
+    E = lambda m: errors.append(f"topics/keywords: {m}")
+    W = lambda m: warnings.append(f"topics/keywords: {m}")
+    if not isinstance(topics, list):
+        E("content/topics.yaml must be a YAML list")
+        return
+    ids = {}
+    for i, t in enumerate(topics):
+        if not isinstance(t, dict) or not t.get("id") or not t.get("target_query"):
+            E(f"topics.yaml entry {i} needs id and target_query")
+            continue
+        tid = t["id"]
+        if tid in ids:
+            E(f"duplicate topic id '{tid}'")
+        ids[tid] = t
+        st = str(t.get("status", ""))
+        if st not in STATUSES and not st.startswith("merged-into:"):
+            E(f"topic '{tid}': unknown status '{st}'")
+        if t.get("intent") not in bc.INTENTS:
+            E(f"topic '{tid}': intent must be one of {', '.join(bc.INTENTS)}")
+        if t.get("hub") and t["hub"] not in linkmap:
+            E(f"topic '{tid}': hub '{t['hub']}' is not a key of link-map.yaml")
+        if not isinstance(t.get("priority"), int):
+            E(f"topic '{tid}': priority must be an integer")
+        mp = t.get("money_page")
+        if mp and not resolve_link(mp, slugs):
+            E(f"topic '{tid}': money_page {mp} does not resolve to a page in public/")
+    if kw is None:
+        W("content/keywords.yaml is missing")
+        return
+    owners = {}
+    for cname, c in (kw.get("clusters") or {}).items():
+        mp = (c or {}).get("money_page")
+        if not mp or not resolve_link(mp, slugs):
+            E(f"cluster '{cname}': money_page {mp} does not resolve")
+        for r in (c or {}).get("keywords") or []:
+            k = str(r.get("keyword", "")).strip().lower()
+            if not k:
+                E(f"cluster '{cname}': keyword without text")
+                continue
+            if k in owners:
+                E(f"keyword '{k}' is listed twice")
+            o = r.get("owner")
+            owners[k] = o
+            if o is None or o == "do-not-target":
+                continue
+            if o.startswith("/"):
+                if not resolve_link(o, slugs):
+                    E(f"keyword '{k}': owner page {o} does not resolve")
+            elif o.startswith("blog/"):
+                if o[5:] not in slugs:
+                    E(f"keyword '{k}': owner post {o} does not exist in content/blog")
+            elif o.startswith("topic:"):
+                if o[6:] not in ids:
+                    E(f"keyword '{k}': owner topic {o} is not in topics.yaml")
+            else:
+                E(f"keyword '{k}': owner must be a /path, blog/<slug>, topic:<id>, do-not-target or null")
+    for tid, t in ids.items():
+        o = owners.get(str(t["target_query"]).strip().lower(), "missing")
+        ok = o in (None, "missing", f"topic:{tid}") or (t.get("slug") and o == f"blog/{t['slug']}")
+        if not ok:
+            (E if t.get("status") == "approved" else W)(f"topic '{tid}' targets '{t['target_query']}', owned by {o} in keywords.yaml")
+        elif o == "missing" and t.get("status") == "approved":
+            W(f"topic '{tid}': target_query '{t['target_query']}' is not listed in keywords.yaml")
 
 
 def main():
@@ -267,6 +341,8 @@ def main():
                 if max(lens[i:i + 3]) - min(lens[i:i + 3]) <= 3 and min(lens[i:i + 3]) >= 8:
                     W(f"three consecutive sentences of similar length ({lens[i:i + 3]} words): vary the rhythm")
                     break
+
+    check_queue(slugs, linkmap, errors, warnings)
 
     for pid, slugset in uses.items():
         p = photos.get(pid, {})
