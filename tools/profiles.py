@@ -1,9 +1,11 @@
 """TrueSquare profiles on other sites (owner 30.10): one list for the footer and the schema sameAs.
-FOOTER = shown in the footer of every page; EXTRA = only in sameAs. Add Yelp / BBB / Yellow Pages here when the owner sends the links."""
+FOOTER = shown in the footer of every page; EXTRA = only in sameAs. sameAs lists only profiles the business controls
+(checked in a browser 2026-12-08): directory pages we do not manage (BuildZoom, HomeGuide, Foursquare) stay out.
+Add BBB / Yellow Pages here when those listings exist."""
 
 FOOTER = [
     ("Google", "https://www.google.com/maps?cid=7556474326958598816"),
-    ("Facebook", "https://www.facebook.com/884791761377065"),
+    ("Facebook", "https://www.facebook.com/truesquareremodel/"),
     ("Instagram", "https://www.instagram.com/truesquare.remodel/"),
     ("YouTube", "https://www.youtube.com/@truesquareremodel"),
     ("Houzz", "https://www.houzz.com/pro/serhii-tomilov"),
@@ -12,9 +14,7 @@ FOOTER = [
 ]
 EXTRA = [
     ("Pinterest", "https://www.pinterest.com/truesquareremodel/"),
-    ("BuildZoom", "https://www.buildzoom.com/contractor/truesquare-remodel-llc-seattle-wa"),
-    ("HomeGuide", "https://homeguide.com/wa/seattle/bathroom-remodeling/truesquare-remodel-llc-IQKRMBLXTC"),
-    ("Foursquare", "https://foursquare.com/v/truesquare-remodel/6ae5311cda29955db34f2095"),
+    ("Yelp", "https://www.yelp.com/biz/truesquare-remodel-seattle"),
 ]
 SAME_AS = [u for _, u in FOOTER + EXTRA]
 
