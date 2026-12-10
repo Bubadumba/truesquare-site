@@ -64,8 +64,6 @@ One caution. These are the state's numbers. Ask the plumbing inspector on your p
 
 Yes, unless the layout fails without the move. Relocating a toilet means opening the floor, running a new drain line and passing a plumbing inspection. That is real money. Houzz's layout guide for 5 by 8 foot bathrooms says as much about a toilet near the door. If the layout already has it there, leave it ([Houzz, checked December 2026](https://www.houzz.com/magazine/how-to-lay-out-a-5-by-8-foot-bathroom-stsetivw-vs~59182132)).
 
-Keep the row of fixtures. Then the budget goes to the parts you see and touch every day.
-
 On our projects, plumbing and electrical work is done with permits, and we handle the paperwork. Which agency issues which permit is in our [Seattle bathroom permit guide](/blog/seattle-bathroom-permit/).
 
 ## Step 3. Can a walk-in shower replace the tub in a small bathroom?
@@ -84,7 +82,7 @@ Whether the tub should go at all is a separate call. Keep it if it is the only t
 
 ## Step 4. What size vanity fits, and why hang it on the wall?
 
-In the usual 5x8 layout, 36 inches is the most the wall gives you, by the arithmetic in Step 1. The toilet's 15 inches is measured to any obstruction, and the side of a vanity is one. Measure from the toilet's center first. Buy the vanity second.
+In the usual 5x8 layout, 36 inches is the most the wall gives you, by the arithmetic in Step 1. The code measures the toilet's 15 inches to a side wall or an obstruction. Plan on the side of a vanity counting as one. Measure from the toilet's center first. Buy the vanity second.
 
 Then hang it. A floating vanity lets the floor tile run all the way to the wall, so you see the whole floor. A basket or a step stool slides under it. The photo at the top of this page shows one beside a toilet.
 
@@ -107,7 +105,7 @@ A niche has limits of its own. It sits between two studs, so the framing sets it
 
 ## Step 6. How do you make a small bathroom look bigger?
 
-Take out whatever cuts the room into pieces. The shower curtain is the worst offender. In the usual layout it hides the back 30 inches of a 96 inch room. Clear glass lets you see the far wall. Whatever door you choose still has to leave the 22 inch opening from Step 3.
+Take out whatever cuts the room into pieces. The shower curtain is the worst offender. In the usual layout it hides the back 30 inches of a 96 inch room. Clear glass lets you see the far wall. Whatever door you choose, check it against the 22 inch opening from Step 3.
 
 Tile does the next part. Larger wall tile has fewer grout lines, so each wall looks like one surface. The shower floor is the exception. Small tile follows the slope to the drain and gives your feet more grip.
 
@@ -123,7 +121,7 @@ A pocket door has tradeoffs. Houzz's guide notes that the hardware has to be stu
 
 The fan matters more in a small room. Steam has less air to spread into. Washington's residential code sets the rate for a bathroom exhaust fan in [WAC 51-51-1505](https://app.leg.wa.gov/wac/default.aspx?cite=51-51-1505) (checked December 2026). A fan on a switch moves at least 50 cubic feet per minute. One that runs all the time moves at least 20.
 
-The same section says the fan is ducted directly to the outside. A plain on/off switch meets the control rule, and a humidity sensor or a timer is allowed too. Whether your remodel has to meet the current rule is the inspector's call. We would meet it anyway.
+Where the fan is part of the whole-house ventilation system, the same section says it is ducted directly to the outside. A plain on/off switch meets the control rule, and a humidity sensor or a timer is allowed too. Whether your remodel has to meet the current rule is the inspector's call.
 
 ## Which small bathroom remodel ideas should you skip?
 
@@ -136,9 +134,9 @@ A few ideas look good in a photo and cost you in a 60 by 96 inch room:
 
 ## When should you call a contractor about a small bathroom?
 
-Before you buy the vanity, the tile or the glass. The numbers in Step 1 decide which of them fit.
+Before you buy the vanity, the tile or the glass. Step 1's numbers decide what fits.
 
-At the free in-home visit, Serhii measures the room himself. Within 5 hours after the visit you get the written scope of work and an itemized written price. No decision is needed at the visit.
+At the free in-home visit, Serhii measures the room himself. Within 5 hours after the visit you get an itemized written price, with the written scope of work. No decision is needed at the visit.
 
 A small room does not mean a small price. Our published range for a full remodel inside the existing walls is $16,000 to $28,500. Washington sales tax is added as a separate line, at your address's rate. Smaller bathrooms fall at the lower end. A partial update is priced separately, and we do not publish a range for it. The [Seattle cost guide](/bathroom-remodel-cost-seattle) explains what moves the number.
 
@@ -148,9 +146,9 @@ Construction typically takes 2 to 4 weeks, depending on scope. The exact start d
 - q: What is the smallest shower allowed in a Washington home?
   a: Washington's plumbing code asks for a finished interior of at least 900 square inches that can hold a 30 inch circle (WAC 51-56-0400, section 408.6). A 30 by 30 inch shower meets it exactly. A shower base of 30 by 60 inches or more is exempt from that rule, which covers a shower built where a tub stood.
 - q: How much space does a toilet need in a small bathroom?
-  a: At least 15 inches from the center of the toilet to a side wall or any obstruction, such as a vanity or a tub. That is 30 inches of wall in total. In a home, the clear space in front must be at least 21 inches. Both numbers are in WAC 51-56-0400, section 402.5.
+  a: At least 15 inches from the center of the toilet to a side wall or an obstruction. Plan on a vanity or a tub counting as one. That makes 30 inches of wall in total. In a home, the clear space in front must be at least 21 inches. Both numbers are in WAC 51-56-0400, section 402.5.
 - q: Can a 5x8 bathroom remodel include a walk-in shower?
-  a: Yes. Put the shower where the tub was, across the 60 inch end of the room. On a base at least 30 inches deep, it is exempt from Washington's minimum-size rule. Ask early about the drain. A shower needs a 2 inch outlet, with an exception when it replaces an existing tub.
+  a: Yes. Put the shower where the tub was, across the 60 inch end of the room. On a base of at least 30 by 60 inches, it is exempt from Washington's minimum-size rule. Ask early about the drain. A shower needs a 2 inch outlet, with an exception when it replaces an existing tub.
 - q: Do small bathroom ideas like a floating vanity or a new fan need a permit?
   a: It depends on what changes behind the wall. On our projects, any plumbing or electrical work is done with permits, and we handle the paperwork. Our Seattle bathroom permit guide explains which agency issues which permit and when a remodel is exempt from a building permit.
 :::

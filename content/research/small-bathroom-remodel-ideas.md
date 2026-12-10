@@ -3,7 +3,7 @@
 Topic id: small-bathroom-remodel-ideas-seattle (priority 2, approved, owner_inputs empty).
 Target query: "small bathroom remodel ideas" (keywords.yaml, cluster small-bathroom, owner topic:small-bathroom-remodel-ideas-seattle before this draft). Secondary: "5x8 bathroom remodel", "small bathroom ideas". Topic variant: "how to make a small bathroom look bigger".
 Money page of the cluster: /small-bathroom-remodel (link-map key small_bathroom).
-Date of research: 2026-12-10. WebSearch calls: 5. WebFetch calls: 7 (one failed).
+Date of research: 2026-12-10. WebSearch calls: 5. WebFetch calls: 8 (one failed; the Houzz page was read twice, the second time for exact wording).
 
 Run log: first approved topic at the lowest priority number (2) in file order. Keyword gate passed (owner is this topic). Cannibalization check: no existing post targets small bathrooms; the money page /small-bathroom-remodel lists six changes in one line each and gives no dimensions or code figures, so this post goes deeper (what fits by code, in inches) and does not repeat it. Queued neighbours left alone as primary targets: "large tile in small bathroom" (topic large-format-tile-small-bathroom), "small bathroom remodel cost seattle" (topic small-5x7-bathroom-layouts-seattle), "shower niche size", "doorless walk in shower", "bathroom vanity size", "bathroom lighting ideas". This post mentions those subjects in a sentence or two and does not use their keywords as headings.
 
@@ -73,13 +73,14 @@ Gaps none of them cover:
 | Section last amended by WSR 23-23-108, effective 3/15/24 | WAC 51-56-0400, history note | same | 2026-12-10 | "filed 11/15/23, effective 3/15/24" | official |
 | Residential code sends fixture spacing to the state plumbing code | WAC 51-51-0307, R307.1 | https://app.leg.wa.gov/wac/default.aspx?cite=51-51-0307 | 2026-12-10 | "requirements of the state plumbing code Section 402.5" | official |
 | Bathrooms need local exhaust: 50 cfm intermittent or 20 cfm continuous | WAC 51-51-1505, Table M1505.4.4.1 | https://app.leg.wa.gov/wac/default.aspx?cite=51-51-1505 | 2026-12-10 | "Bathrooms - Toilet rooms 50 cfm 20 cfm" | official |
-| Required exhaust fans are ducted directly to the outside | WAC 51-51-1505, M1505.4.1.2 | same | 2026-12-10 | "Exhaust fans required shall be ducted directly to the outside" | official |
+| Exhaust fans of the whole-house ventilation system are ducted directly to the outside (M1505.4.1.2 sits under M1505.4.1, whole-house system design; the article says so) | WAC 51-51-1505, M1505.4.1.2 | same | 2026-12-10 | "Exhaust fans required shall be ducted directly to the outside" | official |
 | Fan controls: manual switch or occupancy sensor, humidity sensor or timer | WAC 51-51-1505, M1505.4.4.1 | same | 2026-12-10 | "occupancy sensor, humidity sensor, timer controls" | official |
 | Shower threshold wide enough for a 22 inch clear opening | City of Sammamish, Construction Guidelines #15, Shower Subpan Construction (September 2016, 2015 UPC 408) | https://www.sammamish.us/media/eladgwff/residential-shower-subpan-guideline.pdf | 2026-12-10 | "accommodate a minimum 22 inch width clear egress" | official (old edition, labeled in the text) |
 | Sammamish repeats 900 square inches and the 30 inch circle | same | same | 2026-12-10 | "minimum finished interior area of 900 square inches" | official (cross-check only) |
-| Pocket door: choose sturdy hardware; blocks less sound; no room for wiring in that wall | Houzz, "How to Lay Out a 5-by-8-Foot Bathroom" | https://www.houzz.com/magazine/how-to-lay-out-a-5-by-8-foot-bathroom-stsetivw-vs~59182132 | 2026-12-10 | paraphrase of the designer's pocket door notes | reputable |
-| A small shelf over the sink and toilet adds storage | same | same | 2026-12-10 | paraphrase | reputable |
-| Keep the toilet where it is because moving plumbing costs money | same | same | 2026-12-10 | paraphrase | reputable |
+| Pocket door: choose sturdy hardware; blocks less sound; no room for wiring in that wall | Houzz, "How to Lay Out a 5-by-8-Foot Bathroom" (Mitchell Parker, June 28, 2019) | https://www.houzz.com/magazine/how-to-lay-out-a-5-by-8-foot-bathroom-stsetivw-vs~59182132 | 2026-12-10 | "don't skimp on the hardware"; "pocket doors don't insulate sound very well"; "Nor can you run electrical through that space." | reputable |
+| A small shelf over the sink and toilet adds storage | same | same | 2026-12-10 | "a small shelf over the sink and toilet for extra storage space" | reputable |
+| Keep a toilet near the door where the layout already has it, to save the cost of moving it | same | same | 2026-12-10 | "keep the toilet there to avoid the cost of moving it" | reputable |
+| A separate corner shower and tub separates the wet zone poorly | same | same | 2026-12-10 | "doesn't provide ideal wet zone separation" | reputable |
 
 Fetch notes:
 - angi.com/articles/small-bathroom-remodel-ideas.htm: fetch failed (HTTP 403). Nothing from that page is used as a fact; the SERP listing only records that it ranks.
