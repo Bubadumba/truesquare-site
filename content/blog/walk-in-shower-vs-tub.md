@@ -71,7 +71,7 @@ If cleaning is your main worry, our advice is large wall tile, a fixed panel and
 
 ## Will a walk-in shower fit where the tub is?
 
-Usually, yes. A walk-in shower can take exactly the tub's alcove, so the toilet and vanity stay where they are. The drain usually moves to suit the new sloped floor, and the valve and shower head go up to standing height.
+Usually, yes, and [the clearances for a 5x8 room](/blog/small-bathroom-remodel-ideas/) show why. A walk-in shower can take exactly the tub's alcove, so the toilet and vanity stay where they are. The drain usually moves to suit the new sloped floor, and the valve and shower head go up to standing height.
 
 Some people go bigger. When a tub came out, 79% of Houzz respondents used the space to enlarge the shower ([Houzz, checked December 2026](https://www.houzz.com/magazine/the-bathroom-features-homeowners-want-most-in-2026-stsetivw-vs~185811167)). Growing past the old alcove means moving a wall or a fixture. That is a layout change, and layout is on our list of [what moves the price](/bathroom-remodel-cost-seattle).
 
