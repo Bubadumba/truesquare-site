@@ -382,8 +382,10 @@
     "clientConsent": true,
     "heroOk": true,
     "source": "photo",
-    "altDefault": "Floating vanity with vessel sink",
-    "usedIn": []
+    "altDefault": "Small bathroom remodel with a floating vanity, a vessel sink and a wall-mounted faucet",
+    "usedIn": [
+      "small-bathroom-remodel-ideas"
+    ]
   },
   {
     "id": "b09",
@@ -640,7 +642,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Tub with marble-look tile and mosaic niche",
-    "usedIn": []
+    "usedIn": [
+      "small-bathroom-remodel-ideas"
+    ]
   },
   {
     "id": "sample-walk-in-shower",

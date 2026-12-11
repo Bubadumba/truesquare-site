@@ -359,16 +359,20 @@ SERVICE_CATALOG = [
 ]
 
 
+# City-level address only, never a street (service-area business, owner decision). It sits on every page's business
+# node because Google's LocalBusiness check reads each page on its own (Ahrefs Site Audit 2026-12-09: 33 pages without it).
+BIZ_ADDRESS = {"@type": "PostalAddress", "addressLocality": "Seattle", "addressRegion": "WA", "addressCountry": "US"}
+
+
 def biz_node(full=False):
     n = {"@type": "GeneralContractor", "@id": BIZ_ID, "name": "TrueSquare Remodel LLC", "url": SITE + "/",
-         "telephone": "+1-206-222-2328", "sameAs": profiles.SAME_AS}
+         "telephone": "+1-206-222-2328", "address": BIZ_ADDRESS, "sameAs": profiles.SAME_AS}
     if full:
         n.update({
             "email": EMAIL, "logo": SITE + "/img/logo-512.png", "image": [SITE + "/img/p/b13.jpg", SITE + "/img/p/b19.jpg", SITE + "/img/p/ba01.jpg"],
             "description": "Bathroom remodeling in Seattle and on the Eastside: full bathroom remodels, tub to walk-in shower conversions and shower remodels. "
                            "The owner measures every project and writes every price; licensed subcontractor crews do the work. WA L&I contractor registration TRUESRL759QK.",
             "priceRange": "$16,000–$28,500 plus WA sales tax for a full bathroom remodel",
-            "address": {"@type": "PostalAddress", "addressLocality": "Seattle", "addressRegion": "WA", "addressCountry": "US"},
             "areaServed": area_served(),
             "founder": {"@type": "Person", "@id": SITE + "/about#person", "name": "Serhii Tomilov"},
             "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
