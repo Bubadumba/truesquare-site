@@ -69,7 +69,7 @@ Before you choose a liner, walk the room and look for these signs:
 - peeling paint on the wall outside the shower
 - a stain on the ceiling below the bathroom
 
-Any one of them is a reason to open the wall first: see [what to do when a bathroom leaks](/blog/bathroom-water-damage-repair/). When we open a wall and find rot, we stop. You get photos and a written price for the fix, and nothing moves forward without your written OK.
+Any one of them is a reason to open the wall first. When we open a wall and find rot, we stop. You get photos and a written price for the fix, and nothing moves forward without your written OK.
 
 :::callout tip
 Ask a one-day installer these questions, and get the answers in writing:

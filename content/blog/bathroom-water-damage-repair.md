@@ -71,7 +71,7 @@ Above the stain you will usually find one of five things. The tub drain or its o
 
 Touch the stain. Damp means the leak is live. A dry stain with a hard brown edge may be old. Either way, stop using the fixture you suspect and have a plumber look. The EPA's guide is short on this point: fix plumbing leaks as soon as possible ([US EPA, checked December 2026](https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
 
-One popular tip we'd skip: cutting a hole in the ceiling yourself to look. In an older house, read Step 5 first.
+One popular tip we'd skip: cutting a hole in the ceiling yourself to look. Read Step 5 first.
 
 ## Step 3. How fast does a wet bathroom have to dry?
 
@@ -97,7 +97,7 @@ So take dated photos the day you find the leak, and call the insurer that same d
 
 ## Step 5. What has to be checked before anyone cuts the ceiling or floor?
 
-Asbestos, in an older house. The Puget Sound Clean Air Agency (PSCAA) puts an asbestos survey ahead of renovation work ([PSCAA, checked December 2026](https://www.pscleanair.gov/192/Homeowner-Renovation)). Its homeowner page names popcorn ceilings and sheet vinyl flooring with asbestos backing. A bathroom leak sends a saw into both: the ceiling below and the floor around the tub.
+Asbestos. The Puget Sound Clean Air Agency (PSCAA) puts an asbestos check ahead of any renovation project ([PSCAA, checked December 2026](https://www.pscleanair.gov/192/Homeowner-Renovation)). Its homeowner page names popcorn ceilings and sheet vinyl flooring with asbestos backing. A bathroom leak sends a saw into both: the ceiling below and the floor around the tub.
 
 Who may do the survey depends on who lives there. If you own and live in a single-family house, PSCAA says you may survey it yourself. Anyone else has to hire an AHERA-certified building inspector.
 
@@ -105,9 +105,7 @@ That is why we'd leave a stained ceiling closed until the material is checked. T
 
 ## Step 6. How do you find subfloor rot in a bathroom?
 
-From above you get hints. Proof comes when the floor is open.
-
-Look for these:
+Four signs can be checked from above:
 
 - The floor gives a little when you step next to the tub.
 - Floor tile has come loose, or one grout line keeps cracking.
@@ -116,7 +114,7 @@ Look for these:
 
 None of them tells you how far the rot goes, though. The real answer comes on demolition day, when the tub or the tile is out and the subfloor and joists can be seen.
 
-That is the moment a written rule earns its keep. When hidden damage turns up on one of our jobs, we stop. You get photos. You also get a written price for the fix. Nothing moves forward without your written OK, and the rest of your price stays the same. It is all on [our process page](/our-process).
+Here is our rule for that moment. When hidden damage turns up on one of our jobs, we stop. You get photos and a written price for the fix. Nothing moves forward without your written OK, and the rest of your price stays the same. It is all on [our process page](/our-process).
 
 ## Step 7. Does the rebuild need a permit in Seattle?
 
@@ -126,17 +124,17 @@ Public Health Seattle & King County requires a permit whenever you install, relo
 
 The Seattle Department of Construction and Inspections (SDCI) covers the building side. Its page [Do You Need a Permit?](https://www.seattle.gov/sdci/permits/do-you-need-a-permit) (checked December 2026) has three lines that apply to water damage:
 
-- Minor repairs or alterations that cost $6,000 or less in any 6-month period usually need no building permit. The limit counts the fair market value of labor and parts.
+- Small repairs usually need no building permit while their cost stays at $6,000 or less over any 6 months. Labor and parts both count, at fair market value.
 - Limited in-kind repair of deteriorated parts of a structure is on SDCI's list of work that usually needs no permit.
 - Any work on load-bearing supports needs a permit, no matter how small the project.
 
-Read the third line twice if a floor joist under the tub has rotted. A new patch of subfloor and a repaired joist are different questions, so ask SDCI which one you have.
+The first two hold unless the home is in an environmentally critical area, SDCI says.
+
+Read that third line twice if a floor joist under the tub has rotted. A new patch of subfloor and a repaired joist are different questions, so ask SDCI which one you have.
 
 Outside Seattle the offices change. See [who issues permits in Renton, Bellevue and King County](/blog/bathroom-permits-seattle-renton-bellevue/). The fuller Seattle picture, with fees, is in our [Seattle bathroom permit guide](/blog/seattle-bathroom-permit/).
 
 On our projects, plumbing and electrical work is done with permits, and we handle the paperwork.
-
-{{photo id="b09" caption="Tub and shower with tiled walls, a niche and black-framed sliding glass doors." alt="Tub with black-framed sliding glass doors and marble-look tile under a skylight" size="full"}}
 
 ## Can Seattle Public Utilities lower the water bill for a leak?
 
@@ -154,6 +152,8 @@ This applies only if SPU sends your water bill. If another utility bills you, as
 A patch is enough when the leak was sudden and the area dried in time. Think of a supply fitting that let go and was fixed the same week. The plumber repairs the pipe. Once the cavity is dry, the ceiling below gets new drywall and paint.
 
 A rebuild is the right call when water has been getting behind the tile. New grout and fresh caulk only cover the problem. The EPA's guide says the same about mold: do not paint or caulk over it. So the tile comes off. Then the wall can dry and be waterproofed again.
+
+{{photo id="b09" caption="Tub and shower with tiled walls, a niche and black-framed sliding glass doors." alt="Tub with black-framed sliding glass doors and marble-look tile under a skylight" size="full"}}
 
 That rebuild is the part we do. It falls under [our bathroom remodeling service](/seattle-bathroom-remodeling).
 
@@ -175,7 +175,7 @@ Construction typically takes 2 to 4 weeks, depending on scope. Our crew of licen
 - q: "Do I need a mold test after a bathroom leak?"
   a: "Usually no. The Washington State Department of Health says sampling is not needed in most cases, because you can see mold or smell its musty odor. Fix the leak and dry the area. For mold damage over ten square feet, the department suggests hiring a cleaning professional."
 - q: "Can I paint over a water stain on the ceiling below a bathroom?"
-  a: "Only once the leak is fixed and the ceiling is dry. The EPA says not to paint or caulk moldy surfaces, and to clean and dry them first. Soft or sagging drywall gets replaced. In an older house, have the ceiling material checked for asbestos ahead of any cutting."
+  a: "Only once the leak is fixed and the ceiling is dry. The EPA says not to paint or caulk moldy surfaces, and to clean and dry them first. Soft or sagging drywall gets replaced. Have the ceiling material checked for asbestos ahead of any cutting."
 - q: "How long does bathroom water damage repair take?"
   a: "Drying has a deadline: 24 to 48 hours, by the EPA's guide. The rebuild depends on what shows up once the floor or wall is open. A full bathroom remodel with us typically takes 2 to 4 weeks of construction, depending on scope. We do not publish a timeline for a partial repair."
 :::

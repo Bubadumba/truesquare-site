@@ -2755,7 +2755,7 @@ Above the stain you will usually find one of five things. The tub drain or its o
 
 Touch the stain. Damp means the leak is live. A dry stain with a hard brown edge may be old. Either way, stop using the fixture you suspect and have a plumber look. The EPA's guide is short on this point: fix plumbing leaks as soon as possible (US EPA, checked December 2026 (https://www.epa.gov/mold/brief-guide-mold-moisture-and-your-home)).
 
-One popular tip we'd skip: cutting a hole in the ceiling yourself to look. In an older house, read Step 5 first.
+One popular tip we'd skip: cutting a hole in the ceiling yourself to look. Read Step 5 first.
 
 ## Step 3. How fast does a wet bathroom have to dry?
 
@@ -2781,7 +2781,7 @@ So take dated photos the day you find the leak, and call the insurer that same d
 
 ## Step 5. What has to be checked before anyone cuts the ceiling or floor?
 
-Asbestos, in an older house. The Puget Sound Clean Air Agency (PSCAA) puts an asbestos survey ahead of renovation work (PSCAA, checked December 2026 (https://www.pscleanair.gov/192/Homeowner-Renovation)). Its homeowner page names popcorn ceilings and sheet vinyl flooring with asbestos backing. A bathroom leak sends a saw into both: the ceiling below and the floor around the tub.
+Asbestos. The Puget Sound Clean Air Agency (PSCAA) puts an asbestos check ahead of any renovation project (PSCAA, checked December 2026 (https://www.pscleanair.gov/192/Homeowner-Renovation)). Its homeowner page names popcorn ceilings and sheet vinyl flooring with asbestos backing. A bathroom leak sends a saw into both: the ceiling below and the floor around the tub.
 
 Who may do the survey depends on who lives there. If you own and live in a single-family house, PSCAA says you may survey it yourself. Anyone else has to hire an AHERA-certified building inspector.
 
@@ -2789,9 +2789,7 @@ That is why we'd leave a stained ceiling closed until the material is checked. T
 
 ## Step 6. How do you find subfloor rot in a bathroom?
 
-From above you get hints. Proof comes when the floor is open.
-
-Look for these:
+Four signs can be checked from above:
 
 - The floor gives a little when you step next to the tub.
 - Floor tile has come loose, or one grout line keeps cracking.
@@ -2800,7 +2798,7 @@ Look for these:
 
 None of them tells you how far the rot goes, though. The real answer comes on demolition day, when the tub or the tile is out and the subfloor and joists can be seen.
 
-That is the moment a written rule earns its keep. When hidden damage turns up on one of our jobs, we stop. You get photos. You also get a written price for the fix. Nothing moves forward without your written OK, and the rest of your price stays the same. It is all on our process page (/our-process).
+Here is our rule for that moment. When hidden damage turns up on one of our jobs, we stop. You get photos and a written price for the fix. Nothing moves forward without your written OK, and the rest of your price stays the same. It is all on our process page (/our-process).
 
 ## Step 7. Does the rebuild need a permit in Seattle?
 
@@ -2810,11 +2808,13 @@ Public Health Seattle & King County requires a permit whenever you install, relo
 
 The Seattle Department of Construction and Inspections (SDCI) covers the building side. Its page Do You Need a Permit? (https://www.seattle.gov/sdci/permits/do-you-need-a-permit) (checked December 2026) has three lines that apply to water damage:
 
-- Minor repairs or alterations that cost $6,000 or less in any 6-month period usually need no building permit. The limit counts the fair market value of labor and parts.
+- Small repairs usually need no building permit while their cost stays at $6,000 or less over any 6 months. Labor and parts both count, at fair market value.
 - Limited in-kind repair of deteriorated parts of a structure is on SDCI's list of work that usually needs no permit.
 - Any work on load-bearing supports needs a permit, no matter how small the project.
 
-Read the third line twice if a floor joist under the tub has rotted. A new patch of subfloor and a repaired joist are different questions, so ask SDCI which one you have.
+The first two hold unless the home is in an environmentally critical area, SDCI says.
+
+Read that third line twice if a floor joist under the tub has rotted. A new patch of subfloor and a repaired joist are different questions, so ask SDCI which one you have.
 
 Outside Seattle the offices change. See who issues permits in Renton, Bellevue and King County (/blog/bathroom-permits-seattle-renton-bellevue/). The fuller Seattle picture, with fees, is in our Seattle bathroom permit guide (/blog/seattle-bathroom-permit/).
 
@@ -3153,7 +3153,7 @@ Before you choose a liner, walk the room and look for these signs:
 - peeling paint on the wall outside the shower
 - a stain on the ceiling below the bathroom
 
-Any one of them is a reason to open the wall first: see what to do when a bathroom leaks (/blog/bathroom-water-damage-repair/). When we open a wall and find rot, we stop. You get photos and a written price for the fix, and nothing moves forward without your written OK.
+Any one of them is a reason to open the wall first. When we open a wall and find rot, we stop. You get photos and a written price for the fix, and nothing moves forward without your written OK.
 
 ## How many design choices do you get?
 
@@ -3598,7 +3598,7 @@ Our advice: if you hire a contractor, ask at the first visit who orders the surv
 
 You cannot tell by looking. A lab or an accredited inspector decides. What PSCAA does say is which materials to worry about. It names sheet vinyl flooring with a paper-like backing as an example of friable asbestos-containing material. Friable means it crumbles or turns to powder by hand pressure, so fibers can get into the air. It lists vinyl asbestos tile, mastic and caulk as materials that may be nonfriable, depending on their condition (PSCAA FAQ, checked November 2026 (https://pscleanair.gov/m/faq?cat=20)).
 
-That difference matters for your plan. A tile that stays intact is handled differently from a backing that tears into pieces during demolition. Start with the floor.
+That difference matters for your plan. A tile that stays intact is handled differently from a backing that tears into pieces during demolition. Start with the floor. If a leak is what forces the cut, read what to do when a bathroom leaks (/blog/bathroom-water-damage-repair/) too.
 
 ## What notice do I file, and what does it cost?
 
