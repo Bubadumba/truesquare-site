@@ -85,7 +85,7 @@ clusters:
       volume_4_counties: null
       competition: null
       intent: informational
-      owner: topic:water-damage-bathroom-rebuild
+      owner: blog/bathroom-water-damage-repair
       secondary:
       - leak under bathtub
       - water stain on ceiling below bathroom

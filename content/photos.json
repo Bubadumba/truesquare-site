@@ -401,7 +401,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Tub with black-framed sliding glass doors and marble-look tile under a skylight",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-water-damage-repair"
+    ]
   },
   {
     "id": "k13",
@@ -740,6 +742,31 @@
     "iptcWritten": true,
     "usedIn": [
       "basement-bathroom-permit-seattle"
+    ]
+  },
+  {
+    "id": "ai-bathroom-water-damage-repair-hero",
+    "file": "/img/blog/ai/bathroom-water-damage-repair-hero.webp",
+    "shows": "White painted ceiling with a tan water stain that has a darker brown edge, bubbled paint and a hairline crack; the top of a wall and a white door casing below",
+    "room": "other",
+    "city": null,
+    "materials": [],
+    "stage": "detail",
+    "pairWith": null,
+    "orientation": "landscape",
+    "width": 1536,
+    "height": 1024,
+    "date": "2026-12-11",
+    "clientConsent": true,
+    "heroOk": true,
+    "source": "ai",
+    "altDefault": "Water damage on a white painted ceiling: a brown-edged stain with bubbled paint and a hairline crack",
+    "prompt": "Scene: the ceiling of a ground-floor hallway in a 1950s Seattle house, directly under an upstairs bathroom. Plain white painted drywall ceiling, smooth and flat (no popcorn texture, no ceiling tiles). The top of a white painted wall and the upper corner of a simple white door casing are visible at the lower edge of the frame for scale.\n\nSubject: one water stain on the ceiling, in the center third of the frame. The stain is an irregular tan and yellow-brown blotch about 14 inches across with a darker brown ring at its edge, the way dried water marks look on white paint. Inside the stain the paint is slightly bubbled and one hairline crack runs through it. The rest of the ceiling is clean.\n\nDetails: flat white ceiling paint with a faint roller texture, a square corner where the ceiling meets the wall, a painted wood door casing about 2-1/4 inches wide. No light fixture, no vent, no smoke detector. No water dripping, no bucket.\n\nHow it was captured: real photograph, shot on an iPhone, flat overcast daylight from a window, eye level, candid, no retouching, slight natural lens distortion, realistic grout and caulk lines. The camera is tilted up toward the ceiling from a standing position, landscape 3:2, straight verticals on the door casing.\n\nConstraints: one subject and one idea. No people, no faces, no hands, no pets, no text, no letters, no numbers, no logos, no brand names, no watermarks, no street or house exterior, no split image. The surface must look like painted drywall, not plastic and not a 3D render.",
+    "model": "gpt-image-2.5-flare",
+    "generatedOn": "2026-12-11",
+    "iptcWritten": true,
+    "usedIn": [
+      "bathroom-water-damage-repair"
     ]
   }
 ]
