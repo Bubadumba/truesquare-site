@@ -693,9 +693,9 @@
   owner_inputs: []
   page_type: blog
   priority: 2
-  status: approved
-  slug: null
-  drafted_on: null
+  status: drafted
+  slug: bathroom-water-damage-repair
+  drafted_on: 2026-12-11
   requires_project_city: null
   notes: 'Google/LSA segment (05 §3). We rebuild; mitigation companies dry. Source: research/KEYWORDS.md and research/STRATEGY.md (2026-12-08).'
 - id: grab-bar-placement-shower

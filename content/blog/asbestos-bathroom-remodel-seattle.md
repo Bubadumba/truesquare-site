@@ -41,7 +41,7 @@ Our advice: if you hire a contractor, ask at the first visit who orders the surv
 
 You cannot tell by looking. A lab or an accredited inspector decides. What PSCAA does say is which materials to worry about. It names sheet vinyl flooring with a paper-like backing as an example of friable asbestos-containing material. Friable means it crumbles or turns to powder by hand pressure, so fibers can get into the air. It lists vinyl asbestos tile, mastic and caulk as materials that may be nonfriable, depending on their condition ([PSCAA FAQ, checked November 2026](https://pscleanair.gov/m/faq?cat=20)).
 
-That difference matters for your plan. A tile that stays intact is handled differently from a backing that tears into pieces during demolition. Start with the floor.
+That difference matters for your plan. A tile that stays intact is handled differently from a backing that tears into pieces during demolition. Start with the floor. If a leak is what forces the cut, read [what to do when a bathroom leaks](/blog/bathroom-water-damage-repair/) too.
 
 ## What notice do I file, and what does it cost?
 
