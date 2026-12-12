@@ -13,14 +13,14 @@
 - Years in business: ⬜ FILL
 - How work is done: Serhii is the general contractor and the client's single point of contact; he measures every project himself and writes every price; the work is performed by licensed subcontractor crews. Approved wording: "our crew" or "the licensed subcontractors we work with". Never "in-house".
 - What we do: bathroom remodeling (full bathroom remodels, tub to walk-in shower conversions, shower remodels), kitchen remodeling, tile installation (floors, showers, backsplashes). Service pages: /bathroom-remodeling, /tub-to-walk-in-shower, /shower-remodeling, /kitchen-renovations, /tile-flooring.
-- What we do not do: ⬜ FILL (for example additions, structural work, roofing)
+- What we do not do (owner, 2026-12-11): additions, moving load-bearing walls, roofing.
 
 ## License, bond, insurance (verified facts only)
 - Trust line (owner decision 2026-11-03, brief 2026-12-08): "Licensed & Bonded · WA L&I TRUESRL759QK". Never write "bonded and insured", "licensed, bonded and insured" or "insured" (RCW 18.27.100(4)). Registration active, general contractor, valid through 2027-11-12 (L&I verify page, checked 2026-12-08).
 - Bond: ⬜ FILL amount and surety (write our actual bond here only if confirmed by the bond document)
-- Liability insurance: ⬜ FILL carrier and limits (write only what the certificate says)
+- Liability insurance (L&I verify page, checked 2026-12-08; owner approved publishing 2026-12-11): $1,000,000 general liability policy, Contractors Bonding & Insurance Company, active 2026-08-25 to 2027-08-25. Allowed wording: "$1,000,000 general liability policy" or "$1M general liability", with the L&I link. Still never "bonded and insured" or "insured".
 - Disclosure statement: we provide the Washington contractor disclosure statement (RCW 18.27.114) before work on residential projects of $1,000 or more.
-- Certifications we hold: ⬜ FILL (RRP lead-safe firm certification: yes/no; if no, articles must not imply it)
+- Certifications we hold: ⬜ FILL (RRP lead-safe firm certification: owner did not know on 2026-12-11; until confirmed, articles must not imply it)
 - Certifications our subcontractors hold: ⬜ FILL (electrical contractor license, plumbing contractor registration, AHERA asbestos inspector relationship, etc.)
 
 ## Service area and cities with completed projects
@@ -32,13 +32,16 @@
 - Bathroom, keep-the-footprint refresh: ⬜ FILL what is included
 - Bathroom, full remodel in the same footprint: ⬜ FILL
 - Bathroom, layout change (moving plumbing): ⬜ FILL
-- Tub-to-shower conversion: ⬜ FILL
-- Walk-in or curbless shower: ⬜ FILL
+- Tub-to-shower conversion: the old tub out, a tiled walk-in shower with a waterproof membrane in its place (service page /tub-to-walk-in-shower).
+- Walk-in or curbless shower (owner, 2026-12-11): we build curbless showers where the floor structure allows; Serhii checks the floor at the visit.
+- Grab bars (owner, 2026-12-11): installed only as part of a bathroom remodel (blocking in the walls, then the bars); not as a separate small job.
 - Kitchen: ⬜ FILL (only if we have a completed kitchen project)
 
 ## Published price ranges (only ranges approved for publication; final price after an in-home visit)
 - Format of every line: "<scope>: $<low>–$<high>, excludes Washington sales tax, approved on YYYY-MM-DD, basis: written subcontractor quote dated YYYY-MM-DD"
 - Full bathroom remodel: $16,000–$28,500, excludes Washington sales tax, approved on 2026-10-23 (owner decision, 05_STRATEGY §7; was $17,000–$28,500). Scope: a full remodel inside the existing walls. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range; final price after the free in-home visit. Partial updates are priced separately and have no published range.
+- Shower-only remodel or tub-to-shower conversion, rest of the bathroom kept: $9,000–$14,000, excludes Washington sales tax, approved on 2026-12-11 (owner decision in chat). Written on the site as "$9,000–$14,000 + tax". Final price after the free in-home visit.
+- Price wording on the site (owner, 2026-12-11): "+ tax" after a range (for example "$16,000–$28,500 + tax").
 - ⬜ FILL (no further line here = no other price in any article; the article then cites only public benchmarks with their source)
 - Sales tax rule (always stated): Washington retail sales tax is added as a separate line at the rate of the project address; the agent cites dor.wa.gov and the quarter for every rate it prints.
 
@@ -61,7 +64,7 @@
 
 ## Materials and brands we actually use
 - Tile: ⬜ FILL
-- Waterproofing: ⬜ FILL
+- Waterproofing: ⬜ FILL (owner did not know the brand on 2026-12-11; do not name one)
 - Fixtures: ⬜ FILL (the site shows a Kohler logo; write "Kohler" here only if we actually install it)
 - Fans: ⬜ FILL
 

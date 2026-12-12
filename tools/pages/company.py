@@ -2,7 +2,7 @@
 import json
 from sitekit import (page, phero, sec, head, checks, incl, steps, faq_html, faq_ld, gallery, book, reasons_section, owner_section,
                      reviews_section, related, guides, picture, preload_img, rating_chips, cta_pair, crumbs_html, service_poly,
-                     HERO_SIZES, PRICE_RANGE, TIMELINE, CITIES, PHONE, PHONE_T, PHONE_FULL, EMAIL, HOURS, LNI, LNI_URL, TRUST_LINE,
+                     HERO_SIZES, PRICE_RANGE, SHOWER_RANGE, TIMELINE, CITIES, PHONE, PHONE_T, PHONE_FULL, EMAIL, HOURS, LNI, LNI_URL, TRUST_LINE,
                      RATINGS, RATINGS_CHECKED, GOOGLE, GOOGLE_REVIEW, THUMBTACK, SITE, BIZ_ID, esc)
 
 ALL_TILES = ["Full bathroom remodel", "Tub to walk-in shower", "Shower remodel", "Kitchen or tile"]
@@ -121,6 +121,7 @@ def about():
   </div>
   <div class="facts">
     <div class="fact"><b>Licensed &amp; Bonded</b><span>WA L&amp;I registration {LNI}</span></div>
+    <div class="fact"><b>$1M general liability</b><span>Policy shown on our L&amp;I record</span></div>
     <div class="fact"><b>Owner measures</b><span>Every project, every price</span></div>
     <div class="fact"><b>Within 5 hours</b><span>Itemized written price after the visit</span></div>
     <div class="fact"><b>1-year</b><span>Written workmanship warranty, plus manufacturer warranties</span></div>
@@ -186,9 +187,17 @@ P = [
     ("ba01.jpg", "Before and after: tub replaced with a tiled walk-in shower", "Tub to walk-in shower", "shower"),
     ("b13.jpg", "Dark wood vanity with a quartz top and lit mirror", "Full bathroom remodel", "bath"),
     ("b17.jpg", "Walk-in shower with marble-look tile and lit niche", "Walk-in shower", "shower"),
-    ("b10.jpg", "Double vanity with a large lit mirror", "Full bathroom remodel", "bath"),
     ("b06.jpg", "Wood vanity, round mirror and marble-look floor", "Full bathroom remodel", "bath"),
     ("ba02.jpg", "Before and after: shower rebuilt with blue tile", "Shower rebuilt", "shower"),
+    ("g04.jpg", "Walk-in shower with frameless glass, a lit niche and lit open shelves", "Walk-in shower", "shower"),
+    ("g07.jpg", "Bathroom with a navy vanity, a glass shower and gray floor tile", "Full bathroom remodel", "bath"),
+    ("g09.jpg", "Soaking tub with a tiled deck and step in stone-look tile", "Tub and tile", "bath"),
+    ("g10.jpg", "Walk-in shower with green picket wall tile and brushed gold fixtures", "Walk-in shower", "shower"),
+    ("g12.jpg", "Corner glass shower with gray plank tile and a mosaic floor", "Walk-in shower", "shower"),
+    ("g13.jpg", "Shower bench and niche in marble-look porcelain", "Shower bench", "shower"),
+    ("g14.jpg", "Glass shower beside a tiled tub deck", "Shower and tub", "bath"),
+    ("g15.jpg", "Glass shower with white subway tile, a pebble floor and a hand shower", "Walk-in shower", "shower"),
+    ("g21.jpg", "Walk-in shower with a half wall and a blue hexagon floor", "Walk-in shower", "shower"),
     ("b19.jpg", "Green subway tile tub surround", "Tub and tile", "bath"),
     ("b15.jpg", "Hexagon mosaic laundry room floor", "Tile floor", "tile"),
     ("b23.jpg", "Walk-in shower with sliding glass door", "Walk-in shower", "shower"),
@@ -215,6 +224,16 @@ P = [
     ("o02.jpg", "Patterned tile fireplace surround", "Tile work", "tile"),
     ("k13.jpg", "White cabinets with tile backsplash", "Kitchen remodel", "kitchen"),
     ("k14.jpg", "White cabinets with gray tile backsplash", "Kitchen remodel", "kitchen"),
+    ("g01.jpg", "Tub deck and step being tiled, before grout", "Tub deck tiling", "bath"),
+    ("g02.jpg", "Waterproofing membrane and board on a shower floor and walls before tile", "Waterproofing before tile", "shower"),
+    ("g03.jpg", "Low shower curb with a white cap and a hexagon mosaic floor", "Shower curb and floor", "shower"),
+    ("g05.jpg", "Black hexagon mosaic shower floor with a low curb, before the glass goes in", "Shower floor", "shower"),
+    ("g06.jpg", "Shower niche with hexagon mosaic in a gray plank tile wall", "Shower niche", "tile"),
+    ("g11.jpg", "Two-shelf shower niche in large blue-gray tile", "Shower niche", "tile"),
+    ("g16.jpg", "Two-shelf niche in white textured wall tile", "Shower niche", "tile"),
+    ("g17.jpg", "Long shower niche in gray plank tile", "Shower niche", "tile"),
+    ("g22.jpg", "Shower niche with square mosaic in travertine-look tile", "Shower niche", "tile"),
+    ("g23.jpg", "Tall niche with patterned tile in a beige shower wall", "Shower niche", "tile"),
 ]
 
 
@@ -240,7 +259,8 @@ def portfolio():
 # ---------------------------------------------------------------- /faq
 FAQ_GROUPS = [
     ("Price", [
-        ("How much does a bathroom remodel cost?", f"A full bathroom remodel with us usually costs {PRICE_RANGE} plus WA sales tax. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range. Partial updates are priced separately. <a href=\"/bathroom-remodel-cost-seattle\">Cost guide</a>."),
+        ("How much does a bathroom remodel cost?", f"A full bathroom remodel with us usually costs {PRICE_RANGE} + tax. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range. Partial updates are priced separately. <a href=\"/bathroom-remodel-cost-seattle\">Cost guide</a>."),
+        ("How much does a shower or tub to shower project cost?", f"A shower-only remodel or a tub to shower conversion, with the rest of the bathroom kept, usually costs {SHOWER_RANGE} + tax. Your final price comes after the free visit."),
         ("Is the estimate free?", "Yes. The visit and the itemized written price are free, and you do not have to decide at the visit."),
         ("When do I get the price?", "Within 5 hours after the visit, in writing, with every part of the job on its own line and sales tax shown separately."),
         ("Can the price change?", "Only for two reasons: an upgrade you choose, or hidden damage we find. Each change comes in writing and needs your OK before the work."),
@@ -261,9 +281,11 @@ FAQ_GROUPS = [
     ]),
     ("Our company", [
         ("Are you licensed?", f"Yes. TrueSquare Remodel LLC is Licensed &amp; Bonded, WA L&amp;I registration {LNI}. <a href=\"{LNI_URL}\" target=\"_blank\" rel=\"noopener\">Check it on the L&amp;I website</a>."),
+        ("Do you carry liability insurance?", f"Yes. TrueSquare Remodel LLC has a $1,000,000 general liability policy, shown on our <a href=\"{LNI_URL}\" target=\"_blank\" rel=\"noopener\">L&amp;I record</a>."),
         ("What warranty do you give?", "A 1-year written workmanship warranty on our work, plus the manufacturer warranties on fixtures and materials."),
         ("Where do you work?", f"Seattle, {', '.join(CITIES[1:-1])} and {CITIES[-1]}. <a href=\"/service-area\">Service area</a>."),
         ("Do you do kitchens?", "Yes, and tile work too. About 95% of our work is bathrooms."),
+        ("What work do you not take on?", "Additions, moving load-bearing walls and roofing. We focus on bathrooms, plus kitchens and tile."),
         ("What languages do you speak?", "English, Russian and Ukrainian."),
     ]),
 ]

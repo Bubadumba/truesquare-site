@@ -1,7 +1,7 @@
 """Cost guide. Main keyword: bathroom remodel cost (Seattle). Our range from 05_STRATEGY §7 + public benchmarks with sources.
 The frozen ad landing /bathroom-remodel-cost is a different URL (noindex) and is not touched."""
 from sitekit import (page, phero, sec, head, incl, checks, faq_html, faq_ld, book, price_card, related, guides, svc_ld,
-                     preload_img, HERO_SIZES, PRICE_RANGE, TIMELINE, CITIES, PHONE_FULL)
+                     preload_img, HERO_SIZES, PRICE_RANGE, SHOWER_RANGE, TIMELINE, CITIES, PHONE_FULL)
 
 TAX_URL = "https://dor.wa.gov/sites/default/files/2026-08/Q426_LSU-flyer-by-county.pdf"
 DOR_CC = "https://dor.wa.gov/education/industry-guides/construction/custom-construction"
@@ -20,17 +20,17 @@ TAX = [("Seattle", "10.55%", "10.66%"), ("Bellevue", "10.30%", "10.41%"), ("Kirk
 def pages():
     trail = [("Home", "/"), ("Cost Guide", "/bathroom-remodel-cost-seattle")]
     faqs = [
-        ("How much does a bathroom remodel cost in Seattle?", f"With us, a full bathroom remodel usually costs {PRICE_RANGE} plus WA sales tax. Published Seattle benchmarks run higher: Cost vs Value 2025 lists a midrange bath remodel at $36,146. Your exact price comes in writing after a free visit."),
+        ("How much does a bathroom remodel cost in Seattle?", f"With us, a full bathroom remodel usually costs {PRICE_RANGE} + tax. Published Seattle benchmarks run higher: Cost vs Value 2025 lists a midrange bath remodel at $36,146. Your exact price comes in writing after a free visit."),
         ("Is sales tax included in your range?", "No. Washington sales tax applies to the full contract price, labor and materials, at the rate of your address. It is a separate line on your written price. In Seattle the rate is 10.55% through December 31, 2026 and 10.66% from January 1, 2027."),
         ("Why does a small bathroom still cost five figures?", "Demolition, plumbing, waterproofing, permits, inspections and cleanup cost about the same in a small room and a medium one. Tile and labor hours shrink with the room; the rest does not."),
         ("Do you charge for the estimate?", "No. The visit and the itemized written price are free, and there is no decision needed at the visit."),
         ("Can the price change after we sign?", "Only for two reasons: an upgrade you choose, or hidden damage we find. In both cases you get photos where relevant and a written price, and nothing moves forward without your written OK."),
-        ("Do you offer partial updates?", "Yes. A new vanity and floor, or only the shower, are priced separately from a full remodel and cost less."),
+        ("Do you offer partial updates?", f"Yes. A shower-only remodel or a tub to shower conversion usually costs {SHOWER_RANGE} + tax. A new vanity and floor is priced after the visit."),
         ("How do I pay?", "A deposit when you sign the contract, the next payment after the rough-in inspection passes, and the final payment after the walk-through together."),
     ]
     tax_rows = "".join(f"<tr><td>{c}</td><td>{r}</td><td><b>{n}</b></td></tr>" for c, r, n in TAX)
     body = phero(trail, "Bathroom remodel cost · Seattle 2026", 'Bathroom remodel cost in Seattle: <span class="grad-text">our range and the market.</span>',
-                 f"Short answer: a full bathroom remodel with TrueSquare usually costs {PRICE_RANGE} plus WA sales tax. Below is what that buys, what moves the number and how it compares with published Seattle figures.",
+                 f"Short answer: a full bathroom remodel with TrueSquare usually costs {PRICE_RANGE} + tax. Below is what that buys, what moves the number and how it compares with published Seattle figures.",
                  "/img/p/b16.jpg", "Remodeled bathroom with dark wood-look wall tile and a quartz vanity") + \
         sec(f"""<div class="split wide-l">
   <div class="prose">
@@ -39,9 +39,9 @@ def pages():
       <li><a href="#drivers">What moves the price</a></li><li><a href="#tax">Sales tax by city</a></li>
       <li><a href="#quote">How to read a quote</a></li><li><a href="#payments">Payments</a></li><li><a href="#faq">FAQ</a></li></ol></nav>
     {head("Our price range", "What a full remodel costs with us.")}
-    <p id="range">A full bathroom remodel with TrueSquare Remodel usually lands between <strong>{PRICE_RANGE}</strong>, plus Washington sales tax. Smaller bathrooms fall at the lower end. Larger or more complex projects may exceed the range. The final number comes after Serhii, the owner, measures the room at a free visit.</p>
+    <p id="range">A full bathroom remodel with TrueSquare Remodel usually lands between <strong>{PRICE_RANGE}</strong> + tax. Smaller bathrooms fall at the lower end. Larger or more complex projects may exceed the range. The final number comes after Serhii, the owner, measures the room at a free visit.</p>
     <p>"Full" means the room comes down to the studs or subfloor where needed and is rebuilt: demolition and haul-away, repairs we find, plumbing and electrical work with permits, a waterproof membrane in the wet areas, tile, a tub or a tiled shower, a vanity, toilet, fixtures, lighting and a fan.</p>
-    <p>Partial projects, such as only the shower, only a tub and surround, or a new vanity and floor, are priced separately and cost less. We do not publish separate ranges for them yet; the written price after the visit is the number to use.</p>
+    <p>A shower-only remodel or a tub to shower conversion that keeps the rest of the room usually costs <strong>{SHOWER_RANGE}</strong> + tax. Other partial projects, such as a new vanity and floor, are priced after the visit; the written price is the number to use.</p>
   </div>
   {price_card()}
 </div>""") + sec(f"""{head("Benchmarks", "Seattle bathroom remodel prices, with sources.", "Published numbers vary because the scope behind them varies. Read the scope column before comparing.")}
@@ -49,6 +49,7 @@ def pages():
     <thead><tr><th>Source</th><th>Scope</th><th>Price</th><th>Checked</th></tr></thead>
     <tbody>
       <tr><td><b>TrueSquare Remodel</b></td><td>Full bathroom remodel, tile shower or tub, fixtures, permits included; WA sales tax added</td><td><b>{PRICE_RANGE}</b></td><td>December 2026</td></tr>
+      <tr><td><b>TrueSquare Remodel</b></td><td>Shower-only remodel or tub to shower conversion, rest of the bathroom kept; WA sales tax added</td><td><b>{SHOWER_RANGE}</b></td><td>December 2026</td></tr>
       <tr><td><a href="{CVV}" target="_blank" rel="noopener">Cost vs Value 2025, Seattle</a></td><td>Midrange bathroom remodel, standard national project spec priced for Seattle</td><td>$36,146</td><td>December 2026</td></tr>
       <tr><td><a href="{CVV}" target="_blank" rel="noopener">Cost vs Value 2025, Seattle</a></td><td>Universal design bathroom (accessibility features)</td><td>$58,151</td><td>December 2026</td></tr>
       <tr><td><a href="{CVV}" target="_blank" rel="noopener">Cost vs Value 2025, Seattle</a></td><td>Upscale bathroom remodel</td><td>$107,451</td><td>December 2026</td></tr>
@@ -132,7 +133,7 @@ def pages():
                "dateModified": "2026-12-08", "mainEntityOfPage": {"@id": "https://truesquareremodel.com/bathroom-remodel-cost-seattle#webpage"},
                "image": ["https://truesquareremodel.com/img/p/b16.jpg"]}
     html = page("/bathroom-remodel-cost-seattle", "Bathroom Remodel Cost in Seattle (2026) | TrueSquare",
-                f"Bathroom remodel cost in Seattle for 2026: our full-remodel range of {PRICE_RANGE} plus tax, sourced benchmarks, sales tax by city, price drivers.",
+                f"Bathroom remodel cost in Seattle for 2026: our full-remodel range of {PRICE_RANGE} + tax, sourced benchmarks, sales tax by city, price drivers.",
                 body, ld_extra=[article, faq_ld(faqs)], crumbs=trail, page_id="cost-guide", og_image="/img/p/b16.jpg",
                 preload=preload_img("/img/p/b16.jpg", HERO_SIZES))
     return [("bathroom-remodel-cost-seattle.html", "/bathroom-remodel-cost-seattle", html)]
