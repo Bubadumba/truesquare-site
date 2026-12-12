@@ -2,7 +2,7 @@
 import json
 from sitekit import (page, phero, sec, head, checks, incl, steps, faq_html, faq_ld, gallery, book, reasons_section, owner_section,
                      reviews_section, related, guides, picture, preload_img, rating_chips, cta_pair, crumbs_html, service_poly,
-                     HERO_SIZES, PRICE_RANGE, TIMELINE, CITIES, PHONE, PHONE_T, PHONE_FULL, EMAIL, HOURS, LNI, LNI_URL, TRUST_LINE,
+                     HERO_SIZES, PRICE_RANGE, SHOWER_RANGE, TIMELINE, CITIES, PHONE, PHONE_T, PHONE_FULL, EMAIL, HOURS, LNI, LNI_URL, TRUST_LINE,
                      RATINGS, RATINGS_CHECKED, GOOGLE, GOOGLE_REVIEW, THUMBTACK, SITE, BIZ_ID, esc)
 
 ALL_TILES = ["Full bathroom remodel", "Tub to walk-in shower", "Shower remodel", "Kitchen or tile"]
@@ -121,6 +121,7 @@ def about():
   </div>
   <div class="facts">
     <div class="fact"><b>Licensed &amp; Bonded</b><span>WA L&amp;I registration {LNI}</span></div>
+    <div class="fact"><b>$1M general liability</b><span>Policy shown on our L&amp;I record</span></div>
     <div class="fact"><b>Owner measures</b><span>Every project, every price</span></div>
     <div class="fact"><b>Within 5 hours</b><span>Itemized written price after the visit</span></div>
     <div class="fact"><b>1-year</b><span>Written workmanship warranty, plus manufacturer warranties</span></div>
@@ -186,7 +187,6 @@ P = [
     ("ba01.jpg", "Before and after: tub replaced with a tiled walk-in shower", "Tub to walk-in shower", "shower"),
     ("b13.jpg", "Dark wood vanity with a quartz top and lit mirror", "Full bathroom remodel", "bath"),
     ("b17.jpg", "Walk-in shower with marble-look tile and lit niche", "Walk-in shower", "shower"),
-    ("b10.jpg", "Double vanity with a large lit mirror", "Full bathroom remodel", "bath"),
     ("b06.jpg", "Wood vanity, round mirror and marble-look floor", "Full bathroom remodel", "bath"),
     ("ba02.jpg", "Before and after: shower rebuilt with blue tile", "Shower rebuilt", "shower"),
     ("b19.jpg", "Green subway tile tub surround", "Tub and tile", "bath"),
@@ -240,7 +240,8 @@ def portfolio():
 # ---------------------------------------------------------------- /faq
 FAQ_GROUPS = [
     ("Price", [
-        ("How much does a bathroom remodel cost?", f"A full bathroom remodel with us usually costs {PRICE_RANGE} plus WA sales tax. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range. Partial updates are priced separately. <a href=\"/bathroom-remodel-cost-seattle\">Cost guide</a>."),
+        ("How much does a bathroom remodel cost?", f"A full bathroom remodel with us usually costs {PRICE_RANGE} + tax. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range. Partial updates are priced separately. <a href=\"/bathroom-remodel-cost-seattle\">Cost guide</a>."),
+        ("How much does a shower or tub to shower project cost?", f"A shower-only remodel or a tub to shower conversion, with the rest of the bathroom kept, usually costs {SHOWER_RANGE} + tax. Your final price comes after the free visit."),
         ("Is the estimate free?", "Yes. The visit and the itemized written price are free, and you do not have to decide at the visit."),
         ("When do I get the price?", "Within 5 hours after the visit, in writing, with every part of the job on its own line and sales tax shown separately."),
         ("Can the price change?", "Only for two reasons: an upgrade you choose, or hidden damage we find. Each change comes in writing and needs your OK before the work."),
@@ -261,9 +262,11 @@ FAQ_GROUPS = [
     ]),
     ("Our company", [
         ("Are you licensed?", f"Yes. TrueSquare Remodel LLC is Licensed &amp; Bonded, WA L&amp;I registration {LNI}. <a href=\"{LNI_URL}\" target=\"_blank\" rel=\"noopener\">Check it on the L&amp;I website</a>."),
+        ("Do you carry liability insurance?", f"Yes. TrueSquare Remodel LLC has a $1,000,000 general liability policy, shown on our <a href=\"{LNI_URL}\" target=\"_blank\" rel=\"noopener\">L&amp;I record</a>."),
         ("What warranty do you give?", "A 1-year written workmanship warranty on our work, plus the manufacturer warranties on fixtures and materials."),
         ("Where do you work?", f"Seattle, {', '.join(CITIES[1:-1])} and {CITIES[-1]}. <a href=\"/service-area\">Service area</a>."),
         ("Do you do kitchens?", "Yes, and tile work too. About 95% of our work is bathrooms."),
+        ("What work do you not take on?", "Additions, moving load-bearing walls and roofing. We focus on bathrooms, plus kitchens and tile."),
         ("What languages do you speak?", "English, Russian and Ukrainian."),
     ]),
 ]

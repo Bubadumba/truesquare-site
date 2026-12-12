@@ -111,9 +111,7 @@
   intent: cost-guide
   hub: bathroom
   angle: Angi Seattle benchmark $1,675–$8,900 (cited); plumbing permit triggers when drain/vent changes (Bellevue list, King County 'relocate or change'); 1950s 5x7 layouts; galvanized and cast-iron surprises.
-  owner_inputs:
-  - written subcontractor price range for a conversion (approved line in business-facts)
-  - photo of a tub demo
+  owner_inputs: []
   page_type: blog-plus-service-subpage
   priority: 2
   status: proposed
@@ -233,8 +231,7 @@
   intent: trust
   hub: trust
   angle: L&I verify tool, $30,000 general contractor bond, $200k/$50k insurance minimums, RCW 18.27.100 number-in-ads rule, RCW 18.27.114 disclosure statement; our own number as the worked example.
-  owner_inputs:
-  - confirmation of our bond and insurance status (no amounts beyond verified)
+  owner_inputs: []
   page_type: trust-page
   priority: 2
   status: proposed
@@ -800,8 +797,7 @@
   cluster: walk-in-shower
   money_page: /walk-in-shower
   hub: walk_in_shower
-  owner_inputs:
-  - approved price range for a walk-in shower (business-facts.md price lines)
+  owner_inputs: []
   page_type: blog
   priority: 2
   status: proposed
@@ -819,8 +815,7 @@
   cluster: shower
   money_page: /shower-remodeling
   hub: shower_remodeling
-  owner_inputs:
-  - approved shower-only price range (05 §11 open decision 4)
+  owner_inputs: []
   page_type: blog
   priority: 2
   status: proposed

@@ -1,7 +1,7 @@
 """Service money pages. One main keyword per page (research/STRATEGY.md §3)."""
 from sitekit import (page, phero, sec, head, checks, incl, steps, PROCESS_STEPS, faq_html, faq_ld, gallery, related, guides,
                      band, book, reasons_section, price_card, owner_section, svc_ld, picture, PHONE, PHONE_T, PHONE_FULL,
-                     TIMELINE, PRICE_RANGE, CITIES, cards, esc, HERO_SIZES, preload_img)
+                     TIMELINE, PRICE_RANGE, SHOWER_RANGE, CITIES, cards, esc, HERO_SIZES, preload_img)
 
 
 def svc_page(path, file, title, desc, crumb_name, kicker, h1, sub, img, img_alt, body, faqs, svc, default_tile="",
@@ -22,7 +22,7 @@ def steps_section(cls="alt", title="Four steps. One person to call.", lead=""):
 # ---------------------------------------------------------------- /seattle-bathroom-remodeling (main money page)
 def seattle():
     faqs = [
-        ("How much does a bathroom remodel cost in Seattle?", f"A full bathroom remodel with us usually runs {PRICE_RANGE} plus WA sales tax. Smaller bathrooms fall at the lower end. Larger or more complex rooms can go above it. Your exact number comes in writing within 5 hours after the free visit. <a href=\"/bathroom-remodel-cost-seattle\">See the full cost guide</a>."),
+        ("How much does a bathroom remodel cost in Seattle?", f"A full bathroom remodel with us usually runs {PRICE_RANGE} + tax. Smaller bathrooms fall at the lower end. Larger or more complex rooms can go above it. Your exact number comes in writing within 5 hours after the free visit. <a href=\"/bathroom-remodel-cost-seattle\">See the full cost guide</a>."),
         ("How long does a bathroom remodel take?", f"{TIMELINE}. Permits and special-order items can add time before work starts. You get the start date in writing, and Serhii tells you which days the bathroom is out of use."),
         ("Do I have to decide at the visit?", "No. Serhii measures, answers questions and leaves. Your itemized written price arrives within 5 hours. Take the time you need to compare it with other quotes."),
         ("Who does the work?", "Our crew of licensed subcontractors does the construction. Serhii, the owner, measures, writes the price and stays your one point of contact by phone and text until the final walk-through."),
@@ -42,7 +42,7 @@ def seattle():
         reasons_section() + sec(f"""<div class="split">
   <div class="prose">
     {head("Price", "What a Seattle bathroom remodel costs with us.")}
-    <p>We publish our range because a quote should not feel like a guess. A full bathroom remodel usually lands between {PRICE_RANGE}, plus WA sales tax at your address's rate. A small hall bath sits near the lower end. A larger primary bath with a tiled walk-in shower and a double vanity sits higher, and some projects go beyond the range.</p>
+    <p>We publish our range because a quote should not feel like a guess. A full bathroom remodel usually lands between {PRICE_RANGE}, + tax at your address's rate. A small hall bath sits near the lower end. A larger primary bath with a tiled walk-in shower and a double vanity sits higher, and some projects go beyond the range.</p>
     <p>What moves the number most: the size of the room, moving plumbing, the tile you choose and what we find behind the old walls. Your written price lists each part, so you see where the money goes.</p>
     <p><a class="tlink" href="/bathroom-remodel-cost-seattle">Read the Seattle bathroom remodel cost guide →</a></p>
   </div>
@@ -106,7 +106,7 @@ def full():
         sec(f"""<div class="split">
   <div class="prose">
     {head("Price", "Full remodel price range.")}
-    <p>A full bathroom remodel with us usually costs {PRICE_RANGE}, plus WA sales tax. A 5x8 hall bath sits at the lower end. A primary bath with a large tiled shower, a double vanity and new lighting sits higher. Moving the toilet or the drain, or rebuilding a rotted subfloor, adds cost.</p>
+    <p>A full bathroom remodel with us usually costs {PRICE_RANGE} + tax. A 5x8 hall bath sits at the lower end. A primary bath with a large tiled shower, a double vanity and new lighting sits higher. Moving the toilet or the drain, or rebuilding a rotted subfloor, adds cost.</p>
     <p>The written price is itemized: demolition, repairs, plumbing, electrical, waterproofing, tile, fixtures, permits and the sales tax line. If you compare quotes, compare the lines as well as the totals.</p>
     <p><a class="tlink" href="/bathroom-remodel-cost-seattle">See what moves the price →</a></p>
   </div>
@@ -131,7 +131,7 @@ def full():
     return svc_page("/bathroom-remodeling", "bathroom-remodeling.html", "Full Bathroom Remodel in Seattle | TrueSquare Remodel",
                     "Full bathroom remodel in Seattle: down to the studs, then rebuilt with new tile, shower or tub, vanity and fixtures. Itemized written price in 5 hours.",
                     "Full Bathroom Remodel", "Full bathroom remodel", 'Full bathroom remodel, <span class="grad-text">down to the studs.</span>',
-                    f"Everything out, then a new bathroom built the right way: waterproofing, tile, shower or tub, vanity and fixtures. Usually {PRICE_RANGE} plus WA sales tax.",
+                    f"Everything out, then a new bathroom built the right way: waterproofing, tile, shower or tub, vanity and fixtures. Usually {PRICE_RANGE} + tax.",
                     "/img/p/b14.jpg", "Remodeled bathroom with a vessel sink vanity and large-format wall tile", body, faqs, svc, "Full bathroom remodel",
                     page_id="bathroom-remodeling")
 
@@ -139,6 +139,7 @@ def full():
 # ---------------------------------------------------------------- /tub-to-walk-in-shower
 def tub():
     faqs = [
+        ("How much does a tub to shower conversion cost?", f"With us, a tub to shower conversion that keeps the rest of the bathroom usually costs {SHOWER_RANGE} + tax. Tile, glass, a bench or damage under the old tub move it within that range or above it. Your final price comes after the free visit."),
         ("How long does a tub to shower conversion take?", f"{TIMELINE}. A conversion in a room you otherwise keep is usually toward the shorter end. You get the start date in writing."),
         ("Can you keep the rest of my bathroom as it is?", "Yes. We can change only the tub area, or remodel the whole bathroom. The written scope shows exactly what is included."),
         ("What changes in the plumbing?", "The drain usually moves to the center or the end of the new shower floor, and the valve and shower head go to new heights. Plumbing work is done with a permit."),
@@ -151,7 +152,7 @@ def tub():
     {head("Why people switch", "No more stepping over the tub wall.")}
     <p>In many Seattle homes the original tub mostly holds shampoo bottles. Every morning you step over a 14 to 15 inch wall to take a shower. A tiled walk-in shower in the same spot is easier to step into, easier to clean and usually makes the room feel bigger.</p>
     <p>We take the tub out, check what is underneath and build a tiled shower in its place. You choose the tile, the niche, the fixtures and the glass. If a parent who is getting older uses the bathroom, we can add backing in the walls for grab bars while they are open.</p>
-    <p>Serhii measures the space and writes your price. Our crew does the work. If we find damage under the old tub, you get photos and a written price before anything extra is done.</p>
+    <p>A conversion that keeps the rest of the room usually costs {SHOWER_RANGE} + tax. Serhii measures the space and writes your price. Our crew does the work. If we find damage under the old tub, you get photos and a written price before anything extra is done.</p>
   </div>
   <div>{incl([("Old tub out", "Tub and old surround removed and hauled away."), ("Shower floor and waterproofing", "A sloped shower floor and a waterproof membrane on the floor and walls."),
                ("Drain and valve", "Moved and replaced as needed, with a permit."), ("Tile walls and floor", "Your choice of tile, with a niche for bottles."),
@@ -163,7 +164,7 @@ def tub():
         sec(f"""<div class="split">
   <div class="prose">
     {head("Your choices", "Decide these before the old tub comes out.")}
-    <p><strong>Curb height.</strong> Most conversions get a low curb. A curbless entry is sometimes possible, but it depends on the floor structure under the tub. Serhii checks it at the visit and tells you honestly.</p>
+    <p><strong>Curb height.</strong> Most conversions get a low curb. We also build curbless entries. Whether one fits depends on the floor structure under the tub, so Serhii checks it at the visit and tells you honestly.</p>
     <p><strong>Glass.</strong> A sliding door fits narrow alcoves. A hinged door needs swing room. A fixed panel with an open end is easy to clean and works in wider rooms.</p>
     <p><strong>Niche and bench.</strong> A niche between the studs keeps bottles off the floor. A small bench helps if someone prefers to sit.</p>
     <p><strong>Tile.</strong> Larger wall tile means fewer grout lines to clean. The floor needs smaller tile or a textured finish for grip and slope.</p>
@@ -191,6 +192,7 @@ def tub():
 # ---------------------------------------------------------------- /shower-remodeling
 def shower():
     faqs = [
+        ("How much does a shower remodel cost?", f"A shower-only remodel with us, with the rest of the bathroom kept, usually costs {SHOWER_RANGE} + tax. Tile size, glass, a bench or damage behind the old tile move it within that range or above it. Your final price comes after the free visit."),
         ("Can you remodel just the shower?", "Yes. We can rebuild only the shower, or the whole bathroom. Your written scope shows exactly what is included."),
         ("My shower leaks behind the tile. Can you fix that?", "We open it up, photograph what we find and give you a written price for the fix before we continue. A leak behind tile usually means the waterproofing failed, so the fix is a rebuild, not new grout."),
         ("Do you replace the shower valve?", "Yes, when your project needs it. Plumbing work is done with a permit. A new valve is a good idea when the walls are open anyway."),
@@ -203,7 +205,7 @@ def shower():
     {head("Shower remodel", "A new shower in the spot you already have.")}
     <p>A shower remodel keeps the shower where it is and replaces what wore out: the tile, the grout, the pan, the valve and the door. It is the right project when the rest of the bathroom is fine but the shower is dark, leaking or hard to keep clean.</p>
     <p>We take the old shower down to the framing, check what is behind it and rebuild it with a waterproof membrane, new tile and new fixtures. If we find damage, you get photos and a written price first.</p>
-    <p>Serhii measures the shower and writes an itemized price within 5 hours after the visit. Our crew does the work, and Serhii stays your one contact.</p>
+    <p>A shower-only project usually costs {SHOWER_RANGE} + tax. Serhii measures the shower and writes an itemized price within 5 hours after the visit. Our crew does the work, and Serhii stays your one contact.</p>
   </div>
   <div>{incl([("Old tile and pan out", "Down to the framing so we can see what is behind it."), ("Waterproof membrane", "Walls and floor sealed before any tile goes on."),
                ("New tile and niche", "Walls and floor in the tile you choose, with a niche."), ("Valve, head and trim", "Plumbing work done with a permit."),
@@ -241,7 +243,8 @@ def shower():
 def walkin():
     faqs = [
         ("What is a walk-in shower?", "A shower you step into without climbing over a tub wall. Most have a low curb and a glass door or a fixed panel. Some are curbless, with the floor sloping to a drain."),
-        ("Can you build a curbless shower?", "Sometimes. A curbless shower needs the shower floor to sit lower than the bathroom floor, which depends on the joists or the slab. Serhii checks this at the visit and tells you if it is practical in your home."),
+        ("Can you build a curbless shower?", "Yes, we build curbless showers. The shower floor has to sit lower than the bathroom floor, which depends on the joists or the slab. Serhii checks this at the visit and tells you what it takes in your home."),
+        ("How much does a walk-in shower cost?", f"A walk-in shower that replaces a tub or an old stall, with the rest of the bathroom kept, usually costs {SHOWER_RANGE} + tax. Inside a full bathroom remodel it is part of the {PRICE_RANGE} + tax range. Your final price comes after the free visit."),
         ("Do I need a door?", "Not always. An open walk-in shower needs enough length so water stays inside, usually with a fixed glass panel. In a short alcove a door keeps the floor dry."),
         ("Is a walk-in shower good for aging in place?", "Yes. A low or no curb, a bench, a hand shower and blocking for grab bars make it easier to use later. See <a href=\"/aging-in-place-bathroom\">safer bathroom for aging in place</a>."),
         ("How long does it take?", f"{TIMELINE}. You get the start date in writing."),
@@ -301,7 +304,7 @@ def walkin():
 # ---------------------------------------------------------------- /small-bathroom-remodel (new)
 def small():
     faqs = [
-        ("How much does a small bathroom remodel cost?", f"A full remodel of a small bathroom with us sits at the lower end of our {PRICE_RANGE} range, plus WA sales tax. A partial update costs less and is priced separately. Your exact number comes in writing after the free visit."),
+        ("How much does a small bathroom remodel cost?", f"A full remodel of a small bathroom with us sits at the lower end of our {PRICE_RANGE} range, + tax. A partial update costs less and is priced separately. Your exact number comes in writing after the free visit."),
         ("Can a small bathroom have a walk-in shower?", "Often, yes. Replacing a 60 inch tub with a shower of the same footprint is one of the most common small-bath changes. Clear glass and larger wall tile make the room look bigger."),
         ("Should I use large tile in a small bathroom?", "On walls, larger tile usually looks calmer because there are fewer grout lines. On a shower floor, smaller tile is better because it follows the slope and gives grip."),
         ("Is it only one bathroom in the house?", "Tell Serhii at the visit. With one bathroom, the schedule matters even more, so we plan the days the room is out of use and share them in writing."),
@@ -407,7 +410,7 @@ def bathtub():
 def aging():
     faqs = [
         ("What makes a bathroom safer for aging in place?", "An easy shower entry with a low or no curb, a bench, a hand shower, grab bars anchored into solid backing, a slip-resistant floor, good light and a comfort-height toilet."),
-        ("Do you install grab bars?", "We build solid blocking into the walls while they are open, and we install the bars as part of the remodel. Backing is the part that matters: a bar is only as strong as what is behind it."),
+        ("Do you install grab bars?", "Yes, as part of a bathroom remodel. We build solid blocking into the walls while they are open and install the bars on it. We do not install grab bars as a separate small job. Backing is the part that matters: a bar is only as strong as what is behind it."),
         ("Is this an ADA bathroom?", "No. ADA rules apply to public buildings, not to private homes. We use ADA measurements as a reference where they help, and we plan around the people who live in the house."),
         ("Can a parent stay in the house while you work?", "If there is a second bathroom, usually yes. If not, tell Serhii at the visit so the schedule plans for it."),
         ("Will it look like a hospital bathroom?", "It should not. Tile, glass and warm light look like any good bathroom. Bars come in finishes that match the fixtures."),
