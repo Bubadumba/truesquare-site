@@ -159,11 +159,27 @@ def about():
 
 
 # ---------------------------------------------------------------- /reviews
+# Verbatim excerpts from TrueSquare's Thumbtack profile, checked 2026-12-11; picked by the owner's instruction ("the best ones").
+TT_QUOTES = [
+    ("From the first visit, they were straightforward about price and schedule, answered questions quickly, and never tried to upsell anything we didn't need.", "Natalie P.", "November 2025"),
+    ("They suggested using a shower pan with tiles instead of a standard shower pan, and I'm so glad I agreed. &hellip; Everything was done carefully: straight lines on the tiles, smooth grout, and fixtures that were installed perfectly.", "Lauren M.", "November 2025"),
+    ("They showed up when they said they would, kept the rest of the house covered and clean, and walked us through each step before doing it.", "Melissa G.", "November 2025"),
+    ("Tile lines are razor straight, the finishes look premium, and they left the space spotless every day. They respected my budget, offered smart design suggestions, and handled the punch list immediately.", "Ethan B.", "November 2025"),
+]
+
+
+def tt_quotes():
+    t = RATINGS["thumbtack"]
+    cards = "".join(f'<blockquote class="quote"><p>"{q}"</p><cite>{n}, <a href="{t[2]}" target="_blank" rel="noopener">Thumbtack review</a>, {d}</cite></blockquote>' for q, n, d in TT_QUOTES)
+    return sec(f"""{head("From Thumbtack", "In their own words.", "Short excerpts, word for word. Tap through to read the full reviews.")}
+  <div class="split" style="align-items:stretch">{cards}</div>""")
+
+
 def reviews():
     trail = [("Home", "/"), ("Reviews", "/reviews")]
     body = phero(trail, "Reviews", 'Rated 5.0 on Google <span class="grad-text">and on Thumbtack.</span>',
                  f"Google {RATINGS['google'][0]} from {RATINGS['google'][1]} reviews and Thumbtack {RATINGS['thumbtack'][0]} from {RATINGS['thumbtack'][1]} reviews, as shown on those sites in {RATINGS_CHECKED}. The reviews live there; tap through to read them.",
-                 "/img/p/b18.jpg", "Small bathroom with a floating vanity and a vessel sink") + reviews_section("") + \
+                 "/img/p/b18.jpg", "Small bathroom with a floating vanity and a vessel sink") + reviews_section("") + tt_quotes() + \
         sec(f"""<div class="split" style="align-items:start">
   <div class="prose">
     {head("Themes", "What reviewers mention most.")}

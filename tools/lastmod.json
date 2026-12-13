@@ -1,7 +1,7 @@
 {
   "/": {
-    "sha256": "171ad3187d1c04d8c01b6479a7517f76c91e11d5edc5f96d8df6b7c90164903a",
-    "lastmod": "2026-12-11"
+    "sha256": "5af771593694981d227f486ba28fe63e7d83d750bc50e9445ab2330257cb4cfa",
+    "lastmod": "2026-12-12"
   },
   "/about": {
     "sha256": "2c939f146d6e7a545d213fba129b8bedbe354c06ec79c091b174cbc2dd71ef24",
@@ -52,8 +52,8 @@
     "lastmod": "2026-12-09"
   },
   "/reviews": {
-    "sha256": "7bfc7fa4992ca993fd3a2cbbf812277dc7e3b01861ca8a65450cce711df0e7b3",
-    "lastmod": "2026-12-09"
+    "sha256": "ab1d7e011de6894039930e27c2c4a165866fbf3d344772dd9bb8553684333dc2",
+    "lastmod": "2026-12-12"
   },
   "/seattle-bathroom-remodeling": {
     "sha256": "526b9978cc5340c548f1c9bda96d6bf85c2114415bbb8faf21a9c073283dadcf",
