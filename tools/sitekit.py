@@ -679,7 +679,7 @@ def owner_section(cls="alt"):
 
 def reviews_section(cls=""):
     g, t = RATINGS["google"], RATINGS["thumbtack"]
-    return f"""<section class="{cls}" id="reviews"><div class="wrap">
+    return f"""<section class="{cls}" id="ratings"><div class="wrap">
   {head("Rated by homeowners", "What customers say.", f"Ratings as shown on Google and Thumbtack in {RATINGS_CHECKED}. The reviews live on those sites; tap to read all of them.")}
   <div class="rvgrid">
     <a class="rvcard" href="{g[2]}" target="_blank" rel="noopener"><span class="kicker">Google</span>{stars()}<span class="big">{g[0]}</span><span class="m">{g[1]} reviews</span><span class="go">Read our Google reviews ↗</span></a>
