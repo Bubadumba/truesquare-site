@@ -2835,7 +2835,7 @@ Thin acrylic or fiberglass walls have the same problem. HUD says the panels alon
 
 Buy bars that state a load rating. Section 609.8 of the ADA Standards asks for 250 pounds of force, straight down or sideways, at any point (U.S. Access Board, checked December 2026 (https://www.access-board.gov/ada/chapter/ch06/)). That figure covers the bar, the fasteners, the mounting device and the wall behind them. That last part is why Step 2 comes first.
 
-A round bar is 1-1/4 to 2 inches across under section 609.2.1. It must not rotate in its fittings either (section 609.6). A towel bar is built for none of this. It holds towels.
+A round bar is 1-1/4 to 2 inches across under section 609.2.1, and section 609.6 says it must not rotate in its fittings. A towel bar is built for none of this. It holds towels.
 
 The screws go through the tile and into the wood. HUD's drawing shows a bar anchored through all the finish materials into solid blocking (HUD, chapter 6, checked December 2026 (https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). Each screw also passes through the shower's waterproofing, so ask your installer how every hole gets sealed.
 
