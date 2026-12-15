@@ -137,9 +137,7 @@
     "heroOk": false,
     "source": "photo",
     "altDefault": "Double vanity with a large mirror",
-    "usedIn": [
-      "bathroom-remodel-roi-seattle"
-    ]
+    "usedIn": []
   },
   {
     "id": "b15",
@@ -924,7 +922,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Bathroom with a navy vanity, a glass shower and gray floor tile",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-roi-seattle"
+    ]
   },
   {
     "id": "g09",
