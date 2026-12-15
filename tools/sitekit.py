@@ -34,7 +34,8 @@ TRUST_LINE = "Licensed &amp; Bonded · WA L&amp;I TRUESRL759QK"
 RATINGS = {"google": ("5.0", 12, GOOGLE), "thumbtack": ("5.0", 24, THUMBTACK)}
 RATINGS_CHECKED = "December 2026"
 PRICE_RANGE = "$16,000–$28,500"
-PRICE_NOTE = "plus WA sales tax. Smaller bathrooms fall at the lower end. Larger or more complex projects may exceed this range. Your final price comes after the free visit."
+SHOWER_RANGE = "$9,000–$14,000"  # shower-only remodel or tub-to-shower conversion, rest of the bathroom kept (owner decision 2026-12-11)
+PRICE_NOTE = "+ tax. Smaller bathrooms fall at the lower end. Larger or more complex projects may exceed this range. Your final price comes after the free visit."
 TIMELINE = "Typically 2–4 weeks of construction, depending on scope"
 HOURS = "Mon–Sat, 7:00 AM to 7:00 PM"
 # Service area (brief 2026-12-08): 12 cities, service areas only, never "cities with completed projects".
@@ -372,7 +373,7 @@ def biz_node(full=False):
             "email": EMAIL, "logo": SITE + "/img/logo-512.png", "image": [SITE + "/img/p/b13.jpg", SITE + "/img/p/b19.jpg", SITE + "/img/p/ba01.jpg"],
             "description": "Bathroom remodeling in Seattle and on the Eastside: full bathroom remodels, tub to walk-in shower conversions and shower remodels. "
                            "The owner measures every project and writes every price; licensed subcontractor crews do the work. WA L&I contractor registration TRUESRL759QK.",
-            "priceRange": "$16,000–$28,500 plus WA sales tax for a full bathroom remodel",
+            "priceRange": "$16,000–$28,500 + tax for a full bathroom remodel; $9,000–$14,000 + tax for a shower-only remodel or tub-to-shower conversion",
             "areaServed": area_served(),
             "founder": {"@type": "Person", "@id": SITE + "/about#person", "name": "Serhii Tomilov"},
             "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
@@ -678,7 +679,7 @@ def owner_section(cls="alt"):
 
 def reviews_section(cls=""):
     g, t = RATINGS["google"], RATINGS["thumbtack"]
-    return f"""<section class="{cls}" id="reviews"><div class="wrap">
+    return f"""<section class="{cls}" id="ratings"><div class="wrap">
   {head("Rated by homeowners", "What customers say.", f"Ratings as shown on Google and Thumbtack in {RATINGS_CHECKED}. The reviews live on those sites; tap to read all of them.")}
   <div class="rvgrid">
     <a class="rvcard" href="{g[2]}" target="_blank" rel="noopener"><span class="kicker">Google</span>{stars()}<span class="big">{g[0]}</span><span class="m">{g[1]} reviews</span><span class="go">Read our Google reviews ↗</span></a>

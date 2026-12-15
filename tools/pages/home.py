@@ -53,7 +53,7 @@ def pains():
 
 def faqs():
     return [
-        ("How much does a bathroom remodel cost in Seattle?", f"A full bathroom remodel with us usually costs {PRICE_RANGE} plus WA sales tax. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range. Your exact price comes in writing within 5 hours after the free visit. <a href=\"/bathroom-remodel-cost-seattle\">Read the cost guide</a>."),
+        ("How much does a bathroom remodel cost in Seattle?", f"A full bathroom remodel with us usually costs {PRICE_RANGE} + tax. Smaller bathrooms fall at the lower end; larger or more complex projects may exceed the range. Your exact price comes in writing within 5 hours after the free visit. <a href=\"/bathroom-remodel-cost-seattle\">Read the cost guide</a>."),
         ("How long does a bathroom remodel take?", f"{TIMELINE}. You get the start date in writing, and Serhii tells you which days the bathroom is out of use."),
         ("Who comes to measure?", "Serhii Tomilov, the owner. He measures every project himself and writes every price. There are no sales reps."),
         ("Who does the work?", "Our crew of licensed subcontractors. Serhii stays your one point of contact by phone and text from the first visit to the final walk-through."),
@@ -76,7 +76,7 @@ def pages():
         sec(f"""<div class="split">
   <div class="prose">
     {head("Price", "We publish our range.")}
-    <p>A full bathroom remodel with us usually costs {PRICE_RANGE}, plus WA sales tax at your address's rate. A small hall bath sits near the lower end. A primary bath with a large tiled shower and a double vanity sits higher, and some projects go beyond the range.</p>
+    <p>A full bathroom remodel with us usually costs {PRICE_RANGE}, + tax at your address's rate. A small hall bath sits near the lower end. A primary bath with a large tiled shower and a double vanity sits higher, and some projects go beyond the range.</p>
     <p>Partial projects, such as only the shower or only the vanity and floor, are priced separately. The visit and the written price are free.</p>
     <p><a class="tlink" href="/bathroom-remodel-cost-seattle">What moves the price: the Seattle cost guide →</a></p>
   </div>
