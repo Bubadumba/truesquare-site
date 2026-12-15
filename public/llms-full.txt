@@ -2781,9 +2781,9 @@ Solid wood, fastened to the studs and flush with their face. HUD's Fair Housing 
 
 HUD's drawings put the reinforced band in a shower from 32 inches up to at least 38 inches above the floor. The manual then recommends dropping the bottom edge to 30 inches. Its reason is simple: mount a bar at 33 inches over a band that starts at 32, and the mounting plates hang below the wood.
 
-How far should the band run? For a shower stall, the manual asks for the full width of the back wall and both side walls. That is the layout in the photo. For a wall-hung seat in a 36 by 36 inch stall, it adds backing across the seat wall from the floor up to at least 24 inches.
+How far should the band run? For a shower stall, the manual asks for the full width of the back wall and both side walls. The photo shows that band on the back wall and one side wall. For a wall-hung seat in a 36 by 36 inch stall, it adds backing across the seat wall from the floor up to at least 24 inches.
 
-Our recommendation for a house goes one step past the minimum. Block a band from 30 to 38 inches on every framed wall of the shower. Add a tall strip at the entry for a vertical bar, and back the seat wall. The studs are bare anyway. HUD suggests heavy plywood over a larger area, even the whole wall, for the same reason: a bar can go anywhere later.
+In a house, it pays to go one step past the minimum. Block a band from 30 to 38 inches on every framed wall of the shower. Add a tall strip at the entry for a vertical bar, and back the seat wall. The studs are bare anyway. HUD suggests heavy plywood over a larger area, even the whole wall, for the same reason: a bar can go anywhere later.
 
 Then take a picture. HUD warns that a small reinforced area is hard to find inside a finished wall, and it recommends leaving written directions in the home. A photo of each open wall with a tape measure in the frame does the same job. We send daily progress photos on request, so ask for that one.
 
@@ -2795,7 +2795,7 @@ HUD's older manual reads the same 33 to 36 inches to the centerline of the bar. 
 
 Now fit it to the person. Have them stand where they will shower, arm relaxed, and hold a broom handle flat against the wall. Mark the height that feels steady.
 
-If the mark falls between 33 and 36 inches, good. If it falls outside, the person outranks the standard in a private home. Our rule for a shower with a curb: measure from the floor the person stands on while holding that bar.
+If the mark falls between 33 and 36 inches, good. If it falls outside, the person outranks the standard in a private home. In a shower with a curb, measure from the floor the person stands on while holding that bar.
 
 ## Step 4. Grab bar placement in a walk-in shower by layout
 
@@ -2809,11 +2809,11 @@ The ADA Standards describe shower types, and two of them look like showers peopl
 
 Every row comes from section 608.3 of the ADA Standards (U.S. Access Board, checked December 2026 (https://www.access-board.gov/ada/chapter/ch06/)). The control wall is the one with the valve.
 
-At home we would not copy a public shower bar for bar. In a long alcove, the bar that does the most work is a long horizontal one on the back wall. It is beside you the whole time you stand. Second: a short bar on the valve wall, so one hand has a hold while the other sets the water.
+At home there is no need to copy a public shower bar for bar. In a long alcove, the bar that does the most work is a long horizontal one on the back wall. It is beside you the whole time you stand. Second: a short bar on the valve wall, so one hand has a hold while the other sets the water.
 
 The entry is where the two standards split. The ADA Standards do not require a vertical bar at a shower. ICC A117.1 is the standard the International Building Code points to. It asks for one at least 18 inches long at transfer showers (Access Board guide, chapter 6, checked December 2026 (https://www.access-board.gov/ada/guides/chapter-6-bathing-rooms/)).
 
-We side with the vertical bar. The Access Board's own guide says vertical bars help when stepping into a tub or shower, and a curb on a wet foot is that moment. In a shower with no curb it matters less; our guide to a curbless shower in an older house (/blog/curbless-shower-older-home/) covers what that floor takes.
+The vertical bar is worth adding. The Access Board's own guide says vertical bars help when stepping into a tub or shower, and a curb on a wet foot is that moment. In a shower with no curb it matters less; our guide to a curbless shower in an older house (/blog/curbless-shower-older-home/) covers what that floor takes.
 
 ## Step 5. What gets in the way: bench, valve, niche and glass?
 
@@ -2854,7 +2854,7 @@ Each of these is easy to fix on paper and hard to fix once the tile is on. The n
 
 Early. If a remodel is already planned, bring up grab bars at the first visit, even if nobody needs one yet.
 
-At the free in-home visit, Serhii measures the bathroom himself and looks at the floor. We build curbless showers where the floor structure allows. Within 5 hours after the visit you get a written scope of work and an itemized written price. No decision is needed at the visit, and our process page (/our-process) explains the steps that follow.
+At the free in-home visit, Serhii measures the bathroom himself and looks at the floor. We build curbless showers where the floor structure allows. You get a written scope of work, and an itemized written price within 5 hours after the visit. No decision is needed at the visit, and our process page (/our-process) explains the steps that follow.
 
 If you are still deciding whether the tub should go at all, read walk-in shower or tub (/blog/walk-in-shower-vs-tub/) first. To talk it through, call +1 206-222-2328.
 

@@ -72,10 +72,10 @@ Edition note: the HUD manual is the 1998 revision, written for covered multifami
 | Slot | Photo id | Real or generated | Candidates | Tokens (script output) |
 |---|---|---|---|---|
 | hero (3:2): a walk-in shower with a horizontal bar on the back wall and a vertical bar at the entry | ai-grab-bar-placement-walk-in-shower-hero | generated (no real photo in photos.json shows a grab bar) | 3, kept candidate 3 | input 1,491, output 4,116, total 5,607 |
-| body, Step 2: blocking between the studs of an open shower wall | ai-grab-bar-placement-walk-in-shower-blocking | generated (the only real "during" photo of a wall, g02, shows membrane and printed brand names, no blocking) | 3, kept candidate 2 | input 1,356, output 4,116, total 5,472 |
+| body, Step 2: blocking between the studs of an open shower wall | ai-grab-bar-placement-walk-in-shower-blocking | generated (the only real "during" photo of a wall, g02, shows membrane and printed brand names, no blocking) | 6 in two rounds; round 1 rejected by the fact check (a capped pipe with a trim ring coming out of the wall, screws in the block faces); prompt rewritten once, round 2 candidate 3 kept | round 1: 5,472; round 2: input 1,638, output 4,116, total 5,754 |
 | body, Step 5: a shower bench, for the "no bar above the seat" rule | g13 | real (first use) | n/a | n/a |
 Images: 3 (default 2). Reason for the one image above the default: the bench photo g13 shows the variant Step 5 discusses (a shower with a seat, where no bar goes above the seat), which the hero does not show.
-API images generated: 6 of 12 allowed. Total tokens 11,079. Rejected hero candidates 1 and 2: the left flange of the horizontal bar sits on the edge of the glass panel (1), back wall joints less regular (2). Rejected blocking candidates 1 and 3: side wall blocks read as shelves standing proud of the studs.
+API images generated: 9 of 12 allowed. Total tokens 16,833 (hero 5,607, blocking 5,472 + 5,754). Rejected hero candidates 1 and 2: the left flange of the horizontal bar sits on the edge of the glass panel (1), back wall joints less regular (2). Blocking round 2, rejected candidates 1 and 2: side wall blocks read as shelves standing proud of the studs. Kept candidate 3: even studs, blocks between the studs, no pipes, no fasteners in the block faces.
 
 ## Owner facts
 - Services and scope tiers: "Grab bars (owner, 2026-12-11): installed only as part of a bathroom remodel (blocking in the walls, then the bars); not as a separate small job."
