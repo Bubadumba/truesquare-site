@@ -1212,30 +1212,5 @@
     "usedIn": [
       "grab-bar-placement-walk-in-shower"
     ]
-  },
-  {
-    "id": "ai-grab-bar-placement-walk-in-shower-blocking",
-    "file": "/img/blog/ai/grab-bar-placement-walk-in-shower-blocking.webp",
-    "shows": "Open stud walls of a shower alcove with a level band of solid wood blocking fitted between the studs on the back wall and one side wall; no plumbing in view",
-    "room": "shower",
-    "city": null,
-    "materials": [],
-    "stage": "detail",
-    "pairWith": null,
-    "orientation": "landscape",
-    "width": 1536,
-    "height": 1024,
-    "date": "2026-12-15",
-    "clientConsent": true,
-    "heroOk": false,
-    "source": "ai",
-    "altDefault": "Solid wood blocking for grab bars fitted between the studs of an open shower wall",
-    "prompt": "Scene: a shower alcove stripped to the framing during a bathroom remodel in a 1950s wood-framed house. Two walls meet in a corner: the long back wall and one side wall. Bare 2x4 wood studs, all the same width, stand evenly 16 inches apart on a plywood subfloor. No drywall, no backer board, no tile and no insulation on these walls yet. Behind the studs is the plain gray paper back of the next room's drywall. Gray overcast daylight comes from a window that is out of frame.\n\nSubject: one continuous band of solid wood blocking for grab bars, in the center third of the frame. Short pieces of 2x10 lumber are fitted flat between the studs, one piece in every stud bay, their faces flush with the front edges of the studs, so they form one level horizontal band about 9 inches tall. The bottom of the band is about 30 inches above the subfloor. The band runs the full width of the back wall and continues at the same height along the side wall to the corner.\n\nDetails: the blocking is clean new lumber, slightly lighter in color than the older, darker studs. Each block is fastened to the studs at its two ends, with screws driven at an angle through the ends of the block into the studs. The front faces of the blocks are clean wood with no screw heads and no fasteners in them. Old studs show a few empty nail holes. The plywood subfloor is swept clean. There is no plumbing anywhere in the picture: no pipes, no copper, no stub-outs, no valve, no drain. No tools, no ladder, no buckets, no debris.\n\nHow it was captured: real photograph, shot on an iPhone, flat overcast daylight from a window, eye level, candid, no retouching, slight natural lens distortion, realistic grout and caulk lines. Landscape, camera level and square to the back wall, straight vertical studs, the whole blocking band inside the frame.\n\nConstraints: one subject and one idea. No people, no faces, no hands, no pets, no text, no letters, no numbers, no logos, no brand names, no watermarks, no lumber grade stamps or printed marks on the wood, no pencil marks that look like writing, no street or house exterior, no split image. The earlier attempt showed a capped pipe coming out of the wall and screws in the block faces: both are forbidden here. The blocks must sit between the studs, never in front of them. The wood must look like real framing lumber with grain and knots, not plastic and not a 3D render.",
-    "model": "gpt-image-2.5-flare",
-    "generatedOn": "2026-12-15",
-    "iptcWritten": true,
-    "usedIn": [
-      "grab-bar-placement-walk-in-shower"
-    ]
   }
 ]

@@ -57,9 +57,7 @@ Solid wood, fastened to the studs and flush with their face. HUD's Fair Housing 
 
 HUD's drawings put the reinforced band in a shower from 32 inches up to at least 38 inches above the floor. The manual then recommends dropping the bottom edge to 30 inches. Its reason is simple: mount a bar at 33 inches over a band that starts at 32, and the mounting plates hang below the wood.
 
-{{photo id="ai-grab-bar-placement-walk-in-shower-blocking" caption="Solid wood blocking fitted between the studs of a shower alcove, at one height on the back wall and a side wall." alt="Open stud walls of a shower alcove with a level band of solid wood blocking between the studs" size="full"}}
-
-How far should the band run? For a shower stall, the manual asks for the full width of the back wall and both side walls. The photo shows that band on the back wall and one side wall. For a wall-hung seat in a 36 by 36 inch stall, it adds backing across the seat wall from the floor up to at least 24 inches.
+How far should the band run? For a shower stall, the manual asks for the full width of the back wall and both side walls. For a wall-hung seat in a 36 by 36 inch stall, it adds backing across the seat wall from the floor up to at least 24 inches.
 
 In a house, it pays to go one step past the minimum. Block a band from 30 to 38 inches on every framed wall of the shower. Add a tall strip at the entry for a vertical bar, and back the seat wall. The studs are bare anyway. HUD suggests heavy plywood over a larger area, even the whole wall, for the same reason: a bar can go anywhere later.
 
@@ -69,7 +67,7 @@ Then take a picture. HUD warns that a small reinforced area is hard to find insi
 
 Between 33 and 36 inches above the finished floor, measured to the top of the part you grip. That is section 609.4 of the ADA Standards, and it calls for a horizontal bar ([U.S. Access Board, checked December 2026](https://www.access-board.gov/ada/chapter/ch06/)). Section 608.3 adds that when a shower has more than one horizontal bar, they sit at the same height.
 
-HUD's older manual reads the same 33 to 36 inches to the centerline of the bar. Section 609.2.1 allows a round bar 1-1/4 to 2 inches thick, so the two readings differ by an inch at most. Both land inside the band from Step 2.
+HUD's older manual reads the same 33 to 36 inches to the centerline of the bar ([HUD, chapter 6, checked December 2026](https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). Section 609.2.1 allows a round bar 1-1/4 to 2 inches thick, so the two readings differ by an inch at most. Both land inside the band from Step 2.
 
 Now fit it to the person. Have them stand where they will shower, arm relaxed, and hold a broom handle flat against the wall. Mark the height that feels steady.
 
@@ -107,7 +105,7 @@ A bench changes the wall behind it. The Standards set the top of a shower seat 1
 
 {{photo id="g13" caption="A tiled bench and niche in a shower. With a bench like this, the bar goes on the wall beside or across from the seat, never over it." alt="Tiled shower bench and niche in marble-look porcelain with a hexagon mosaic floor" size="half"}}
 
-Glass cannot carry a bar. HUD's manual reinforces only walls of solid construction, meaning studs or masonry, and leaves glass walls alone ([HUD, chapter 6, checked December 2026](https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). The Access Board's guide allows a bar on a half wall or wing wall if it is properly secured. It wants enough wall above the bar to keep an arm from slipping off. Tell your contractor early, so the half wall is framed for the load.
+Plan the bars on framed walls, not on the glass. HUD's manual reinforces only walls of solid construction, meaning studs or masonry, and leaves glass walls alone ([HUD, chapter 6, checked December 2026](https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). The Access Board's guide allows a bar on a half wall or wing wall if it is properly secured. It wants enough wall above the bar to keep an arm from slipping off. Tell your contractor early, so the half wall is framed for the load.
 
 Thin acrylic or fiberglass walls have the same problem. HUD says the panels alone are too thin to hold a grab bar, and blocking has to fill the gap between panel and studs. For how the two wall types differ, see [tile or an acrylic liner](/blog/tile-shower-vs-acrylic-liner/).
 
@@ -115,9 +113,9 @@ Thin acrylic or fiberglass walls have the same problem. HUD says the panels alon
 
 Buy bars that state a load rating. Section 609.8 of the ADA Standards asks for 250 pounds of force, straight down or sideways, at any point ([U.S. Access Board, checked December 2026](https://www.access-board.gov/ada/chapter/ch06/)). That figure covers the bar, the fasteners, the mounting device and the wall behind them. That last part is why Step 2 comes first.
 
-A round bar is 1-1/4 to 2 inches across under section 609.2.1, and it must not rotate in its fittings. A towel bar is built for none of this. It holds towels.
+A round bar is 1-1/4 to 2 inches across under section 609.2.1. It must not rotate in its fittings either (section 609.6). A towel bar is built for none of this. It holds towels.
 
-The screws go through the tile and into the wood. HUD's drawing shows a bar anchored through all the finish materials into solid blocking. Each screw also passes through the shower's waterproofing, so ask your installer how every hole gets sealed.
+The screws go through the tile and into the wood. HUD's drawing shows a bar anchored through all the finish materials into solid blocking ([HUD, chapter 6, checked December 2026](https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). Each screw also passes through the shower's waterproofing, so ask your installer how every hole gets sealed.
 
 ## Mistakes to avoid with shower grab bars
 
@@ -152,5 +150,5 @@ If you are still deciding whether the tub should go at all, read [walk-in shower
 - q: Does a walk-in shower with grab bars need a seat too?
   a: Not at home; the ADA Standards do not cover a private house. If you want a bench, the ADA Standards set the seat top 17 to 19 inches above the bathroom floor and keep bars off the wall above it. For a wall-hung seat, HUD's manual reinforces the seat wall from the floor to at least 24 inches.
 - q: Can a grab bar go on a glass shower wall?
-  a: No. HUD's design manual reinforces only walls built of studs or masonry and leaves glass walls out. Plan the bars on the tiled walls. A half wall can hold a bar if it is framed and secured for the load, so decide that while the wall is still a drawing.
+  a: Plan it on a tiled wall instead. HUD's design manual reinforces only walls built of studs or masonry and leaves glass walls out. A half wall can hold a bar if it is framed and secured for the load, so decide that while the wall is still a drawing.
 :::
