@@ -97,6 +97,7 @@
     "source": "photo",
     "altDefault": "Wood vanity, round mirror and marble-look floor",
     "usedIn": [
+      "bathroom-remodel-roi-seattle",
       "unpermitted-bathroom-work-seattle"
     ]
   },
@@ -921,7 +922,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Bathroom with a navy vanity, a glass shower and gray floor tile",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-roi-seattle"
+    ]
   },
   {
     "id": "g09",
