@@ -1031,7 +1031,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Shower bench and niche in marble-look porcelain",
-    "usedIn": []
+    "usedIn": [
+      "grab-bar-placement-walk-in-shower"
+    ]
   },
   {
     "id": "g14",
@@ -1185,5 +1187,55 @@
     "source": "photo",
     "altDefault": "Tall niche with patterned tile in a beige shower wall",
     "usedIn": []
+  },
+  {
+    "id": "ai-grab-bar-placement-walk-in-shower-hero",
+    "file": "/img/blog/ai/grab-bar-placement-walk-in-shower-hero.webp",
+    "shows": "Tiled walk-in shower with a low curb and a fixed glass panel; a horizontal stainless steel grab bar on the back wall and a vertical grab bar on the side wall beside the shower valve",
+    "room": "shower",
+    "city": null,
+    "materials": [],
+    "stage": "detail",
+    "pairWith": null,
+    "orientation": "landscape",
+    "width": 1536,
+    "height": 1024,
+    "date": "2026-12-15",
+    "clientConsent": true,
+    "heroOk": true,
+    "source": "ai",
+    "altDefault": "Walk-in shower with a horizontal grab bar on the back wall and a vertical grab bar at the entry",
+    "prompt": "Scene: a tiled walk-in shower in the bathroom of a 1950s Seattle house, seen from the bathroom floor just outside the shower opening. The shower is a 60 x 36 inch alcove with three tiled walls, a low tiled curb about 3 inches high, and one fixed clear glass panel on the left half of the opening. The right half of the opening is open. Gray overcast daylight comes from a window that is out of frame.\n\nSubject: two stainless steel grab bars in the shower. One horizontal grab bar, 36 inches long and 1-1/2 inches in diameter, is mounted on the long back wall about 34 inches above the shower floor, in the center third of the frame. One short vertical grab bar, 18 inches long, is mounted on the right side wall just inside the open entry, with its center about 40 inches above the floor. Both bars have round end flanges screwed tight to the tile and stand 1-1/2 inches off the wall.\n\nDetails: matte white 12x24 inch porcelain wall tile set in a straight horizontal stack with 1/16 inch light gray grout joints that line up at the corners. Shower floor of 2 inch light gray hexagon mosaic sloped to one round center drain. On the right side wall, above and beside the vertical bar, one single-handle shower valve with a round trim plate and one shower head on a short arm directly above it. A clean silicone caulk line where the walls meet the floor. No bench, no niche, no shampoo bottles, no towels, no bath mat.\n\nHow it was captured: real photograph, shot on an iPhone, flat overcast daylight from a window, eye level, candid, no retouching, slight natural lens distortion, realistic grout and caulk lines. Landscape 3:2, straight verticals, the whole horizontal bar inside the frame.\n\nConstraints: one subject and one idea. No people, no faces, no hands, no pets, no text, no letters, no numbers, no logos, no brand names, no watermarks, no street or house exterior, no split image. Exactly two grab bars and exactly one shower head. The bars must look like brushed stainless steel tube, the tile like real porcelain, not plastic and not a 3D render. The glass panel must not have a bar or a handle on it.",
+    "model": "gpt-image-2.5-flare",
+    "generatedOn": "2026-12-15",
+    "iptcWritten": true,
+    "usedIn": [
+      "grab-bar-placement-walk-in-shower"
+    ]
+  },
+  {
+    "id": "ai-grab-bar-placement-walk-in-shower-blocking",
+    "file": "/img/blog/ai/grab-bar-placement-walk-in-shower-blocking.webp",
+    "shows": "Open stud walls of a shower alcove with a level band of solid wood blocking fitted between the studs on the back wall and both side walls",
+    "room": "shower",
+    "city": null,
+    "materials": [],
+    "stage": "detail",
+    "pairWith": null,
+    "orientation": "landscape",
+    "width": 1536,
+    "height": 1024,
+    "date": "2026-12-15",
+    "clientConsent": true,
+    "heroOk": false,
+    "source": "ai",
+    "altDefault": "Solid wood blocking for grab bars fitted between the studs of an open shower wall",
+    "prompt": "Scene: a shower alcove stripped to the framing during a bathroom remodel in a 1950s wood-framed house. Two walls meet in a corner: the long back wall and one side wall. Bare 2x4 wood studs stand 16 inches apart on a plywood subfloor. No drywall, no backer board, no tile and no insulation on these walls yet. Gray overcast daylight comes from a window that is out of frame.\n\nSubject: one continuous band of solid wood blocking for grab bars, in the center third of the frame. Short pieces of 2x10 lumber are fitted flat between the studs, one piece in every stud bay, their faces flush with the front edges of the studs, so they form one level horizontal band about 9 inches tall. The bottom of the band is about 30 inches above the subfloor. The band runs the full width of the back wall and continues at the same height along the side wall to the corner.\n\nDetails: the blocking is clean new lumber, slightly lighter in color than the older, darker studs. Each block is fastened through the studs with screws whose heads are just visible. Old studs show a few empty nail holes. The plywood subfloor is swept clean. One capped copper stub-out for the shower valve sits in a stud bay of the side wall, well above the blocking band. No tools, no ladder, no buckets, no debris.\n\nHow it was captured: real photograph, shot on an iPhone, flat overcast daylight from a window, eye level, candid, no retouching, slight natural lens distortion, realistic grout and caulk lines. Landscape, camera level and square to the back wall, straight vertical studs, the whole blocking band inside the frame.\n\nConstraints: one subject and one idea. No people, no faces, no hands, no pets, no text, no letters, no numbers, no logos, no brand names, no watermarks, no lumber grade stamps or printed marks on the wood, no pencil marks that look like writing, no street or house exterior, no split image. The wood must look like real framing lumber with grain and knots, not plastic and not a 3D render.",
+    "model": "gpt-image-2.5-flare",
+    "generatedOn": "2026-12-15",
+    "iptcWritten": true,
+    "usedIn": [
+      "grab-bar-placement-walk-in-shower"
+    ]
   }
 ]
