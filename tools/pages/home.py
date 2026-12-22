@@ -32,6 +32,15 @@ def hero():
 </section>"""
 
 
+def quick_answer():
+    # Owner text 2026-12-21: plain HTML right under the first screen, so search engines and AI answers can quote it.
+    return sec("""<div class="prose">
+  <h2>How much does a bathroom remodel cost in Seattle?</h2>
+  <p>A full bathroom remodel with TrueSquare usually costs $16,000 to $28,500 plus WA sales tax. Larger projects can cost more. Partial updates (vanity, tile, fixtures) are priced separately. Construction usually takes 2 to 4 weeks.</p>
+  <p>How you get your price: Serhii, the owner, measures at a free home visit. Within 5 hours you get an itemized written price: scope line by line, sales tax shown separately, start date and permits in writing. The price changes only if you choose an upgrade or we find hidden damage, which we photograph and price before any work. 1-year written warranty. We serve King, Pierce, Snohomish and Thurston counties. WA L&amp;I TRUESRL759QK.</p>
+</div>""", "", "quick-answer")
+
+
 def pains():
     return sec(f"""<div class="split wide-l">
   <div class="prose">
@@ -66,7 +75,7 @@ def faqs():
 
 def pages():
     f = faqs()
-    body = hero() + pains() + \
+    body = hero() + quick_answer() + pains() + \
         sec(head("What we remodel", "Bathrooms are about 95% of our work.", "Full remodels, tub to walk-in shower conversions and shower remodels. Each page shows what is included, real photos and answers.") +
             cards(["/seattle-bathroom-remodeling", "/tub-to-walk-in-shower", "/shower-remodeling", "/bathroom-remodeling", "/walk-in-shower", "/small-bathroom-remodel"]) +
             '<p style="margin-top:20px"><a class="tlink" href="/services">All services, including bathtub replacement, safer bathrooms, kitchens and tile →</a></p>', "alt", "services") + \
