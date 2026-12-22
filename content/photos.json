@@ -603,7 +603,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Floating white vanity with black mirror",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-checklist"
+    ]
   },
   {
     "id": "o02",
@@ -811,7 +813,9 @@
     "heroOk": false,
     "source": "photo",
     "altDefault": "Waterproofing membrane and board on a shower floor and walls before tile",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-checklist"
+    ]
   },
   {
     "id": "g03",

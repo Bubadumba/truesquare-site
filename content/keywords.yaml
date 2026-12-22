@@ -69,7 +69,7 @@ clusters:
       volume_4_counties: null
       competition: null
       intent: commercial
-      owner: topic:bathroom-remodel-checklist-seattle
+      owner: blog/bathroom-remodel-checklist
       secondary:
       - bathroom remodel planning
     - keyword: bathroom remodel mistakes
