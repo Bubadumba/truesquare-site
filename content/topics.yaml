@@ -730,9 +730,9 @@
   owner_inputs: []
   page_type: blog
   priority: 2
-  status: approved
-  slug: null
-  drafted_on: null
+  status: drafted
+  slug: walk-in-shower-for-elderly-parent
+  drafted_on: 2026-12-18
   requires_project_city: null
   notes: '05 §3 Meta segment 3; no age labels in copy. Source: research/KEYWORDS.md and research/STRATEGY.md (2026-12-08).'
 - id: bathroom-remodel-checklist-seattle

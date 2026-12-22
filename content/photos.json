@@ -834,7 +834,9 @@
     "heroOk": false,
     "source": "photo",
     "altDefault": "Low shower curb with a white cap and a hexagon mosaic floor",
-    "usedIn": []
+    "usedIn": [
+      "walk-in-shower-for-elderly-parent"
+    ]
   },
   {
     "id": "g04",
@@ -1143,7 +1145,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Walk-in shower with a half wall and a blue hexagon floor",
-    "usedIn": []
+    "usedIn": [
+      "walk-in-shower-for-elderly-parent"
+    ]
   },
   {
     "id": "g22",
