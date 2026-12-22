@@ -2740,123 +2740,136 @@ Website: https://truesquareremodel.com
 
 ---
 
-URL: https://truesquareremodel.com/blog/grab-bar-placement-walk-in-shower/
-Title: Grab bar placement in a walk-in shower: height and backing
-Published: 2026-12-15
+URL: https://truesquareremodel.com/blog/walk-in-shower-for-elderly-parent/
+Title: Walk-in shower for an elderly parent: what to plan first
+Published: 2026-12-18
 
-Grab bar placement in a walk-in shower comes down to three decisions. Put a horizontal bar on the wall you stand beside, with its top 33 to 36 inches above the floor. Add a vertical bar where you step in. Then build solid wood backing into the wall behind every spot a bar might go.
+A walk-in shower for an elderly parent fixes one thing first: the step over the tub wall. The rest is planning, and most of it happens before anyone picks tile. Start with how your parent moves today. Then plan the seat and the handholds around that, and leave room in the walls for what may change later.
 
-The height comes from the federal ADA Standards (U.S. Access Board, section 609, checked December 2026 (https://www.access-board.gov/ada/chapter/ch06/)). They were written for public buildings. Your house does not have to follow them, but they are the most specific public numbers we know of. Start with them, then fit the bars to the person.
+For most parents the plan comes down to four things. They are an easy entry, a seat, a valve and hand shower within reach of that seat, and backing for grab bars in every open wall.
 
-Here is the order to work through it:
+Here is the order we would work through it:
 
-1. Watch how the person gets in, stands, sits and gets out.
-2. Put backing in the walls while they are open.
-3. Set the height of the horizontal bar.
-4. Place the bars for your shower layout.
-5. Work around the bench, the valve, the niche and the glass.
-6. Fasten rated bars into the backing.
+1. Watch how your parent uses the tub now.
+2. Choose the entry: no curb, or a low one.
+3. Plan a seat, and decide whether it folds.
+4. Put the hand shower and the valve within reach of the seat.
+5. Build backing for grab bars into the open walls, and think about the toilet wall.
+6. Check the size, the drain and the permit.
+7. Settle the budget and the weeks without the bathroom.
 
-## Do the ADA grab bar rules apply to a shower in a private home?
+## Which numbers matter in a walk-in shower for an elderly parent?
 
-No. The U.S. Access Board writes the ADA Standards, and its guide says private residential housing is not covered by the ADA (Access Board guide, chapter 1, checked December 2026 (https://www.access-board.gov/ada/guides/chapter-1-using-the-ada-standards/)). It names single-family homes outright. For your shower, section 609 is a reference.
+Two sets, and only one of them is law in a private house. The ADA Standards give measurements for shower seats and grab bars in public buildings. The U.S. Access Board says the ADA does not apply to individually owned housing, single family homes included (Access Board guide, checked December 2026 (https://www.access-board.gov/ada/guides/chapter-1-using-the-ada-standards/)). Washington's plumbing code does apply to your parent's bathroom.
 
-The numbers are still worth borrowing, because they are exact and free to read. If the person using the shower is much shorter or taller than most, or trusts one arm more than the other, their reach wins over the table.
+| What you are deciding | The number | Where it is written | Required in a private home? |
+| :- | :- | :- | :- |
+| Step at the shower entry | 1/2 inch at most | ADA Standards, section 608.7 | No, a reference |
+| Seat height | 17 to 19 inches above the bathroom floor | ADA Standards, section 610.3 | No, a reference |
+| Seat depth | 15 to 16 inches from the wall to the front edge | ADA Standards, section 610.3.1 | No, a reference |
+| Hand shower hose | 59 inches or longer | ADA Standards, section 608.6 | No, a reference |
+| Water at the shower head | 120°F at most | ADA Standards, section 608.6 | No, a reference |
+| Grab bar height | 33 to 36 inches, to the top of the grip | ADA Standards, section 609.4 | No, a reference |
+| Force a bar or a seat must take | 250 pounds | ADA Standards, sections 609.8 and 610.4 | No, a reference |
+| Shower in the old tub space | A base of 30 by 60 inches or more is exempt from the minimum size | WAC 51-56-0400, section 408.6 | Yes |
+| Shower drain | 2 inches, with an exception when a shower replaces a tub | WAC 51-56-0400, section 408.4 | Yes |
 
-Bars are one part of a safer room. Our safer bathroom remodel (/aging-in-place-bathroom) page lists the changes that usually go with them.
+The ADA rows come from Chapter 6 of the ADA Standards (https://www.access-board.gov/ada/chapter/ch06/) (U.S. Access Board, checked December 2026). The Washington rows come from WAC 51-56-0400 (https://app.leg.wa.gov/wac/default.aspx?cite=51-56-0400) (checked December 2026).
 
-## Step 1. Who will hold the bar, and where?
+Treat the ADA numbers as a starting point. Your parent's height and reach count for more than any table, so measure the person too.
 
-Do a dry run. Have the person walk through one shower in the room as it is today: step in, turn toward the valve, wash, sit down if there will be a bench, step out. Watch where a hand reaches for the wall.
+## Step 1. What makes the tub too hard to step over, and where do people get hurt?
 
-Those spots are where the bars go. Write them down, left side or right.
+The step in is the visible problem. The CDC's numbers show it is a small share of the injuries. Its study of U.S. emergency room visits in 2008 covered bathroom injuries in people 15 and older (CDC MMWR, checked December 2026 (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm)). Falls caused 81.1% of them.
 
-The ADA layouts in Step 4 were drawn for a public shower and a stranger. You know exactly who will use this one.
+The study also recorded what people were doing. Bathing, showering or getting out of the tub or shower came before 37.3% of the injuries. Getting in came before 2.2%. Slipping was counted on its own, at 17.3%.
 
-Do this even if nobody needs a bar today. You are deciding where the wood goes. The bars can wait.
+So watch the whole routine once, if your parent will let you. Note which hand reaches for what. Note where the first wet foot lands on the way out. Those spots tell you where a bar and a dry, flat landing have to be.
 
-## Step 2. What backing do grab bars need behind the tile?
+Ask about the floor tile too. Small mosaic tile on a shower floor has more grout lines, and those lines give a wet foot more grip. Outside the shower, pick a floor tile with a matte, textured face.
 
-Solid wood, fastened to the studs and flush with their face. HUD's Fair Housing Act Design Manual shows blocking set between the studs or let into them (HUD, chapter 6, checked December 2026 (https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). The wall finish then goes on as usual. The manual was written for apartment buildings and last revised in April 1998. It is old. It is also the clearest public drawing we know of where the wood goes.
+One more figure. More than one in four people aged 65 and older falls each year (CDC, checked December 2026 (https://www.cdc.gov/falls/data-research/facts-stats/index.html)). A new shower takes away the tub wall. The wet floor outside it is still there.
 
-HUD's drawings put the reinforced band in a shower from 32 inches up to at least 38 inches above the floor. The manual then recommends dropping the bottom edge to 30 inches. Its reason is simple: mount a bar at 33 inches over a band that starts at 32, and the mounting plates hang below the wood.
+## Step 2. Curbless or low curb: which entry is right?
 
-How far should the band run? For a shower stall, the manual asks for the full width of the back wall and both side walls. For a wall-hung seat in a 36 by 36 inch stall, it adds backing across the seat wall from the floor up to at least 24 inches.
+If your parent uses a walker or a wheelchair, or may soon, plan for no curb. If they walk without help, a low curb does most of the job. The ADA Standards allow a threshold of 1/2 inch at most in an accessible shower (section 608.7, checked December 2026). That is the mark to aim at for a wheel or a shuffling foot.
 
-In a house, it pays to go one step past the minimum. Block a band from 30 to 38 inches on every framed wall of the shower. Add a tall strip at the entry for a vertical bar, and back the seat wall. The studs are bare anyway. HUD suggests heavy plywood over a larger area, even the whole wall, for the same reason: a bar can go anywhere later.
+A curbless floor has a price. Without a curb, the slope to the drain has to come out of the floor itself. The framing under the old tub decides whether that works. We build curbless showers where the floor structure allows it, and Serhii checks the floor at the visit. Our guide on what a curbless shower takes in an older home (/blog/curbless-shower-older-home/) walks through the floor work.
 
-Then take a picture. HUD warns that a small reinforced area is hard to find inside a finished wall, and it recommends leaving written directions in the home. A photo of each open wall with a tape measure in the frame does the same job. We send daily progress photos on request, so ask for that one.
+The shower at the top of this page has no curb at the entry. A linear drain runs along its back wall. The photo below shows the other choice.
 
-## Step 3. What is the right grab bar height for a walk-in shower?
+A low curb still asks for one lifted foot, every day. Be honest about whether that will hold in five years.
 
-Between 33 and 36 inches above the finished floor, measured to the top of the part you grip. That is section 609.4 of the ADA Standards, and it calls for a horizontal bar (U.S. Access Board, checked December 2026 (https://www.access-board.gov/ada/chapter/ch06/)). Section 608.3 adds that when a shower has more than one horizontal bar, they sit at the same height.
+## Step 3. Does the shower need a built-in seat?
 
-HUD's older manual reads the same 33 to 36 inches to the centerline of the bar (HUD, chapter 6, checked December 2026 (https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). Section 609.2.1 allows a round bar 1-1/4 to 2 inches thick, so the two readings differ by an inch at most. Both land inside the band from Step 2.
+A seat, yes. Built in, not always. The ADA Standards put the top of a shower seat 17 to 19 inches above the bathroom floor. A rectangular seat runs 15 to 16 inches deep (sections 610.3 and 610.3.1, checked December 2026). The seat and its fasteners have to take 250 pounds of force (section 610.4).
 
-Now fit it to the person. Have them stand where they will shower, arm relaxed, and hold a broom handle flat against the wall. Mark the height that feels steady.
+Now our arithmetic for a shower in the old tub space. Say the alcove is 60 inches long. A tiled bench across one end takes 15 to 16 inches of that. What remains is 44 to 45 inches of floor for standing and turning.
 
-If the mark falls between 33 and 36 inches, good. If it falls outside, the person outranks the standard in a private home. In a shower with a curb, measure from the floor the person stands on while holding that bar.
+A folding seat gives that floor back. The ADA Standards use folding seats in roll-in showers (section 610.3). Folded up, the seat leaves the whole floor clear. It hangs on the wall, so the wall behind it needs solid backing before the tile goes on.
 
-## Step 4. Grab bar placement in a walk-in shower by layout
+For a parent who showers alone and sits the whole time, a tiled bench works well. With a helper, or a wheeled shower chair in the future, pick the folding seat.
 
-The ADA Standards describe shower types, and two of them look like showers people build at home. A transfer shower is 36 by 36 inches inside and has a seat. A standard roll-in shower is at least 30 by 60 inches with the long side open: a long alcove.
+## Step 4. Where should the hand shower and the valve go?
 
-| Your walk-in shower | Closest ADA type | Where the Standards put the bars |
-| :- | :- | :- |
-| Long alcove where a tub was, no seat | Standard roll-in without a seat | On all three walls, each bar 6 inches or less from the adjacent wall |
-| Long alcove with a seat at one end | Standard roll-in with a seat | On the back wall and the side wall opposite the seat, none above the seat |
-| Small square shower with a seat | Transfer type | Across the control wall, and on the back wall to a point 18 inches from the control wall |
+Within reach of the seat. The ADA Standards ask for a hand shower on a hose at least 59 inches long (section 608.6, checked December 2026). It has to work as a fixed head too. In a transfer shower, the controls sit 38 to 48 inches above the shower floor, on the wall across from the seat (section 608.5.1). In a roll-in shower with a seat, they sit within 27 inches of the seat wall (section 608.5.2).
 
-Every row comes from section 608.3 of the ADA Standards (U.S. Access Board, checked December 2026 (https://www.access-board.gov/ada/chapter/ch06/)). The control wall is the one with the valve.
+In plain terms, a seated person turns the water on and off without standing up. Test it at home. Sit on a chair of seat height, reach out, and mark the wall.
 
-At home there is no need to copy a public shower bar for bar. In a long alcove, the bar that does the most work is a long horizontal one on the back wall. It is beside you the whole time you stand. Second: a short bar on the valve wall, so one hand has a hold while the other sets the water.
+Then test the entry. A valve near the opening lets your parent, or a helper, start the water and feel it by hand before stepping in. With the valve under the shower head, the first cold burst lands on the person.
 
-The entry is where the two standards split. The ADA Standards do not require a vertical bar at a shower. ICC A117.1 is the standard the International Building Code points to. It asks for one at least 18 inches long at transfer showers (Access Board guide, chapter 6, checked December 2026 (https://www.access-board.gov/ada/guides/chapter-6-bathing-rooms/)).
+Temperature comes last. The ADA Standards cap the water from an accessible shower head at 120°F (section 608.6). Ask what the new valve's maximum will be set to. Then have your parent try it before the job is signed off.
 
-The vertical bar is worth adding. The Access Board's own guide says vertical bars help when stepping into a tub or shower, and a curb on a wet foot is that moment. In a shower with no curb it matters less; our guide to a curbless shower in an older house (/blog/curbless-shower-older-home/) covers what that floor takes.
+## Step 5. Where do grab bars go, and why think about the toilet wall?
 
-## Step 5. What gets in the way: bench, valve, niche and glass?
+Bars go where a hand reached during the routine you watched in Step 1. The CDC's advice is grab bars inside and outside the tub or shower (CDC MMWR, checked December 2026 (https://www.cdc.gov/mmwr/preview/mmwrhtml/mm6022a1.htm)). It adds bars beside the toilet where support is needed.
 
-Four things compete with a bar for the same strip of wall.
+For height, the ADA Standards set a horizontal bar 33 to 36 inches above the floor, measured to the top of the grip (section 609.4). Strength is the harder part. A bar, its fasteners and the wall behind it have to take 250 pounds of force (section 609.8).
 
-Start with the space around the bar. Section 609.3 of the ADA Standards sets 1-1/2 inches between the bar and the wall. The Access Board's guide calls that an exact figure, set so an arm cannot get trapped behind the bar. The section also wants 12 inches clear above the bar from anything that sticks out (U.S. Access Board, checked December 2026 (https://www.access-board.gov/ada/chapter/ch06/)).
+That is why the wall comes first. Solid wood blocking goes between the studs while the wall is open, and the bar is screwed into it through the tile.
 
-Shower controls, fittings and other grab bars are the exception; they may sit as close as 1-1/2 inches above it. A recessed niche does not stick out, so it can sit right above or below a bar.
+Now the toilet. Each older age group in the CDC study had a higher bathroom injury rate. Among people 85 and older, 51.7% of bathroom injuries happened on or near the toilet. In that group the toilet rate was 266.6 injuries per 100,000 people, against 200.2 for the tub or shower.
 
-The valve fits that picture. In a transfer shower the Standards place the controls 38 to 48 inches above the shower floor, which is above the bar. A slide bar for a hand shower must not block the grab bars. Don't lean on one unless its maker rates it as a grab bar.
+A tub-to-shower conversion opens the shower walls only. The wall beside the toilet stays closed unless you add it to the scope. Bring it up at the visit, before the price is written.
 
-A bench changes the wall behind it. The Standards set the top of a shower seat 17 to 19 inches above the bathroom floor, and in a roll-in shower no bar goes above the seat.
+Some parents refuse bars. Put the blocking in anyway, and keep a note of where it is.
 
-Plan the bars on framed walls, not on the glass. HUD's manual reinforces only walls of solid construction, meaning studs or masonry, and leaves glass walls alone (HUD, chapter 6, checked December 2026 (https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). The Access Board's guide allows a bar on a half wall or wing wall if it is properly secured. It wants enough wall above the bar to keep an arm from slipping off. Tell your contractor early, so the half wall is framed for the load.
+## Step 6. Does the tub alcove meet Washington's shower size and drain rules?
 
-Thin acrylic or fiberglass walls have the same problem. HUD says the panels alone are too thin to hold a grab bar, and blocking has to fill the gap between panel and studs. For how the two wall types differ, see tile or an acrylic liner (/blog/tile-shower-vs-acrylic-liner/).
+Usually, and Washington's code gives the test. The plumbing code asks for a shower interior of at least 900 square inches that holds a 30 inch circle. A shower base of 30 by 60 inches or more is exempt from that minimum (WAC 51-56-0400 (https://app.leg.wa.gov/wac/default.aspx?cite=51-56-0400), section 408.6, checked December 2026). Measure the alcove your parent's tub sits in.
 
-## Step 6. Which bars, and how are they fastened?
+The drain is the part to ask about. Washington wants a 2 inch drain under a shower (section 408.4 of the same chapter). When a shower takes the place of an existing tub in a home, the tub's 1-1/2 inch drain can stay on two conditions. A 2 inch pipe can't readily be reached, and the local plumbing authority agrees. Then the shower gets just one head, rated at 1.8 gpm.
 
-Buy bars that state a load rating. Section 609.8 of the ADA Standards asks for 250 pounds of force, straight down or sideways, at any point (U.S. Access Board, checked December 2026 (https://www.access-board.gov/ada/chapter/ch06/)). That figure covers the bar, the fasteners, the mounting device and the wall behind them. That last part is why Step 2 comes first.
+So ask which drain is under the tub before you choose the shower fixtures in Step 4.
 
-A round bar is 1-1/4 to 2 inches across under section 609.2.1, and section 609.6 says it must not rotate in its fittings. A towel bar is built for none of this. It holds towels.
+On our projects, plumbing and electrical work is done with permits, and we handle the paperwork. Which Seattle agency issues which permit is in our Seattle bathroom permit guide (/blog/seattle-bathroom-permit/).
 
-The screws go through the tile and into the wood. HUD's drawing shows a bar anchored through all the finish materials into solid blocking (HUD, chapter 6, checked December 2026 (https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)). Each screw also passes through the shower's waterproofing, so ask your installer how every hole gets sealed.
+## Step 7. What does it cost, and where does your parent bathe during the work?
 
-## Mistakes to avoid with shower grab bars
+With us, a tub-to-shower conversion that keeps the rest of the bathroom usually costs $9,000 to $14,000. A full remodel inside the existing walls usually costs $16,000 to $28,500. Washington sales tax is added to either one as a separate line, at the rate of the project address. The final price comes after the free in-home visit. The Seattle cost guide (/bathroom-remodel-cost-seattle) explains what moves the number.
 
-Each of these is easy to fix on paper and hard to fix once the tile is on. The numbers come from the HUD manual and the ADA Standards cited above (HUD, chapter 6, checked December 2026 (https://www.huduser.gov/publications/pdf/fairhousing/fairch6.pdf)):
+Construction typically takes 2 to 4 weeks, depending on scope. The exact start date is in the written agreement. If this is the only bathroom your parent can use, settle where they will bathe for those weeks. A stay with family is easier to arrange before demolition than after it.
 
-- Tiling first and thinking about bars later. Adding backing then means opening a finished wall.
-- Starting the backing at 32 inches for a bar at 33. HUD's own example: the plates miss the wood.
-- Putting a bar above the bench.
-- Planning a bar on a glass panel or on a thin acrylic wall with nothing behind it.
-- Treating a towel bar or a slide bar as a handhold.
-- Closing the walls with no photo of where the blocking is.
+Washington has one program worth a phone call. The WA Cares Fund describes the home changes it calls environmental modifications. Grab bars and bathroom remodels for safety and accessibility are among the typical services (WA Cares provider details, updated November 18, 2026, checked December 2026 (https://wacaresfund.wa.gov/applicationdetails/environmental-mod)). The program decides who qualifies, and it works with providers under its own contracts. Confirm both with WA Cares before you build a budget around it.
 
-## When should you call a contractor about grab bars?
+## Which mistakes cost the most in a bathroom remodel for elderly parents?
 
-Early. If a remodel is already planned, bring up grab bars at the first visit, even if nobody needs one yet.
+Four of them show up after the tile is on, when a fix means opening a finished wall:
 
-At the free in-home visit, Serhii measures the bathroom himself and looks at the floor. We build curbless showers where the floor structure allows. You get a written scope of work, and an itemized written price within 5 hours after the visit. No decision is needed at the visit, and our process page (/our-process) explains the steps that follow.
+- Planning the shower and forgetting the toilet. Among people 85 and older, 51.7% of bathroom injuries in the CDC study happened on or near it.
+- A bench at one end and the valve at the other. The ADA Standards keep the controls within 27 inches of the seat wall in a roll-in shower.
+- Closing the walls with no blocking. A bar has to take 250 pounds of force, and that load belongs in wood behind the tile.
+- Taking out the only tub in the house without a second thought. Read walk-in shower or tub (/blog/walk-in-shower-vs-tub/) first if that is your parent's situation.
 
-If you are still deciding whether the tub should go at all, read walk-in shower or tub (/blog/walk-in-shower-vs-tub/) first. To talk it through, call +1 206-222-2328.
+## When should you call a contractor about a walk-in shower for a parent?
+
+Before you buy fixtures, and while your parent can still take part in the choices. Have them at the visit if you can.
+
+At the free in-home visit, Serhii measures the room himself. Within 5 hours after the visit you get an itemized written price with a written scope of work. No decision is needed at the visit, so the family has time to talk it over.
+
+Our crew of licensed subcontractors does the work, and Serhii stays the one point of contact by phone and text. If demolition uncovers damage under the old tub, we stop, send photos and a written price for the fix. Nothing moves forward without a written OK. The work carries a 1-year written workmanship warranty.
+
+Our page on a safer bathroom remodel (/aging-in-place-bathroom) lists what we build in. To find out whether your parent's floor allows a curbless entry, call +1 206-222-2328 and book the free visit.
 
 ---
 
@@ -3203,7 +3216,7 @@ It takes away the step over the tub wall, and the federal injury data points at 
 
 The highest rates were in or around the tub or shower. Bathroom injury rates also climbed with age and peaked at 85 and older. The CDC counted tubs and showers together, so its numbers do not say which one is safer. Its advice fits both: non-slip strips in the tub or shower, and grab bars inside and outside it.
 
-If you keep the tub, add both. If you convert, plan where the grab bars go (/blog/grab-bar-placement-walk-in-shower/) while the walls are open. Solid blocking goes in easily against bare studs, and adding it later means cutting into finished tile.
+If you keep the tub, add both. If you convert, plan the grab bars while the walls are open. Solid blocking goes in easily against bare studs, and adding it later means cutting into finished tile.
 
 Low curbs are the usual pick now. In the 2026 Houzz study, 47% of homeowners upgrading a shower chose a low-curb design and 24% went curbless (Houzz, checked December 2026 (https://www.houzz.com/magazine/the-bathroom-features-homeowners-want-most-in-2026-stsetivw-vs~185811167)). A curbless floor depends on the framing under the old tub. Read what a curbless shower takes in an older home (/blog/curbless-shower-older-home/) before you set your heart on one.
 
@@ -3501,7 +3514,7 @@ When the floor can't drop far enough without major framing or concrete work, and
 
 With a curb, the measurement starts at the drain. Sammamish's guideline asks for a finished threshold at least 2 inches above the drain level (City of Sammamish, checked December 2026 (https://www.sammamish.us/media/eladgwff/residential-shower-subpan-guideline.pdf)). For an accessible shower built to ICC A117.1, the same sheet limits the threshold to 1/2 inch. So even a low curb sits 2 inches or more above the drain, and a partial recess makes it stick up less.
 
-Our view: if you walk in without help and just want to stop climbing over a tub wall, a low curb gets most of the benefit. The floor work is far smaller. For a wheelchair or a walker, a low curb is still in the way. If the tub you would remove is the only one in the house, read walk-in shower or a tub (/blog/walk-in-shower-vs-tub/) first.
+Our view: if you walk in without help and just want to stop climbing over a tub wall, a low curb gets most of the benefit. The floor work is far smaller. For a wheelchair or a walker, a low curb is still in the way. If the shower is for a parent, plan the seat, the valve and the bars (/blog/walk-in-shower-for-elderly-parent/) along with the entry. If the tub you would remove is the only one in the house, read walk-in shower or a tub (/blog/walk-in-shower-vs-tub/) first.
 
 ## Mistakes that make a curbless shower leak
 

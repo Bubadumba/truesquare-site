@@ -113,7 +113,7 @@ When the floor can't drop far enough without major framing or concrete work, and
 
 With a curb, the measurement starts at the drain. Sammamish's guideline asks for a finished threshold at least 2 inches above the drain level ([City of Sammamish, checked December 2026](https://www.sammamish.us/media/eladgwff/residential-shower-subpan-guideline.pdf)). For an accessible shower built to ICC A117.1, the same sheet limits the threshold to 1/2 inch. So even a low curb sits 2 inches or more above the drain, and a partial recess makes it stick up less.
 
-Our view: if you walk in without help and just want to stop climbing over a tub wall, a low curb gets most of the benefit. The floor work is far smaller. For a wheelchair or a walker, a low curb is still in the way. If the tub you would remove is the only one in the house, read [walk-in shower or a tub](/blog/walk-in-shower-vs-tub/) first.
+Our view: if you walk in without help and just want to stop climbing over a tub wall, a low curb gets most of the benefit. The floor work is far smaller. For a wheelchair or a walker, a low curb is still in the way. If the shower is for a parent, [plan the seat, the valve and the bars](/blog/walk-in-shower-for-elderly-parent/) along with the entry. If the tub you would remove is the only one in the house, read [walk-in shower or a tub](/blog/walk-in-shower-vs-tub/) first.
 
 ## Mistakes that make a curbless shower leak
 

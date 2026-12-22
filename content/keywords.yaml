@@ -374,7 +374,7 @@ clusters:
       volume_4_counties: 10–100
       competition: High
       intent: informational
-      owner: topic:tub-to-shower-for-aging-parents
+      owner: blog/walk-in-shower-for-elderly-parent
       secondary:
       - bathroom remodel for elderly parents
     - keyword: wa cares bathroom remodel
