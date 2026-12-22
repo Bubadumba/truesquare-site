@@ -79,7 +79,7 @@ Yes, because it rides on the price. A change order raises the contract price, an
 
 ## How do you check your own estimate?
 
-Four checks. Do them on any estimate you hold, ours included.
+Four checks. Do them on any estimate you hold, ours included, as one stage of the wider [bathroom remodel checklist](/blog/bathroom-remodel-checklist/).
 
 1. Find the tax line. It should be its own line under the price of the work.
 2. Check the address the rate was figured for. It should be the house you are remodeling.
