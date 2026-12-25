@@ -173,7 +173,7 @@ At the free in-home visit, Serhii measures the bathroom himself. Within 5 hours 
 
 Our crew of licensed subcontractors does the work. Serhii stays your one point of contact by phone and text, from the first visit to the final walk-through. Our L&I registration number is TRUESRL759QK, so you can run Step 2 on us first, on [our L&I record](https://secure.lni.wa.gov/verify/Detail.aspx?UBI=606001506&LIC=TRUESRL759QK&SAW=).
 
-Our page on [full and partial bathroom remodels](/seattle-bathroom-remodeling) shows what each kind of project includes. [How our process runs](/our-process) lays out the steps after you sign. To book the free visit, call +1 206-222-2328.
+Our page on [full and partial bathroom remodels](/seattle-bathroom-remodeling) shows what each kind of project includes. [How our process runs](/our-process) lays out the steps after you sign, and the [bathroom remodel steps](/blog/bathroom-remodel-steps/) guide gives the order of work on site. To book the free visit, call +1 206-222-2328.
 
 :::faq
 - q: What should a bathroom remodel checklist include?
