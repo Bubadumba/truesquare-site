@@ -764,9 +764,9 @@
   owner_inputs: []
   page_type: blog
   priority: 2
-  status: approved
-  slug: null
-  drafted_on: null
+  status: drafted
+  slug: bathroom-remodel-steps
+  drafted_on: 2026-12-25
   requires_project_city: null
   notes: 'Do not repeat /our-process (that page is OUR process; this is the construction sequence and inspections). Source: research/KEYWORDS.md and research/STRATEGY.md (2026-12-08).'
 - id: questions-to-ask-bathroom-contractor

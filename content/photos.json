@@ -693,6 +693,7 @@
     "generatedOn": "2026-11-12",
     "iptcWritten": true,
     "usedIn": [
+      "bathroom-remodel-steps",
       "seattle-bathroom-permit"
     ]
   },
@@ -814,7 +815,8 @@
     "source": "photo",
     "altDefault": "Waterproofing membrane and board on a shower floor and walls before tile",
     "usedIn": [
-      "bathroom-remodel-checklist"
+      "bathroom-remodel-checklist",
+      "bathroom-remodel-steps"
     ]
   },
   {
@@ -883,7 +885,9 @@
     "heroOk": false,
     "source": "photo",
     "altDefault": "Black hexagon mosaic shower floor with a low curb, before the glass goes in",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-steps"
+    ]
   },
   {
     "id": "g06",
@@ -1015,7 +1019,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Corner glass shower with gray plank tile and a mosaic floor",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-steps"
+    ]
   },
   {
     "id": "g13",

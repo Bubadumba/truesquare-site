@@ -416,7 +416,7 @@ clusters:
       volume_4_counties: null
       competition: null
       intent: commercial
-      owner: topic:bathroom-remodel-steps
+      owner: blog/bathroom-remodel-steps
       secondary:
       - bathroom renovation order of work
     - keyword: best time to remodel bathroom
