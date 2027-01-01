@@ -60,7 +60,7 @@ clusters:
       volume_4_counties: 10–100
       competition: Medium
       intent: commercial
-      owner: topic:primary-bathroom-remodel-seattle
+      owner: blog/master-bathroom-remodel
       secondary:
       - primary bathroom remodel
       - double vanity bathroom remodel

@@ -34,9 +34,10 @@
     "clientConsent": true,
     "heroOk": true,
     "source": "photo",
-    "altDefault": "Dark wood vanity with a quartz top and lit mirror",
+    "altDefault": "Dark wood double vanity with two sinks, a quartz top and a lit mirror",
     "usedIn": [
-      "sample-article-delete-me"
+      "sample-article-delete-me",
+      "master-bathroom-remodel"
     ]
   },
   {
@@ -1069,7 +1070,9 @@
     "heroOk": false,
     "source": "photo",
     "altDefault": "Glass shower beside a tiled tub deck",
-    "usedIn": []
+    "usedIn": [
+      "master-bathroom-remodel"
+    ]
   },
   {
     "id": "g15",

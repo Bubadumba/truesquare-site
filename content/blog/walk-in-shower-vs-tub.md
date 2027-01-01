@@ -107,7 +107,7 @@ A tub comes with one firm rule. The American Academy of Pediatrics warns that a 
 
 The same AAP page adds a plumbing tip: set the water heater so the hottest water at the tap is no more than 120°F. Have it checked during the remodel.
 
-For families, the middle path is simple. Convert the primary bath and keep the tub in the hall bath for the kids.
+For families, the middle path is simple. Convert the primary bath, the room our [master bathroom remodel guide](/blog/master-bathroom-remodel/) walks through, and keep the tub in the hall bath for the kids.
 
 ## How long does the work take?
 
