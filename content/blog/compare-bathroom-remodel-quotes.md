@@ -92,7 +92,7 @@ Our price changes for two reasons only: an upgrade you choose, or hidden damage 
 
 ## How do you check the contractor before you sign?
 
-Look up the registration number in the [L&I verify tool](https://secure.lni.wa.gov/verify/). L&I says it shows the contractor's bond and liability insurance, plus any outstanding infractions ([L&I Hire Smart](https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026).
+Look up the registration number in the [L&I verify tool](https://secure.lni.wa.gov/verify/) before you get to the other [questions for the contractor](/blog/questions-to-ask-bathroom-contractor/). L&I says it shows the contractor's bond and liability insurance, plus any outstanding infractions ([L&I Hire Smart](https://www.lni.wa.gov/licensing-permits/contractors/hiring-a-contractor/hire-smart-step-by-step), checked December 2026).
 
 Then read the disclosure statement. For a residential job of $1,000 or more, the contractor must hand it to you before work starts ([RCW 18.27.114](https://lawfilesext.leg.wa.gov/law/RCW/RCW%20%2018%20%20TITLE/RCW%20%2018%20.%2027%20%20CHAPTER/RCW%20%2018%20.%2027%20.114.htm), checked December 2026). The form warns that the contractor's bond might not cover your claim, and that your property can be liened if subcontractors or suppliers go unpaid. It also tells you that you may withhold part of the price as retainage. Under the same law, a contractor who can't prove you got the statement can't bring a lien claim on that contract.
 

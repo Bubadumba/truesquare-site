@@ -793,7 +793,9 @@
     "heroOk": false,
     "source": "photo",
     "altDefault": "Tub deck and step being tiled, before grout",
-    "usedIn": []
+    "usedIn": [
+      "questions-to-ask-bathroom-contractor"
+    ]
   },
   {
     "id": "g02",
@@ -933,7 +935,7 @@
     "source": "photo",
     "altDefault": "Bathroom with a navy vanity, a glass shower and gray floor tile",
     "usedIn": [
-      "bathroom-remodel-roi-seattle"
+      "questions-to-ask-bathroom-contractor"
     ]
   },
   {
@@ -956,7 +958,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Soaking tub with a tiled deck and step in stone-look tile",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-roi-seattle"
+    ]
   },
   {
     "id": "g10",
