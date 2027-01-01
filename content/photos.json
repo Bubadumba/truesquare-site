@@ -97,6 +97,7 @@
     "source": "photo",
     "altDefault": "Wood vanity, round mirror and marble-look floor",
     "usedIn": [
+      "bathroom-remodel-roi-seattle",
       "unpermitted-bathroom-work-seattle"
     ]
   },
@@ -957,7 +958,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Soaking tub with a tiled deck and step in stone-look tile",
-    "usedIn": []
+    "usedIn": [
+      "bathroom-remodel-roi-seattle"
+    ]
   },
   {
     "id": "g10",
