@@ -709,9 +709,9 @@
   owner_inputs: []
   page_type: blog
   priority: 2
-  status: approved
-  slug: null
-  drafted_on: null
+  status: drafted
+  slug: grab-bar-placement-walk-in-shower
+  drafted_on: 2026-12-15
   requires_project_city: null
   notes: 'KP: 8+ grab bar variants 10–100. Source: research/KEYWORDS.md and research/STRATEGY.md (2026-12-08).'
 - id: tub-to-shower-for-aging-parents

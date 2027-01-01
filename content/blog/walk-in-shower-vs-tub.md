@@ -95,7 +95,7 @@ It takes away the step over the tub wall, and the federal injury data points at 
 
 The highest rates were in or around the tub or shower. Bathroom injury rates also climbed with age and peaked at 85 and older. The CDC counted tubs and showers together, so its numbers do not say which one is safer. Its advice fits both: non-slip strips in the tub or shower, and grab bars inside and outside it.
 
-If you keep the tub, add both. If you convert, plan the grab bars while the walls are open. Solid blocking goes in easily against bare studs, and adding it later means cutting into finished tile.
+If you keep the tub, add both. If you convert, plan [where the grab bars go](/blog/grab-bar-placement-walk-in-shower/) while the walls are open. Solid blocking goes in easily against bare studs, and adding it later means cutting into finished tile.
 
 Low curbs are the usual pick now. In the 2026 Houzz study, 47% of homeowners upgrading a shower chose a low-curb design and 24% went curbless ([Houzz, checked December 2026](https://www.houzz.com/magazine/the-bathroom-features-homeowners-want-most-in-2026-stsetivw-vs~185811167)). A curbless floor depends on the framing under the old tub. Read [what a curbless shower takes in an older home](/blog/curbless-shower-older-home/) before you set your heart on one.
 

@@ -365,7 +365,7 @@ clusters:
       volume_4_counties: 10–100
       competition: High
       intent: informational
-      owner: topic:grab-bar-placement-shower
+      owner: blog/grab-bar-placement-walk-in-shower
       secondary:
       - install grab bars in shower
       - grab bar height for walk in shower
