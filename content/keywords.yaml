@@ -432,7 +432,7 @@ clusters:
       volume_4_counties: null
       competition: null
       intent: commercial
-      owner: topic:questions-to-ask-bathroom-contractor
+      owner: blog/questions-to-ask-bathroom-contractor
       secondary: []
     - keyword: how to verify a contractor washington
       volume_king: null

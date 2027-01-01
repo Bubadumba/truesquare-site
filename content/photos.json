@@ -792,7 +792,9 @@
     "heroOk": false,
     "source": "photo",
     "altDefault": "Tub deck and step being tiled, before grout",
-    "usedIn": []
+    "usedIn": [
+      "questions-to-ask-bathroom-contractor"
+    ]
   },
   {
     "id": "g02",
@@ -931,7 +933,9 @@
     "heroOk": true,
     "source": "photo",
     "altDefault": "Bathroom with a navy vanity, a glass shower and gray floor tile",
-    "usedIn": []
+    "usedIn": [
+      "questions-to-ask-bathroom-contractor"
+    ]
   },
   {
     "id": "g09",
